@@ -1,0 +1,9 @@
+{
+  "name": "Koptisch-Orthodoxe Gemeinde Bocholt",
+  "short_name": "Kopten Bocholt",
+  "start_url": "./",
+  "display": "standalone",
+  "background_color": "#faf6ef",
+  "theme_color": "#7a1f2b",
+  "icons": [{ "src": "assets/cross.svg", "sizes": "any", "type": "image/svg+xml" }]
+}
