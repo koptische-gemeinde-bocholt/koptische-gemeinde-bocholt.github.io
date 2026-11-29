@@ -1,0 +1,17 @@
+[
+  { "url": "https://kopten.de/", "agpeya": false,
+    "title": { "de": "Koptisch-Orthodoxe Kirche in Deutschland", "en": "Coptic Orthodox Church in Germany", "ar": "الكنيسة القبطية الأرثوذكسية في ألمانيا" },
+    "desc": { "de": "Diözesen, Gemeinden, Kalender", "en": "Dioceses, communities, calendar", "ar": "الإيبارشيات والكنائس والتقويم" } },
+  { "url": "https://copticchurch.net/liturgy/agpeya/index.html", "agpeya": true,
+    "title": { "de": "Agpeya online (Englisch)", "en": "Agpeya online (English)", "ar": "الأجبية أونلاين (إنجليزي)" },
+    "desc": { "de": "copticchurch.net", "en": "copticchurch.net", "ar": "copticchurch.net" } },
+  { "url": "https://st-takla.org/", "agpeya": true,
+    "title": { "de": "St-Takla.org (Arabisch): Agpeya, Bibel, Lesungen", "en": "St-Takla.org (Arabic): Agpeya, Bible, readings", "ar": "موقع الأنبا تكلا: الأجبية والكتاب المقدس والقراءات" },
+    "desc": { "de": "Arabischer Text der Agpeya", "en": "Arabic text of the Agpeya", "ar": "النص العربي للأجبية" } },
+  { "url": "https://suscopts.org/coptic-reader", "agpeya": true,
+    "title": { "de": "Coptic Reader App", "en": "Coptic Reader app", "ar": "تطبيق Coptic Reader" },
+    "desc": { "de": "Agpeya, Liturgie und Lesungen in mehreren Sprachen", "en": "Agpeya, liturgy and readings in many languages", "ar": "الأجبية والقداس والقراءات بعدة لغات" } },
+  { "url": "https://st-takla.org/zJ/index.php/en-readings-katamaros", "agpeya": false,
+    "title": { "de": "Tägliche Lesungen (Katameros)", "en": "Daily readings (Katameros)", "ar": "قراءات اليوم (القطمارس)" },
+    "desc": { "de": "St-Takla.org", "en": "St-Takla.org", "ar": "St-Takla.org" } }
+]

@@ -1,0 +1,64 @@
+:root{
+  --bg:#faf6ef; --card:#fff; --ink:#2a2422; --muted:#6d625c; --line:#e6ddd0;
+  --red:#7a1f2b; --red2:#9b2c3a; --gold:#c9972b; --gold-soft:#f6ead0;
+  --radius:14px; --shadow:0 1px 3px rgba(60,30,20,.08),0 6px 20px rgba(60,30,20,.06);
+}
+*{box-sizing:border-box}
+html{font-size:17px}
+body{margin:0;background:var(--bg);color:var(--ink);font-family:system-ui,-apple-system,"Segoe UI",Roboto,"Noto Sans","Noto Naskh Arabic",Tahoma,sans-serif;line-height:1.55}
+[dir=rtl] body,[dir=rtl]{font-family:"Noto Naskh Arabic","Segoe UI",Tahoma,system-ui,sans-serif}
+a{color:var(--red)}
+.top{display:flex;align-items:center;justify-content:space-between;gap:12px;padding:12px 18px;background:var(--red);color:#fff}
+.brand{display:flex;align-items:center;gap:10px;color:#fff;text-decoration:none;font-weight:650;font-size:1.02rem}
+.brand img{border-radius:8px;flex:none}
+.lang{display:flex;gap:4px;flex:none}
+.lang button{border:1px solid rgba(255,255,255,.45);background:transparent;color:#fff;border-radius:8px;padding:5px 10px;font:inherit;font-size:.85rem;cursor:pointer;min-width:40px}
+.lang button[aria-pressed=true]{background:#fff;color:var(--red);font-weight:700}
+.tabs{display:flex;gap:2px;overflow-x:auto;background:#fff;border-bottom:1px solid var(--line);padding:0 10px;position:sticky;top:0;z-index:5}
+.tabs a{padding:12px 14px;text-decoration:none;color:var(--muted);white-space:nowrap;border-bottom:3px solid transparent;font-weight:550}
+.tabs a.active{color:var(--red);border-bottom-color:var(--gold)}
+main{max-width:860px;margin:0 auto;padding:20px 16px 40px;outline:none}
+h1{font-size:1.6rem;margin:.2em 0 .5em;color:var(--red)}
+h2{font-size:1.2rem;margin:1.4em 0 .5em}
+h3{font-size:1.05rem;margin:1em 0 .3em}
+.card{background:var(--card);border:1px solid var(--line);border-radius:var(--radius);padding:16px 18px;margin:12px 0;box-shadow:var(--shadow)}
+.hero{background:linear-gradient(135deg,var(--red),var(--red2));color:#fff;border:none}
+.hero h1{color:#fff;margin-top:0}
+.hero .muted{color:#f3dcdc}
+.muted{color:var(--muted)}
+.small{font-size:.88rem}
+.badge{display:inline-block;background:var(--gold-soft);color:#7a5a12;border-radius:999px;padding:2px 10px;font-size:.8rem;font-weight:600}
+.warn{background:#fff6e0;border:1px solid #efd9a4;border-radius:10px;padding:8px 12px;font-size:.9rem}
+.grid{display:grid;gap:12px;grid-template-columns:repeat(auto-fit,minmax(230px,1fr))}
+.tile{display:block;text-decoration:none;color:inherit}
+.tile:hover{border-color:var(--gold)}
+.tile strong{display:block;color:var(--red);font-size:1.05rem}
+.btn{display:inline-flex;align-items:center;gap:6px;background:var(--red);color:#fff;border:none;border-radius:10px;padding:8px 14px;font:inherit;font-size:.92rem;text-decoration:none;cursor:pointer;margin:4px 6px 4px 0}
+[dir=rtl] .btn{margin:4px 0 4px 6px}
+.btn.alt{background:#fff;color:var(--red);border:1px solid var(--red)}
+.svc{display:flex;justify-content:space-between;align-items:center;gap:10px;flex-wrap:wrap;border-top:1px solid var(--line);padding:10px 0}
+.svc:first-child{border-top:none}
+.svc .when{font-weight:650}
+.next{border-left:5px solid var(--gold)}
+[dir=rtl] .next{border-left:1px solid var(--line);border-right:5px solid var(--gold)}
+.map{width:100%;height:300px;border:0;border-radius:10px}
+.hours{display:grid;gap:10px;grid-template-columns:repeat(auto-fit,minmax(240px,1fr))}
+.hour .t{font-variant-numeric:tabular-nums;color:var(--gold);font-weight:700}
+.hour.now{outline:3px solid var(--gold)}
+.chips{display:flex;flex-wrap:wrap;gap:6px;margin:8px 0}
+.chip{border:1px solid var(--line);background:#fff;border-radius:999px;padding:4px 11px;font:inherit;font-size:.88rem;cursor:pointer;color:var(--ink)}
+.chip:hover,.chip.on{border-color:var(--red);color:var(--red)}
+.reader{font-size:1.08rem;line-height:1.8}
+.reader .v{color:var(--gold);font-size:.75em;font-weight:700;vertical-align:super;margin:0 3px}
+.reader h3{color:var(--red)}
+.src{font-size:.8rem;color:var(--muted);margin-top:6px}
+.back{display:inline-block;margin-bottom:8px;text-decoration:none}
+.coptic-date{font-size:1.35rem;font-weight:700}
+.season{font-weight:600;color:var(--red)}
+table{width:100%;border-collapse:collapse}
+td,th{padding:7px 6px;border-bottom:1px solid var(--line);text-align:start;vertical-align:top}
+.foot{max-width:860px;margin:0 auto;padding:10px 16px 40px;color:var(--muted);font-size:.8rem}
+.loading{color:var(--muted)}
+.fontsize{float:inline-end}
+@media (max-width:520px){html{font-size:16px}.brand span{font-size:.92rem}}
+@media print{.top,.tabs,.foot,.btn,.chips{display:none}.card{box-shadow:none}}
