@@ -223,15 +223,6 @@
     lines.push("END:VCALENDAR");
     return lines.join("\r\n");
   }
-  function verseOfDay(bible, now) {
-    var all = [];
-    Object.keys(bible).sort().forEach(function (ref) {
-      if (ref.indexOf("Ps ") !== 0) return;
-      bible[ref].forEach(function (sg) { sg.v.forEach(function (v) { if (v[1].length > 50 && v[1].length < 260) all.push({ ref: ref.split(":")[0] + ":" + v[0], ch: sg.c, n: v[0], text: v[1] }); }); });
-    });
-    if (!all.length) return null;
-    return all[(jdn(now) * 7919) % all.length];
-  }
   function shareBtn() { return '<button class="btn alt" data-share>' + t("share") + "</button>"; }
   function bindShare() {
     var b = app.querySelector("[data-share]"); if (!b) return;
@@ -344,10 +335,10 @@
       h += '<p><a class="btn alt" href="#faq">' + t("faqTitle") + " →</a></p>";
       h += "<p>" + shareBtn() + "</p>";
       app.innerHTML = h; bindIcs(church, occ); bindShare();
-      var vl = lang === "ar" ? textLang : lang;
-      load("data/bible-" + (["de", "en", "nl"].indexOf(vl) >= 0 ? vl : "de") + ".json").then(function (bible) {
-        var v = verseOfDay(bible, now), box = document.getElementById("votd");
-        if (v && box) box.innerHTML = "<h2>" + t("verseDay") + '</h2><div class="card votd"><p class="reader" dir="ltr">“' + esc(v.text) + '”</p><p class="small muted">' + esc(prettyRef("Ps " + v.ch + ":" + v.n)) + "</p></div>";
+      load("data/verses.json").then(function (verses) {
+        var v = verses[(jdn(now) * 7) % verses.length], box = document.getElementById("votd");
+        var vl = lang === "ar" ? (["de", "en", "nl"].indexOf(textLang) >= 0 ? textLang : "de") : lang;
+        if (v && box) box.innerHTML = "<h2>" + t("verseDay") + '</h2><div class="card votd"><p class="reader" dir="ltr">“' + esc(v[vl] || v.en) + '”</p><p class="small muted">' + esc(L(v.ref)) + "</p></div>";
       }).catch(function () {});
     });
   }
