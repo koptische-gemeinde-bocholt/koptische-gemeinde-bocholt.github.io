@@ -38,6 +38,7 @@ h3{font-size:1.05rem;margin:1em 0 .3em}
 .btn.alt{background:#fff;color:var(--red);border:1px solid var(--red)}
 .svc{display:flex;justify-content:space-between;align-items:center;gap:10px;flex-wrap:wrap;border-top:1px solid var(--line);padding:10px 0}
 .svc:first-child{border-top:none}
+.svc.card{padding:16px 20px;border-top:1px solid var(--line)}
 .svc .when{font-weight:650}
 .next{border-left:5px solid var(--gold)}
 [dir=rtl] .next{border-left:1px solid var(--line);border-right:5px solid var(--gold)}
