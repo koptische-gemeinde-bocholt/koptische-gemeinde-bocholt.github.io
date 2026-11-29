@@ -23,7 +23,7 @@
       links: "Nützliche Links", "foot.texts": "Bibeltexte: King James Version und Elberfelder 1905 (gemeinfrei). Es werden keine Cookies und keine Tracker verwendet.",
       "foot.unofficial": "Gemeinde-Website · Inhalte ohne Gewähr.",
       days: ["Sonntag", "Montag", "Dienstag", "Mittwoch", "Donnerstag", "Freitag", "Samstag"],
-      arNote: "", textLang: "Textsprache", openPdf: "Im Browser öffnen", downloadPdf: "Herunterladen", pdfHint: "Tipp: Auf den Inhaltsverzeichnis-Seiten kann man auf ein Kapitel tippen. Die Datei ist groß, am besten im WLAN öffnen."
+      arNote: "", textLang: "Textsprache", todayCard: "Heute in der Kirche", readings: "Lesungen von heute (Katameros)", saint: "Heilige des Tages (Synaxarium)", stTakla: "Mehr auf St-Takla.org", openPdf: "Im Browser öffnen", downloadPdf: "Herunterladen", pdfHint: "Tipp: Auf den Inhaltsverzeichnis-Seiten kann man auf ein Kapitel tippen. Die Datei ist groß, am besten im WLAN öffnen."
     },
     en: {
       "nav.home": "Home", "nav.services": "Services", "nav.books": "Prayer books", "nav.calendar": "Calendar", "nav.links": "Links",
@@ -44,7 +44,29 @@
       links: "Useful links", "foot.texts": "Bible texts: King James Version and Elberfelder 1905 (public domain). No cookies, no trackers.",
       "foot.unofficial": "Community website · information without guarantee.",
       days: ["Sunday", "Monday", "Tuesday", "Wednesday", "Thursday", "Friday", "Saturday"],
-      arNote: "", textLang: "Text language", openPdf: "Open in browser", downloadPdf: "Download", pdfHint: "Tip: on the index pages you can tap a chapter. The file is large, best opened on Wi-Fi."
+      arNote: "", textLang: "Text language", todayCard: "Today in the Church", readings: "Today's readings (Katameros)", saint: "Saint of the day (Synaxarium)", stTakla: "More on St-Takla.org", openPdf: "Open in browser", downloadPdf: "Download", pdfHint: "Tip: on the index pages you can tap a chapter. The file is large, best opened on Wi-Fi."
+    },
+    nl: {
+      "nav.home": "Start", "nav.services": "Diensten", "nav.books": "Gebedenboeken", "nav.calendar": "Kalender", "nav.links": "Links",
+      welcome: "Hartelijk welkom", welcomeText: "Wij zijn de Koptisch-Orthodoxe gemeenschap in Bocholt. Iedereen is van harte welkom bij onze diensten.",
+      nextService: "Volgende dienst", allServices: "Alle diensten", place: "Locatie", route: "Route plannen",
+      openOsm: "Openen in OpenStreetMap", today: "Vandaag", copticDate: "Koptische datum", prayNow: "Nu bidden",
+      weekly: "Elke week", upcoming: "Komende data", addCal: "In agenda", addAll: "Alle wekelijkse diensten in mijn agenda",
+      provisional: "voorlopig – nog niet bevestigd", noServices: "De tijden worden hier binnenkort gepubliceerd.",
+      books: "Gebedenboeken", booksIntro: "Gebeden voor elke dag. Later komen er meer boeken bij.",
+      hours: "De gebedsuren", hourNow: "nu", psalms: "Psalmen", gospel: "Evangelie", watch: "Nachtwake",
+      readAll: "Alle psalmen lezen", structure: "Opbouw van elk uur",
+      structureText: "Onze Vader · Dankgebed · Psalm 50 (51) · Psalmen van het uur · Evangelie · Litanieën · Trisagion · Geloofsbelijdenis · Absolutie · Slotgebed",
+      textSrc: "Bijbeltekst: Statenvertaling (publiek domein). Psalmen in de Agpeya volgens de nummering van de Septuagint, tussen haakjes de huidige nummering.",
+      fullText: "De volledige tekst van alle gebeden vindt u in uw Agpeya of online:",
+      back: "← terug", fontBigger: "A+", fontSmaller: "A−",
+      calendar: "Koptische kalender", seasonNow: "Kerkelijke tijd", feasts: "Feesten en vasten", date: "Datum", event: "Feest / vasten",
+      noSeason: "Gewone tijd", wedfri: "Woensdag en vrijdag zijn vastendagen (behalve in de vijftig dagen na Pasen en van Kerstmis tot Epifanie).",
+      links: "Nuttige links", "foot.texts": "Bijbelteksten: King James, Elberfelder 1905 en Statenvertaling (publiek domein). Geen cookies, geen trackers.",
+      "foot.unofficial": "Website van de gemeenschap · informatie zonder garantie.",
+      days: ["zondag", "maandag", "dinsdag", "woensdag", "donderdag", "vrijdag", "zaterdag"],
+      arNote: "", textLang: "Teksttaal", openPdf: "Openen in browser", downloadPdf: "Downloaden", pdfHint: "Tip: op de inhoudspagina's kunt u op een hoofdstuk tikken. Het bestand is groot, open het bij voorkeur via wifi.",
+      todayCard: "Vandaag in de kerk", readings: "Lezingen van vandaag (Katameros)", saint: "Heilige van de dag (Synaxarium)", stTakla: "Meer op St-Takla.org"
     },
     ar: {
       "nav.home": "الرئيسية", "nav.services": "القداسات", "nav.books": "كتب الصلاة", "nav.calendar": "التقويم", "nav.links": "روابط",
@@ -65,18 +87,18 @@
       links: "روابط مفيدة", "foot.texts": "نصوص الكتاب المقدس: King James و Elberfelder 1905 (ملك عام). لا توجد ملفات تعريف ارتباط ولا تتبّع.",
       "foot.unofficial": "موقع الكنيسة · المعلومات بدون ضمان.",
       days: ["الأحد", "الاثنين", "الثلاثاء", "الأربعاء", "الخميس", "الجمعة", "السبت"],
-      arNote: "", textLang: "لغة النص", openPdf: "فتح في المتصفح", downloadPdf: "تحميل", pdfHint: "ملاحظة: في صفحات الفهرس يمكنك الضغط على أي جزء. الملف كبير، يفضّل فتحه على الواي فاي."
+      arNote: "", textLang: "لغة النص", todayCard: "اليوم في الكنيسة", readings: "قراءات اليوم (القطمارس)", saint: "سنكسار اليوم", stTakla: "المزيد على موقع الأنبا تكلا", openPdf: "فتح في المتصفح", downloadPdf: "تحميل", pdfHint: "ملاحظة: في صفحات الفهرس يمكنك الضغط على أي جزء. الملف كبير، يفضّل فتحه على الواي فاي."
     }
   };
 
-  var LANGS = ["de", "ar", "en"];
+  var LANGS = ["de", "ar", "en", "nl"];
   var lang = localStorage.getItem("lang") || (navigator.language || "de").slice(0, 2);
   if (LANGS.indexOf(lang) < 0) lang = "de";
-  var textLang = localStorage.getItem("textLang") || (lang === "en" ? "en" : "de");
+  var textLang = localStorage.getItem("textLang") || (lang === "en" || lang === "nl" ? lang : "de");
   var fontScale = parseFloat(localStorage.getItem("fontScale") || "1");
 
   function t(k) { return (T[lang] && T[lang][k]) || T.de[k] || k; }
-  function L(obj) { if (!obj) return ""; if (typeof obj === "string") return obj; return obj[lang] || obj.de || obj.en || ""; }
+  function L(obj) { if (!obj) return ""; if (typeof obj === "string") return obj; return obj[lang] || (lang === "nl" ? obj.en : "") || obj.de || obj.en || ""; }
   function esc(s) { return String(s).replace(/[&<>"']/g, function (c) { return { "&": "&amp;", "<": "&lt;", ">": "&gt;", '"': "&quot;", "'": "&#39;" }[c]; }); }
   var app = document.getElementById("app");
 
@@ -88,16 +110,17 @@
   }
 
   // ---------- Dates ----------
+  function locale() { return { ar: "ar-EG", en: "en-GB", nl: "nl-NL" }[lang] || "de-DE"; }
   function pad(n) { return (n < 10 ? "0" : "") + n; }
   function ymd(d) { return d.getFullYear() + "-" + pad(d.getMonth() + 1) + "-" + pad(d.getDate()); }
   function addDays(d, n) { var x = new Date(d.getFullYear(), d.getMonth(), d.getDate() + n); return x; }
   function dayOnly(d) { return new Date(d.getFullYear(), d.getMonth(), d.getDate()); }
   function fmtDate(d) {
-    var loc = lang === "ar" ? "ar-EG" : lang === "en" ? "en-GB" : "de-DE";
+    var loc = locale();
     return d.toLocaleDateString(loc, { weekday: "long", day: "numeric", month: "long", year: "numeric" });
   }
   function fmtShort(d) {
-    var loc = lang === "ar" ? "ar-EG" : lang === "en" ? "en-GB" : "de-DE";
+    var loc = locale();
     return d.toLocaleDateString(loc, { weekday: "short", day: "numeric", month: "short", year: "numeric" });
   }
 
@@ -117,6 +140,7 @@
   var CMONTHS = {
     de: ["Thout", "Paopi", "Hathor", "Koiak", "Tobi", "Meschir", "Paremhat", "Parmuti", "Paschons", "Paoni", "Epip", "Mesori", "Nasie"],
     en: ["Thout", "Paopi", "Hathor", "Koiak", "Tobi", "Meshir", "Paremhat", "Parmouti", "Pashons", "Paoni", "Epip", "Mesori", "Nasie"],
+    nl: ["Thout", "Paopi", "Hathor", "Koiak", "Tobi", "Mechir", "Paremhat", "Parmoeti", "Pasjons", "Paoni", "Epip", "Mesori", "Nasie"],
     ar: ["توت", "بابه", "هاتور", "كيهك", "طوبه", "أمشير", "برمهات", "برمودة", "بشنس", "بؤونة", "أبيب", "مسرى", "النسيء"]
   };
   function copticString(d) {
@@ -131,38 +155,38 @@
     var month = Math.floor((d + e + 114) / 31), day = ((d + e + 114) % 31) + 1;
     return new Date(y, month - 1, day + 13);
   }
-  function N(de, en, ar) { return { de: de, en: en, ar: ar }; }
+  function N(de, en, ar, nl) { return { de: de, en: en, ar: ar, nl: nl || en }; }
   // Returns list of {start, end, name, kind} for one Gregorian year (+ spill-over)
   function churchYear(y) {
     var E = easter(y), out = [];
     function add(s, e, name, kind) { out.push({ start: dayOnly(s), end: dayOnly(e || s), name: name, kind: kind }); }
     function F(m, d) { return new Date(y, m - 1, d); }
-    add(F(1, 7), null, N("Weihnachten (Geburt Christi)", "Nativity of Christ", "عيد الميلاد المجيد"), "feast");
-    add(F(1, 14), null, N("Beschneidung des Herrn", "Circumcision of the Lord", "عيد الختان"), "feast");
-    add(F(1, 19), null, N("Epiphanie (Taufe Christi)", "Theophany (Baptism of Christ)", "عيد الغطاس"), "feast");
-    add(F(1, 21), null, N("Hochzeit zu Kana", "Wedding at Cana", "عرس قانا الجليل"), "feast");
-    add(F(2, 15), null, N("Darstellung des Herrn im Tempel", "Entrance into the Temple", "دخول المسيح الهيكل"), "feast");
-    add(addDays(E, -69), addDays(E, -67), N("Jonasfasten", "Fast of Jonah", "صوم يونان"), "fast");
-    add(addDays(E, -55), addDays(E, -8), N("Großes Fasten", "Great Lent", "الصوم الكبير"), "fast");
-    add(F(4, 7), null, N("Verkündigung", "Annunciation", "عيد البشارة"), "feast");
-    add(addDays(E, -7), null, N("Palmsonntag", "Palm Sunday", "أحد الشعانين"), "feast");
-    add(addDays(E, -6), addDays(E, -1), N("Karwoche (Passionswoche)", "Holy Week (Pascha)", "أسبوع الآلام"), "fast");
-    add(addDays(E, -3), null, N("Gründonnerstag", "Covenant Thursday", "خميس العهد"), "feast");
-    add(addDays(E, -2), null, N("Karfreitag", "Good Friday", "الجمعة العظيمة"), "fast");
-    add(E, null, N("Ostern (Auferstehung)", "Easter (Resurrection)", "عيد القيامة المجيد"), "feast");
-    add(addDays(E, 1), addDays(E, 49), N("Die heiligen fünfzig Tage", "The Holy Fifty Days", "الخماسين المقدسة"), "joy");
-    add(addDays(E, 39), null, N("Christi Himmelfahrt", "Ascension", "عيد الصعود"), "feast");
-    add(addDays(E, 49), null, N("Pfingsten", "Pentecost", "عيد العنصرة"), "feast");
-    if (addDays(E, 50) <= F(7, 11)) add(addDays(E, 50), F(7, 11), N("Apostelfasten", "Apostles' Fast", "صوم الرسل"), "fast");
-    add(F(7, 12), null, N("Fest der Apostel Petrus und Paulus", "Feast of Sts. Peter and Paul", "عيد الرسل"), "feast");
-    add(F(6, 1), null, N("Einzug Christi in Ägypten", "Entry of Christ into Egypt", "دخول المسيح أرض مصر"), "feast");
-    add(F(8, 7), F(8, 21), N("Fasten der Jungfrau Maria", "Fast of St. Mary", "صوم السيدة العذراء"), "fast");
-    add(F(8, 19), null, N("Verklärung", "Transfiguration", "عيد التجلي"), "feast");
-    add(F(8, 22), null, N("Aufnahme der Jungfrau Maria", "Assumption of St. Mary", "عيد صعود جسد السيدة العذراء"), "feast");
+    add(F(1, 7), null, N("Weihnachten (Geburt Christi)", "Nativity of Christ", "عيد الميلاد المجيد", "Kerstmis (Geboorte van Christus)"), "feast");
+    add(F(1, 14), null, N("Beschneidung des Herrn", "Circumcision of the Lord", "عيد الختان", "Besnijdenis van de Heer"), "feast");
+    add(F(1, 19), null, N("Epiphanie (Taufe Christi)", "Theophany (Baptism of Christ)", "عيد الغطاس", "Epifanie (Doop van Christus)"), "feast");
+    add(F(1, 21), null, N("Hochzeit zu Kana", "Wedding at Cana", "عرس قانا الجليل", "Bruiloft te Kana"), "feast");
+    add(F(2, 15), null, N("Darstellung des Herrn im Tempel", "Entrance into the Temple", "دخول المسيح الهيكل", "Opdracht van de Heer in de tempel"), "feast");
+    add(addDays(E, -69), addDays(E, -67), N("Jonasfasten", "Fast of Jonah", "صوم يونان", "Vasten van Jona"), "fast");
+    add(addDays(E, -55), addDays(E, -8), N("Großes Fasten", "Great Lent", "الصوم الكبير", "Grote Vasten"), "fast");
+    add(F(4, 7), null, N("Verkündigung", "Annunciation", "عيد البشارة", "Annunciatie (Maria-Boodschap)"), "feast");
+    add(addDays(E, -7), null, N("Palmsonntag", "Palm Sunday", "أحد الشعانين", "Palmzondag"), "feast");
+    add(addDays(E, -6), addDays(E, -1), N("Karwoche (Passionswoche)", "Holy Week (Pascha)", "أسبوع الآلام", "Goede Week (Pascha)"), "fast");
+    add(addDays(E, -3), null, N("Gründonnerstag", "Covenant Thursday", "خميس العهد", "Witte Donderdag"), "feast");
+    add(addDays(E, -2), null, N("Karfreitag", "Good Friday", "الجمعة العظيمة", "Goede Vrijdag"), "fast");
+    add(E, null, N("Ostern (Auferstehung)", "Easter (Resurrection)", "عيد القيامة المجيد", "Pasen (Opstanding)"), "feast");
+    add(addDays(E, 1), addDays(E, 49), N("Die heiligen fünfzig Tage", "The Holy Fifty Days", "الخماسين المقدسة", "De heilige vijftig dagen"), "joy");
+    add(addDays(E, 39), null, N("Christi Himmelfahrt", "Ascension", "عيد الصعود", "Hemelvaart"), "feast");
+    add(addDays(E, 49), null, N("Pfingsten", "Pentecost", "عيد العنصرة", "Pinksteren"), "feast");
+    if (addDays(E, 50) <= F(7, 11)) add(addDays(E, 50), F(7, 11), N("Apostelfasten", "Apostles' Fast", "صوم الرسل", "Vasten van de Apostelen"), "fast");
+    add(F(7, 12), null, N("Fest der Apostel Petrus und Paulus", "Feast of Sts. Peter and Paul", "عيد الرسل", "Feest van de HH. Petrus en Paulus"), "feast");
+    add(F(6, 1), null, N("Einzug Christi in Ägypten", "Entry of Christ into Egypt", "دخول المسيح أرض مصر", "Intocht van Christus in Egypte"), "feast");
+    add(F(8, 7), F(8, 21), N("Fasten der Jungfrau Maria", "Fast of St. Mary", "صوم السيدة العذراء", "Vasten van de H. Maagd Maria"), "fast");
+    add(F(8, 19), null, N("Verklärung", "Transfiguration", "عيد التجلي", "Gedaanteverandering"), "feast");
+    add(F(8, 22), null, N("Aufnahme der Jungfrau Maria", "Assumption of St. Mary", "عيد صعود جسد السيدة العذراء", "Tenhemelopneming van de H. Maagd Maria"), "feast");
     var nay = copticFromJdn(jdn(F(9, 11))).d === 1 ? F(9, 11) : F(9, 12);
-    add(nay, null, N("Nayrouz (Koptisches Neujahr)", "Nayrouz (Coptic New Year)", "عيد النيروز"), "feast");
-    add(addDays(nay, 16), null, N("Fest des Kreuzes", "Feast of the Cross", "عيد الصليب"), "feast");
-    add(F(11, 25), new Date(y + 1, 0, 6), N("Weihnachtsfasten", "Nativity Fast", "صوم الميلاد"), "fast");
+    add(nay, null, N("Nayrouz (Koptisches Neujahr)", "Nayrouz (Coptic New Year)", "عيد النيروز", "Nayrouz (Koptisch Nieuwjaar)"), "feast");
+    add(addDays(nay, 16), null, N("Fest des Kreuzes", "Feast of the Cross", "عيد الصليب", "Feest van het Kruis"), "feast");
+    add(F(11, 25), new Date(y + 1, 0, 6), N("Weihnachtsfasten", "Nativity Fast", "صوم الميلاد", "Kerstvasten"), "fast");
     out.sort(function (a, b) { return a.start - b.start; });
     return out;
   }
@@ -217,7 +241,7 @@
     setTimeout(function () { URL.revokeObjectURL(a.href); a.remove(); }, 500);
   }
   function timeRange(o) {
-    var loc = lang === "ar" ? "ar-EG" : lang === "en" ? "en-GB" : "de-DE";
+    var loc = locale();
     var f = { hour: "2-digit", minute: "2-digit" };
     return o.start.toLocaleTimeString(loc, f) + " – " + o.end.toLocaleTimeString(loc, f);
   }
@@ -244,12 +268,17 @@
 
   // ---------- Views ----------
   function viewHome() {
-    return Promise.all([load("data/church.json"), load("books/index.json")]).then(function (r) {
-      var church = r[0], books = r[1], occ = occurrences(church, 60), now = new Date();
+    return Promise.all([load("data/church.json"), load("books/index.json"), load("data/links.json")]).then(function (r) {
+      var church = r[0], books = r[1], links = r[2], occ = occurrences(church, 60), now = new Date();
+      function tagLink(tag, label) {
+        var l = links.filter(function (x) { return x.tag === tag; })[0];
+        return l ? '<a class="btn alt" target="_blank" rel="noopener" href="' + esc(l.url) + '">' + t(label) + "</a>" : "";
+      }
       var seasons = seasonsOn(now).filter(function (s) { return s.kind !== "feast" || +s.start === +dayOnly(now); });
       var h = '<section class="card hero"><h1>' + t("welcome") + '</h1><p>' + t("welcomeText") + "</p>" +
         '<p class="muted small">' + t("today") + ": " + esc(fmtDate(now)) + " · " + esc(copticString(now)) +
         (seasons.length ? " · " + seasons.map(function (s) { return esc(L(s.name)); }).join(", ") : "") + "</p></section>";
+      h += "<h2>" + t("todayCard") + '</h2><div class="card"><p>' + tagLink("readings", "readings") + tagLink("saint", "saint") + '</p><p class="small"><a href="#links">' + t("stTakla") + " →</a></p></div>";
       h += "<h2>" + t("nextService") + "</h2>";
       if (occ.length) {
         h += svcRow(occ[0], 0, true);
@@ -300,7 +329,7 @@
   }
   function textControls() {
     var h = '<div class="small muted" style="margin:6px 0">' + t("textLang") + ": ";
-    ["de", "en"].forEach(function (l) { h += '<button class="chip' + (textLang === l ? " on" : "") + '" data-tl="' + l + '">' + (l === "de" ? "Deutsch" : "English") + "</button> "; });
+    ["de", "en", "nl"].forEach(function (l) { h += '<button class="chip' + (textLang === l ? " on" : "") + '" data-tl="' + l + '">' + { de: "Deutsch", en: "English", nl: "Nederlands" }[l] + "</button> "; });
     h += ' <button class="chip" data-fs="-1">' + t("fontSmaller") + '</button> <button class="chip" data-fs="1">' + t("fontBigger") + "</button></div>";
     return h;
   }
@@ -316,6 +345,7 @@
     var names = {
       de: { Ps: "Psalm", Matt: "Matthäus", Mark: "Markus", Luke: "Lukas", John: "Johannes" },
       en: { Ps: "Psalm", Matt: "Matthew", Mark: "Mark", Luke: "Luke", John: "John" },
+      nl: { Ps: "Psalm", Matt: "Matteüs", Mark: "Marcus", Luke: "Lucas", John: "Johannes" },
       ar: { Ps: "مزمور", Matt: "متى", Mark: "مرقس", Luke: "لوقا", John: "يوحنا" }
     };
     var p = ref.split(" "); return ((names[lang] || names.de)[p[0]] || p[0]) + " " + p.slice(1).join(" ");
@@ -353,7 +383,7 @@
       var parts = hour.watches || [hour];
       var h2 = '<a class="back" href="#books/agpeya">' + t("back") + "</a><h1>" + esc(L(hour.name)) + '</h1><p class="muted">' + esc(L(hour.theme)) + "</p>" + textControls();
       if (lang === "ar") h2 += '<div class="card small"><p>' + t("fullText") + "</p>" + linkList + "</div>";
-      h2 += '<div class="card reader">' + renderRef(bible, data.common.lordsPrayer, L(N("Das Vaterunser", "The Lord's Prayer", "الصلاة الربانية"))) +
+      h2 += '<div class="card reader">' + renderRef(bible, data.common.lordsPrayer, L(N("Das Vaterunser", "The Lord's Prayer", "الصلاة الربانية", "Het Onze Vader"))) +
         renderRef(bible, data.common.ps50.ref, "Ps 50 (51)") + "</div>";
       parts.forEach(function (w, wi) {
         if (hour.watches) h2 += "<h2>" + esc(L(w.name)) + "</h2>";
@@ -465,7 +495,7 @@
     p.catch(function (e) { app.innerHTML = '<p class="warn">Error: ' + esc(e.message) + "</p>"; });
   }
   document.querySelectorAll("[data-lang]").forEach(function (b) {
-    b.onclick = function () { lang = b.dataset.lang; localStorage.setItem("lang", lang); if (lang === "en") textLang = "en"; if (lang === "de") textLang = "de"; applyLang(); route(); };
+    b.onclick = function () { lang = b.dataset.lang; localStorage.setItem("lang", lang); if (lang !== "ar") { textLang = lang; localStorage.setItem("textLang", textLang); } applyLang(); route(); };
   });
   window.addEventListener("hashchange", function () { route(); window.scrollTo(0, 0); });
   applyLang(); route();

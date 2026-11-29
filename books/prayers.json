@@ -1,19 +1,55 @@
 {
   "sections": [
     {
-      "title": { "de": "Das Vaterunser", "en": "The Lord's Prayer", "ar": "الصلاة الربانية" },
-      "blocks": [ { "type": "ref", "ref": "Matt 6:9-13" } ]
-    },
-    {
-      "title": { "de": "Psalm 50 (51) – Bußpsalm", "en": "Psalm 50 (51) – Psalm of repentance", "ar": "المزمور الخمسون" },
+      "title": {
+        "de": "Das Vaterunser",
+        "en": "The Lord's Prayer",
+        "ar": "الصلاة الربانية",
+        "nl": "Het Onze Vader"
+      },
       "blocks": [
-        { "type": "text", "text": { "de": "Dieser Psalm wird in jeder Stunde der Agpeya gebetet.", "en": "This psalm is prayed in every hour of the Agpeya.", "ar": "يُصلّى هذا المزمور في كل ساعة من الأجبية." } },
-        { "type": "ref", "ref": "Ps 51" }
+        {
+          "type": "ref",
+          "ref": "Matt 6:9-13"
+        }
       ]
     },
     {
-      "title": { "de": "Lobgesang des Simeon", "en": "Song of Simeon", "ar": "تسبحة سمعان الشيخ" },
-      "blocks": [ { "type": "ref", "ref": "Luke 2:29-32" } ]
+      "title": {
+        "de": "Psalm 50 (51) – Bußpsalm",
+        "en": "Psalm 50 (51) – Psalm of repentance",
+        "ar": "المزمور الخمسون",
+        "nl": "Psalm 50 (51) – Boetepsalm"
+      },
+      "blocks": [
+        {
+          "type": "text",
+          "text": {
+            "de": "Dieser Psalm wird in jeder Stunde der Agpeya gebetet.",
+            "en": "This psalm is prayed in every hour of the Agpeya.",
+            "ar": "يُصلّى هذا المزمور في كل ساعة من الأجبية.",
+            "nl": "Deze psalm wordt in elk uur van de Agpeya gebeden."
+          }
+        },
+        {
+          "type": "ref",
+          "ref": "Ps 51"
+        }
+      ]
+    },
+    {
+      "title": {
+        "de": "Lobgesang des Simeon",
+        "en": "Song of Simeon",
+        "ar": "تسبحة سمعان الشيخ",
+        "nl": "Lofzang van Simeon"
+      },
+      "blocks": [
+        {
+          "type": "ref",
+          "ref": "Luke 2:29-32"
+        }
+      ]
     }
   ]
 }

@@ -2,24 +2,34 @@
   "name": {
     "de": "Koptisch-Orthodoxe Gemeinde Bocholt",
     "en": "Coptic Orthodox Church Bocholt",
-    "ar": "كنيسة الأقباط الأرثوذكس في بوخولت"
+    "ar": "كنيسة الأقباط الأرثوذكس في بوخولت",
+    "nl": "Koptisch-Orthodoxe Gemeenschap Bocholt"
   },
   "placeholder": true,
   "address": {
-    "lines": ["Adresse folgt", "46395 Bocholt"],
+    "lines": [
+      "Adresse folgt",
+      "46395 Bocholt"
+    ],
     "mapQuery": "Bocholt, Germany"
   },
   "note": {
     "de": "Bitte vor dem Besuch die aktuellen Zeiten bestätigen.",
     "en": "Please confirm the current times before you visit.",
-    "ar": "يرجى التأكد من المواعيد قبل الحضور."
+    "ar": "يرجى التأكد من المواعيد قبل الحضور.",
+    "nl": "Controleer a.u.b. de actuele tijden voor uw bezoek."
   },
   "weekly": [
     {
       "day": 0,
       "start": "09:00",
       "end": "12:00",
-      "title": { "de": "Heilige Liturgie", "en": "Divine Liturgy", "ar": "القداس الإلهي" }
+      "title": {
+        "de": "Heilige Liturgie",
+        "en": "Divine Liturgy",
+        "ar": "القداس الإلهي",
+        "nl": "Heilige Liturgie"
+      }
     }
   ],
   "special": [],
