@@ -20,6 +20,7 @@ Edit `data/church.json`:
 - `special`: one-off services, for example
   `{ "date": "2027-01-06", "start": "20:00", "end": "01:00", "title": { "de": "Weihnachtsliturgie", "en": "Nativity Liturgy", "ar": "قداس عيد الميلاد" } }`
 - `address.lines` and `address.mapQuery`: the address shown and used for directions.
+- `announcements`: news shown on the home page, e.g. `{ "date": "2026-12-01", "until": "2026-12-24", "text": { "de": "…", "en": "…", "ar": "…", "nl": "…" } }`.
 - Set `"placeholder": false` once the times are confirmed (this removes the "provisional" label).
 
 ## How to add a book
