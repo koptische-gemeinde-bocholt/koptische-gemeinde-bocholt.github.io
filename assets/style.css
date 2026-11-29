@@ -81,3 +81,21 @@ td,th{padding:7px 6px;border-bottom:1px solid var(--line);text-align:start;verti
 .votd .reader{font-style:italic;margin:0}
 .faq summary{cursor:pointer;font-weight:650;color:var(--red);list-style-position:outside}
 .faq p{margin:.6em 0 0}
+/* accessibility + dark mode */
+:focus-visible{outline:3px solid var(--gold);outline-offset:2px}
+html{scroll-behavior:smooth}
+.totop{position:fixed;bottom:16px;inset-inline-end:16px;width:44px;height:44px;border-radius:50%;border:none;background:var(--red);color:#fff;font-size:1.2rem;box-shadow:var(--shadow);cursor:pointer;opacity:0;pointer-events:none;transition:opacity .2s}
+.totop.show{opacity:1;pointer-events:auto}
+@media (prefers-color-scheme:dark){
+  :root{--bg:#1b1716;--card:#262020;--ink:#efe7e2;--muted:#b9aca5;--line:#3d3432;--gold-soft:#4a3b1c;--shadow:none}
+  a{color:#e9a9b1}
+  .tabs{background:#231d1c}
+  .tabs a.active{color:#e9a9b1}
+  h1,.tile strong,.reader h3,.season,.faq summary{color:#eaa3ad}
+  .chip,.calgrid .day,.pdf{background:#2d2625;color:var(--ink)}
+  .btn.alt{background:transparent;color:#eaa3ad;border-color:#eaa3ad}
+  .warn{background:#3a3020;border-color:#5a4a2a}
+  .badge{color:#f0d58a}
+  .calgrid .day.fast{background:#332b26}.calgrid .day.joy{background:#26331f}
+  .daybox{background:#1f1a19}
+}
