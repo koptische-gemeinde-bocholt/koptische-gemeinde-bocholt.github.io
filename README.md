@@ -59,6 +59,7 @@ A PDF can also be a book: put it in `books/files/` and add an entry with `"kind"
 - English Bible text: King James Version (public domain).
 - German Bible text: Elberfelder Bibel 1905 (public domain).
 - The order of psalms and gospels in each Agpeya hour is the traditional order of the Coptic Orthodox Church.
+- `books/files/annual-rite-hymns.pdf`: hymn book by Osama Lotfy, published with permission.
 - `books/files/annual-liturgies.pdf`: the community's own liturgy slides, published with the community's permission.
 - Prayer texts such as the Creed, litanies and absolutions are not included; the site links to official online sources instead.
 
