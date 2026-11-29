@@ -31,6 +31,22 @@
     }
   },
   {
+    "id": "annual-rite-hymns",
+    "kind": "pdf",
+    "file": "books/files/annual-rite-hymns.pdf",
+    "sizeMB": 4,
+    "title": {
+      "de": "Der jährliche Ritus – Hymnen mit Melodiezeichen",
+      "en": "The annual rite – hymns with melody marks",
+      "ar": "الطقس السنوي – الألحان بالهزات"
+    },
+    "subtitle": {
+      "de": "Hymnenbuch für das ganze Jahr (Arabisch/Koptisch), von Osama Lotfy",
+      "en": "Hymn book for the whole year (Arabic/Coptic), by Osama Lotfy",
+      "ar": "كتاب الألحان للسنة كلها – أسامة لطفي"
+    }
+  },
+  {
     "id": "prayers",
     "kind": "generic",
     "file": "books/prayers.json",
