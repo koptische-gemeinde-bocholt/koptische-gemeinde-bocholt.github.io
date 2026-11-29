@@ -65,5 +65,5 @@ A PDF can also be a book: put it in `books/files/` and add an entry with `"kind"
 
 ## Publishing
 
-The site is published with GitHub Pages by `.github/workflows/pages.yml` on every push to `main`.
+The site is published with GitHub Pages directly from the `main` branch on every push.
 To test locally: `python -m http.server` in this folder, then open http://localhost:8000.
