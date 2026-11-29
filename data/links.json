@@ -1,17 +1,244 @@
 [
-  { "url": "https://kopten.de/", "agpeya": false,
-    "title": { "de": "Koptisch-Orthodoxe Kirche in Deutschland", "en": "Coptic Orthodox Church in Germany", "ar": "الكنيسة القبطية الأرثوذكسية في ألمانيا" },
-    "desc": { "de": "Diözesen, Gemeinden, Kalender", "en": "Dioceses, communities, calendar", "ar": "الإيبارشيات والكنائس والتقويم" } },
-  { "url": "https://copticchurch.net/liturgy/agpeya/index.html", "agpeya": true,
-    "title": { "de": "Agpeya online (Englisch)", "en": "Agpeya online (English)", "ar": "الأجبية أونلاين (إنجليزي)" },
-    "desc": { "de": "copticchurch.net", "en": "copticchurch.net", "ar": "copticchurch.net" } },
-  { "url": "https://st-takla.org/", "agpeya": true,
-    "title": { "de": "St-Takla.org (Arabisch): Agpeya, Bibel, Lesungen", "en": "St-Takla.org (Arabic): Agpeya, Bible, readings", "ar": "موقع الأنبا تكلا: الأجبية والكتاب المقدس والقراءات" },
-    "desc": { "de": "Arabischer Text der Agpeya", "en": "Arabic text of the Agpeya", "ar": "النص العربي للأجبية" } },
-  { "url": "https://suscopts.org/coptic-reader", "agpeya": true,
-    "title": { "de": "Coptic Reader App", "en": "Coptic Reader app", "ar": "تطبيق Coptic Reader" },
-    "desc": { "de": "Agpeya, Liturgie und Lesungen in mehreren Sprachen", "en": "Agpeya, liturgy and readings in many languages", "ar": "الأجبية والقداس والقراءات بعدة لغات" } },
-  { "url": "https://st-takla.org/zJ/index.php/en-readings-katamaros", "agpeya": false,
-    "title": { "de": "Tägliche Lesungen (Katameros)", "en": "Daily readings (Katameros)", "ar": "قراءات اليوم (القطمارس)" },
-    "desc": { "de": "St-Takla.org", "en": "St-Takla.org", "ar": "St-Takla.org" } }
+  {
+    "url": "https://kopten.de/",
+    "agpeya": false,
+    "title": {
+      "de": "Koptisch-Orthodoxe Kirche in Deutschland",
+      "en": "Coptic Orthodox Church in Germany",
+      "ar": "الكنيسة القبطية الأرثوذكسية في ألمانيا",
+      "nl": "Koptisch-Orthodoxe Kerk in Duitsland"
+    },
+    "desc": {
+      "de": "Diözesen, Gemeinden, Kalender",
+      "en": "Dioceses, communities, calendar",
+      "ar": "الإيبارشيات والكنائس والتقويم",
+      "nl": "Bisdommen, gemeenschappen, kalender"
+    }
+  },
+  {
+    "url": "https://copticchurch.net/liturgy/agpeya/index.html",
+    "agpeya": true,
+    "title": {
+      "de": "Agpeya online (Englisch)",
+      "en": "Agpeya online (English)",
+      "ar": "الأجبية أونلاين (إنجليزي)",
+      "nl": "Agpeya online (Engels)"
+    },
+    "desc": {
+      "de": "copticchurch.net",
+      "en": "copticchurch.net",
+      "ar": "copticchurch.net",
+      "nl": "copticchurch.net"
+    }
+  },
+  {
+    "url": "https://st-takla.org/",
+    "agpeya": true,
+    "title": {
+      "de": "St-Takla.org (Arabisch): Agpeya, Bibel, Lesungen",
+      "en": "St-Takla.org (Arabic): Agpeya, Bible, readings",
+      "ar": "موقع الأنبا تكلا: الأجبية والكتاب المقدس والقراءات",
+      "nl": "St-Takla.org (Arabisch): Agpeya, Bijbel, lezingen"
+    },
+    "desc": {
+      "de": "Arabischer Text der Agpeya",
+      "en": "Arabic text of the Agpeya",
+      "ar": "النص العربي للأجبية",
+      "nl": "Arabische tekst van de Agpeya"
+    }
+  },
+  {
+    "url": "https://suscopts.org/coptic-reader",
+    "agpeya": true,
+    "title": {
+      "de": "Coptic Reader App",
+      "en": "Coptic Reader app",
+      "ar": "تطبيق Coptic Reader",
+      "nl": "Coptic Reader app"
+    },
+    "desc": {
+      "de": "Agpeya, Liturgie und Lesungen in mehreren Sprachen",
+      "en": "Agpeya, liturgy and readings in many languages",
+      "ar": "الأجبية والقداس والقراءات بعدة لغات",
+      "nl": "Agpeya, liturgie en lezingen in vele talen"
+    }
+  },
+  {
+    "url": "https://st-takla.org/zJ/index.php/en-readings-katamaros",
+    "agpeya": false,
+    "title": {
+      "de": "Tägliche Lesungen (Katameros)",
+      "en": "Daily readings (Katameros)",
+      "ar": "قراءات اليوم (القطمارس)",
+      "nl": "Dagelijkse lezingen (Katameros)"
+    },
+    "desc": {
+      "de": "St-Takla.org",
+      "en": "St-Takla.org",
+      "ar": "St-Takla.org",
+      "nl": "St-Takla.org"
+    },
+    "tag": "readings"
+  },
+  {
+    "url": "https://st-takla.org/Agpeya.html",
+    "agpeya": false,
+    "title": {
+      "de": "Agpeya (Arabisch, St-Takla)",
+      "en": "Agpeya (Arabic, St-Takla)",
+      "ar": "الأجبية – موقع الأنبا تكلا",
+      "nl": "Agpeya (Arabisch, St-Takla)"
+    },
+    "desc": {
+      "de": "St-Takla.org",
+      "en": "St-Takla.org",
+      "ar": "St-Takla.org",
+      "nl": "St-Takla.org"
+    }
+  },
+  {
+    "url": "https://st-takla.org/Multimedia/006-Agpeya-index.html",
+    "agpeya": false,
+    "title": {
+      "de": "Agpeya zum Anhören (Audio)",
+      "en": "Audio Agpeya",
+      "ar": "الأجبية مسموعة",
+      "nl": "Agpeya om te beluisteren (audio)"
+    },
+    "desc": {
+      "de": "St-Takla.org",
+      "en": "St-Takla.org",
+      "ar": "St-Takla.org",
+      "nl": "St-Takla.org"
+    }
+  },
+  {
+    "url": "https://st-takla.org/Multimedia/002-Hymns-index.html",
+    "agpeya": false,
+    "title": {
+      "de": "Koptische Hymnen (Audio)",
+      "en": "Coptic hymns (audio)",
+      "ar": "الألحان القبطية (صوت)",
+      "nl": "Koptische hymnen (audio)"
+    },
+    "desc": {
+      "de": "St-Takla.org",
+      "en": "St-Takla.org",
+      "ar": "St-Takla.org",
+      "nl": "St-Takla.org"
+    }
+  },
+  {
+    "url": "https://st-takla.org/zJ/index.php/en-synaxarion",
+    "agpeya": false,
+    "title": {
+      "de": "Heilige des Tages (Synaxarium)",
+      "en": "Saint of the day (Synaxarium)",
+      "ar": "سنكسار اليوم",
+      "nl": "Heilige van de dag (Synaxarium)"
+    },
+    "desc": {
+      "de": "St-Takla.org",
+      "en": "St-Takla.org",
+      "ar": "St-Takla.org",
+      "nl": "St-Takla.org"
+    },
+    "tag": "saint"
+  },
+  {
+    "url": "https://st-takla.org/Feastes-&-Special-Events/00-St-Takla.org_Orthodox-Monthly-Coptic-Calendar/00-Al-Natiga-Al-Keptia-Current-Year-index.html",
+    "agpeya": false,
+    "title": {
+      "de": "Koptischer Kalender (Monatsansicht)",
+      "en": "Coptic calendar (monthly)",
+      "ar": "النتيجة القبطية",
+      "nl": "Koptische kalender (per maand)"
+    },
+    "desc": {
+      "de": "St-Takla.org",
+      "en": "St-Takla.org",
+      "ar": "St-Takla.org",
+      "nl": "St-Takla.org"
+    }
+  },
+  {
+    "url": "https://st-takla.org/Holy-Bible_.html",
+    "agpeya": false,
+    "title": {
+      "de": "Bibel auf Arabisch",
+      "en": "Bible in Arabic",
+      "ar": "الكتاب المقدس",
+      "nl": "Bijbel in het Arabisch"
+    },
+    "desc": {
+      "de": "St-Takla.org",
+      "en": "St-Takla.org",
+      "ar": "St-Takla.org",
+      "nl": "St-Takla.org"
+    }
+  },
+  {
+    "url": "https://st-takla.org/Bibles/Holy-Bible.html",
+    "agpeya": false,
+    "title": {
+      "de": "Bibel auf Englisch",
+      "en": "Bible in English",
+      "ar": "الكتاب المقدس بالإنجليزية",
+      "nl": "Bijbel in het Engels"
+    },
+    "desc": {
+      "de": "St-Takla.org",
+      "en": "St-Takla.org",
+      "ar": "St-Takla.org",
+      "nl": "St-Takla.org"
+    }
+  },
+  {
+    "url": "https://st-takla.org/Prayers-Slawat/Online-Coptic-Prayer-Book-01-Index.html",
+    "agpeya": false,
+    "title": {
+      "de": "Gebete (Arabisch)",
+      "en": "Prayers (Arabic)",
+      "ar": "كتاب الصلوات",
+      "nl": "Gebeden (Arabisch)"
+    },
+    "desc": {
+      "de": "St-Takla.org",
+      "en": "St-Takla.org",
+      "ar": "St-Takla.org",
+      "nl": "St-Takla.org"
+    }
+  },
+  {
+    "url": "https://st-takla.org/Saints/Coptic-Saint-Hagiography-Kediseen-00-index.html",
+    "agpeya": false,
+    "title": {
+      "de": "Leben der Heiligen",
+      "en": "Lives of the saints",
+      "ar": "قاموس القديسين",
+      "nl": "Levens van de heiligen"
+    },
+    "desc": {
+      "de": "St-Takla.org",
+      "en": "St-Takla.org",
+      "ar": "St-Takla.org",
+      "nl": "St-Takla.org"
+    }
+  },
+  {
+    "url": "https://st-takla.org/Learn_Languages/01_Learn_Coptic-ta3leem-2ebty/Learn-Coptic_00-index_El-Fehres.html",
+    "agpeya": false,
+    "title": {
+      "de": "Koptisch lernen",
+      "en": "Learn Coptic",
+      "ar": "تعلم اللغة القبطية",
+      "nl": "Koptisch leren"
+    },
+    "desc": {
+      "de": "St-Takla.org",
+      "en": "St-Takla.org",
+      "ar": "St-Takla.org",
+      "nl": "St-Takla.org"
+    }
+  }
 ]

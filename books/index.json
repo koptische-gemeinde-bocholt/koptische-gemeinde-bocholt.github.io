@@ -6,12 +6,14 @@
     "title": {
       "de": "Agpeya – Stundengebet",
       "en": "Agpeya – Book of Hours",
-      "ar": "الأجبية – صلوات السواعي"
+      "ar": "الأجبية – صلوات السواعي",
+      "nl": "Agpeya – Getijdengebed"
     },
     "subtitle": {
       "de": "Die sieben Gebetszeiten des Tages",
       "en": "The seven daily prayer hours",
-      "ar": "صلوات السواعي السبع"
+      "ar": "صلوات السواعي السبع",
+      "nl": "De zeven gebedsuren van de dag"
     }
   },
   {
@@ -22,12 +24,14 @@
     "title": {
       "de": "Die jährlichen Liturgien",
       "en": "The annual liturgies",
-      "ar": "القداسات السنوية"
+      "ar": "القداسات السنوية",
+      "nl": "De jaarlijkse liturgieën"
     },
     "subtitle": {
       "de": "Liturgie, Hymnen und Gebete – Arabisch, Koptisch, Deutsch (Präsentation der Gemeinde)",
       "en": "Liturgy, hymns and prayers – Arabic, Coptic, German (our church's slides)",
-      "ar": "القداس والألحان والصلوات – عربي وقبطي وألماني (عرض الكنيسة)"
+      "ar": "القداس والألحان والصلوات – عربي وقبطي وألماني (عرض الكنيسة)",
+      "nl": "Liturgie, hymnen en gebeden – Arabisch, Koptisch, Duits (presentatie van onze kerk)"
     }
   },
   {
@@ -38,12 +42,14 @@
     "title": {
       "de": "Der jährliche Ritus – Hymnen mit Melodiezeichen",
       "en": "The annual rite – hymns with melody marks",
-      "ar": "الطقس السنوي – الألحان بالهزات"
+      "ar": "الطقس السنوي – الألحان بالهزات",
+      "nl": "De jaarlijkse ritus – hymnen met melodietekens"
     },
     "subtitle": {
       "de": "Hymnenbuch für das ganze Jahr (Arabisch/Koptisch), von Osama Lotfy",
       "en": "Hymn book for the whole year (Arabic/Coptic), by Osama Lotfy",
-      "ar": "كتاب الألحان للسنة كلها – أسامة لطفي"
+      "ar": "كتاب الألحان للسنة كلها – أسامة لطفي",
+      "nl": "Hymnenboek voor het hele jaar (Arabisch/Koptisch), door Osama Lotfy"
     }
   },
   {
@@ -53,12 +59,14 @@
     "title": {
       "de": "Kurze Gebete",
       "en": "Short prayers",
-      "ar": "صلوات قصيرة"
+      "ar": "صلوات قصيرة",
+      "nl": "Korte gebeden"
     },
     "subtitle": {
       "de": "Gebete aus der Heiligen Schrift",
       "en": "Prayers from Holy Scripture",
-      "ar": "صلوات من الكتاب المقدس"
+      "ar": "صلوات من الكتاب المقدس",
+      "nl": "Gebeden uit de Heilige Schrift"
     }
   }
 ]

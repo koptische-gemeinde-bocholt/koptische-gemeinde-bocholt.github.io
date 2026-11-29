@@ -1,733 +1,752 @@
 {
- "hours": [
-  {
-   "id": "prime",
-   "time": "06:00",
-   "name": {
-    "de": "Morgengebet (Erste Stunde)",
-    "en": "Morning Prayer (First Hour, Prime)",
-    "ar": "صلاة باكر"
-   },
-   "theme": {
-    "de": "Die Auferstehung Christi und das wahre Licht",
-    "en": "The Resurrection of Christ, the true Light",
-    "ar": "قيامة المسيح، النور الحقيقي"
-   },
-   "psalms": [
+  "hours": [
     {
-     "lxx": "1",
-     "ref": "Ps 1"
+      "id": "prime",
+      "time": "06:00",
+      "name": {
+        "de": "Morgengebet (Erste Stunde)",
+        "en": "Morning Prayer (First Hour, Prime)",
+        "ar": "صلاة باكر",
+        "nl": "Morgengebed (Eerste uur)"
+      },
+      "theme": {
+        "de": "Die Auferstehung Christi und das wahre Licht",
+        "en": "The Resurrection of Christ, the true Light",
+        "ar": "قيامة المسيح، النور الحقيقي",
+        "nl": "De Opstanding van Christus, het ware Licht"
+      },
+      "psalms": [
+        {
+          "lxx": "1",
+          "ref": "Ps 1"
+        },
+        {
+          "lxx": "2",
+          "ref": "Ps 2"
+        },
+        {
+          "lxx": "3",
+          "ref": "Ps 3"
+        },
+        {
+          "lxx": "4",
+          "ref": "Ps 4"
+        },
+        {
+          "lxx": "5",
+          "ref": "Ps 5"
+        },
+        {
+          "lxx": "6",
+          "ref": "Ps 6"
+        },
+        {
+          "lxx": "8",
+          "ref": "Ps 8"
+        },
+        {
+          "lxx": "11",
+          "ref": "Ps 12"
+        },
+        {
+          "lxx": "12",
+          "ref": "Ps 13"
+        },
+        {
+          "lxx": "14",
+          "ref": "Ps 15"
+        },
+        {
+          "lxx": "15",
+          "ref": "Ps 16"
+        },
+        {
+          "lxx": "18",
+          "ref": "Ps 19"
+        },
+        {
+          "lxx": "24",
+          "ref": "Ps 25"
+        },
+        {
+          "lxx": "26",
+          "ref": "Ps 27"
+        },
+        {
+          "lxx": "62",
+          "ref": "Ps 63"
+        },
+        {
+          "lxx": "66",
+          "ref": "Ps 67"
+        },
+        {
+          "lxx": "69",
+          "ref": "Ps 70"
+        },
+        {
+          "lxx": "112",
+          "ref": "Ps 113"
+        },
+        {
+          "lxx": "142",
+          "ref": "Ps 143"
+        }
+      ],
+      "gospel": "John 1:1-17"
     },
     {
-     "lxx": "2",
-     "ref": "Ps 2"
+      "id": "terce",
+      "time": "09:00",
+      "name": {
+        "de": "Dritte Stunde",
+        "en": "Third Hour (Terce)",
+        "ar": "صلاة الساعة الثالثة",
+        "nl": "Derde uur"
+      },
+      "theme": {
+        "de": "Das Kommen des Heiligen Geistes",
+        "en": "The descent of the Holy Spirit",
+        "ar": "حلول الروح القدس",
+        "nl": "De neerdaling van de Heilige Geest"
+      },
+      "psalms": [
+        {
+          "lxx": "19",
+          "ref": "Ps 20"
+        },
+        {
+          "lxx": "22",
+          "ref": "Ps 23"
+        },
+        {
+          "lxx": "23",
+          "ref": "Ps 24"
+        },
+        {
+          "lxx": "25",
+          "ref": "Ps 26"
+        },
+        {
+          "lxx": "28",
+          "ref": "Ps 29"
+        },
+        {
+          "lxx": "29",
+          "ref": "Ps 30"
+        },
+        {
+          "lxx": "33",
+          "ref": "Ps 34"
+        },
+        {
+          "lxx": "40",
+          "ref": "Ps 41"
+        },
+        {
+          "lxx": "42",
+          "ref": "Ps 43"
+        },
+        {
+          "lxx": "44",
+          "ref": "Ps 45"
+        },
+        {
+          "lxx": "45",
+          "ref": "Ps 46"
+        },
+        {
+          "lxx": "46",
+          "ref": "Ps 47"
+        }
+      ],
+      "gospel": "John 14:26-15:4"
     },
     {
-     "lxx": "3",
-     "ref": "Ps 3"
+      "id": "sext",
+      "time": "12:00",
+      "name": {
+        "de": "Sechste Stunde",
+        "en": "Sixth Hour (Sext)",
+        "ar": "صلاة الساعة السادسة",
+        "nl": "Zesde uur"
+      },
+      "theme": {
+        "de": "Die Kreuzigung Christi",
+        "en": "The Crucifixion of Christ",
+        "ar": "صلب المسيح",
+        "nl": "De kruisiging van Christus"
+      },
+      "psalms": [
+        {
+          "lxx": "53",
+          "ref": "Ps 54"
+        },
+        {
+          "lxx": "56",
+          "ref": "Ps 57"
+        },
+        {
+          "lxx": "60",
+          "ref": "Ps 61"
+        },
+        {
+          "lxx": "62",
+          "ref": "Ps 63"
+        },
+        {
+          "lxx": "66",
+          "ref": "Ps 67"
+        },
+        {
+          "lxx": "69",
+          "ref": "Ps 70"
+        },
+        {
+          "lxx": "83",
+          "ref": "Ps 84"
+        },
+        {
+          "lxx": "84",
+          "ref": "Ps 85"
+        },
+        {
+          "lxx": "85",
+          "ref": "Ps 86"
+        },
+        {
+          "lxx": "86",
+          "ref": "Ps 87"
+        },
+        {
+          "lxx": "90",
+          "ref": "Ps 91"
+        },
+        {
+          "lxx": "92",
+          "ref": "Ps 93"
+        }
+      ],
+      "gospel": "Matt 5:1-16"
     },
     {
-     "lxx": "4",
-     "ref": "Ps 4"
+      "id": "none",
+      "time": "15:00",
+      "name": {
+        "de": "Neunte Stunde",
+        "en": "Ninth Hour (None)",
+        "ar": "صلاة الساعة التاسعة",
+        "nl": "Negende uur"
+      },
+      "theme": {
+        "de": "Der Tod Christi am Kreuz",
+        "en": "The death of Christ on the Cross",
+        "ar": "موت المسيح بالجسد على الصليب",
+        "nl": "De dood van Christus aan het kruis"
+      },
+      "psalms": [
+        {
+          "lxx": "95",
+          "ref": "Ps 96"
+        },
+        {
+          "lxx": "96",
+          "ref": "Ps 97"
+        },
+        {
+          "lxx": "97",
+          "ref": "Ps 98"
+        },
+        {
+          "lxx": "98",
+          "ref": "Ps 99"
+        },
+        {
+          "lxx": "99",
+          "ref": "Ps 100"
+        },
+        {
+          "lxx": "100",
+          "ref": "Ps 101"
+        },
+        {
+          "lxx": "109",
+          "ref": "Ps 110"
+        },
+        {
+          "lxx": "110",
+          "ref": "Ps 111"
+        },
+        {
+          "lxx": "111",
+          "ref": "Ps 112"
+        },
+        {
+          "lxx": "112",
+          "ref": "Ps 113"
+        },
+        {
+          "lxx": "114",
+          "ref": "Ps 116:1-9"
+        },
+        {
+          "lxx": "115",
+          "ref": "Ps 116:10-19"
+        }
+      ],
+      "gospel": "Luke 9:10-17"
     },
     {
-     "lxx": "5",
-     "ref": "Ps 5"
+      "id": "vespers",
+      "time": "17:00",
+      "name": {
+        "de": "Abendgebet (Elfte Stunde)",
+        "en": "Vespers (Eleventh Hour)",
+        "ar": "صلاة الغروب",
+        "nl": "Avondgebed (Elfde uur)"
+      },
+      "theme": {
+        "de": "Die Kreuzabnahme Christi",
+        "en": "Christ taken down from the Cross",
+        "ar": "إنزال جسد المسيح من على الصليب",
+        "nl": "Christus wordt van het kruis genomen"
+      },
+      "psalms": [
+        {
+          "lxx": "116",
+          "ref": "Ps 117"
+        },
+        {
+          "lxx": "117",
+          "ref": "Ps 118"
+        },
+        {
+          "lxx": "119",
+          "ref": "Ps 120"
+        },
+        {
+          "lxx": "120",
+          "ref": "Ps 121"
+        },
+        {
+          "lxx": "121",
+          "ref": "Ps 122"
+        },
+        {
+          "lxx": "122",
+          "ref": "Ps 123"
+        },
+        {
+          "lxx": "123",
+          "ref": "Ps 124"
+        },
+        {
+          "lxx": "124",
+          "ref": "Ps 125"
+        },
+        {
+          "lxx": "125",
+          "ref": "Ps 126"
+        },
+        {
+          "lxx": "126",
+          "ref": "Ps 127"
+        },
+        {
+          "lxx": "127",
+          "ref": "Ps 128"
+        },
+        {
+          "lxx": "128",
+          "ref": "Ps 129"
+        }
+      ],
+      "gospel": "Luke 4:38-41"
     },
     {
-     "lxx": "6",
-     "ref": "Ps 6"
+      "id": "compline",
+      "time": "18:00",
+      "name": {
+        "de": "Nachtgebet (Zwölfte Stunde)",
+        "en": "Compline (Twelfth Hour)",
+        "ar": "صلاة النوم",
+        "nl": "Nachtgebed (Twaalfde uur)"
+      },
+      "theme": {
+        "de": "Die Grablegung Christi",
+        "en": "The burial of Christ",
+        "ar": "وضع المسيح في القبر",
+        "nl": "De graflegging van Christus"
+      },
+      "psalms": [
+        {
+          "lxx": "129",
+          "ref": "Ps 130"
+        },
+        {
+          "lxx": "130",
+          "ref": "Ps 131"
+        },
+        {
+          "lxx": "131",
+          "ref": "Ps 132"
+        },
+        {
+          "lxx": "132",
+          "ref": "Ps 133"
+        },
+        {
+          "lxx": "133",
+          "ref": "Ps 134"
+        },
+        {
+          "lxx": "136",
+          "ref": "Ps 137"
+        },
+        {
+          "lxx": "137",
+          "ref": "Ps 138"
+        },
+        {
+          "lxx": "140",
+          "ref": "Ps 141"
+        },
+        {
+          "lxx": "141",
+          "ref": "Ps 142"
+        },
+        {
+          "lxx": "145",
+          "ref": "Ps 146"
+        },
+        {
+          "lxx": "146",
+          "ref": "Ps 147:1-11"
+        },
+        {
+          "lxx": "147",
+          "ref": "Ps 147:12-20"
+        }
+      ],
+      "gospel": "Luke 2:25-32"
     },
     {
-     "lxx": "8",
-     "ref": "Ps 8"
+      "id": "veil",
+      "time": "21:00",
+      "name": {
+        "de": "Gebet des Schleiers",
+        "en": "The Veil Prayer",
+        "ar": "صلاة الستار",
+        "nl": "Gebed van de Sluier"
+      },
+      "theme": {
+        "de": "Für Mönche und alle, die wachen",
+        "en": "Said by monks and before sleep",
+        "ar": "تصليها الأديرة قبل النوم",
+        "nl": "Voor monniken en voor het slapengaan"
+      },
+      "psalms": [
+        {
+          "lxx": "4",
+          "ref": "Ps 4"
+        },
+        {
+          "lxx": "6",
+          "ref": "Ps 6"
+        },
+        {
+          "lxx": "12",
+          "ref": "Ps 13"
+        },
+        {
+          "lxx": "15",
+          "ref": "Ps 16"
+        },
+        {
+          "lxx": "24",
+          "ref": "Ps 25"
+        },
+        {
+          "lxx": "26",
+          "ref": "Ps 27"
+        },
+        {
+          "lxx": "66",
+          "ref": "Ps 67"
+        },
+        {
+          "lxx": "69",
+          "ref": "Ps 70"
+        },
+        {
+          "lxx": "22",
+          "ref": "Ps 23"
+        },
+        {
+          "lxx": "29",
+          "ref": "Ps 30"
+        },
+        {
+          "lxx": "42",
+          "ref": "Ps 43"
+        },
+        {
+          "lxx": "56",
+          "ref": "Ps 57"
+        },
+        {
+          "lxx": "85",
+          "ref": "Ps 86"
+        },
+        {
+          "lxx": "90",
+          "ref": "Ps 91"
+        },
+        {
+          "lxx": "96",
+          "ref": "Ps 97"
+        },
+        {
+          "lxx": "109",
+          "ref": "Ps 110"
+        },
+        {
+          "lxx": "114",
+          "ref": "Ps 116:1-9"
+        },
+        {
+          "lxx": "115",
+          "ref": "Ps 116:10-19"
+        },
+        {
+          "lxx": "120",
+          "ref": "Ps 121"
+        },
+        {
+          "lxx": "128",
+          "ref": "Ps 129"
+        },
+        {
+          "lxx": "129",
+          "ref": "Ps 130"
+        },
+        {
+          "lxx": "130",
+          "ref": "Ps 131"
+        },
+        {
+          "lxx": "131",
+          "ref": "Ps 132"
+        },
+        {
+          "lxx": "132",
+          "ref": "Ps 133"
+        },
+        {
+          "lxx": "133",
+          "ref": "Ps 134"
+        },
+        {
+          "lxx": "136",
+          "ref": "Ps 137"
+        },
+        {
+          "lxx": "140",
+          "ref": "Ps 141"
+        },
+        {
+          "lxx": "145",
+          "ref": "Ps 146"
+        },
+        {
+          "lxx": "118",
+          "ref": "Ps 119:153-176"
+        }
+      ],
+      "gospel": "John 6:15-23"
     },
     {
-     "lxx": "11",
-     "ref": "Ps 12"
-    },
-    {
-     "lxx": "12",
-     "ref": "Ps 13"
-    },
-    {
-     "lxx": "14",
-     "ref": "Ps 15"
-    },
-    {
-     "lxx": "15",
-     "ref": "Ps 16"
-    },
-    {
-     "lxx": "18",
-     "ref": "Ps 19"
-    },
-    {
-     "lxx": "24",
-     "ref": "Ps 25"
-    },
-    {
-     "lxx": "26",
-     "ref": "Ps 27"
-    },
-    {
-     "lxx": "62",
-     "ref": "Ps 63"
-    },
-    {
-     "lxx": "66",
-     "ref": "Ps 67"
-    },
-    {
-     "lxx": "69",
-     "ref": "Ps 70"
-    },
-    {
-     "lxx": "112",
-     "ref": "Ps 113"
-    },
-    {
-     "lxx": "142",
-     "ref": "Ps 143"
+      "id": "midnight",
+      "time": "00:00",
+      "name": {
+        "de": "Mitternachtsgebet",
+        "en": "Midnight Prayer",
+        "ar": "صلاة نصف الليل",
+        "nl": "Middernachtgebed"
+      },
+      "theme": {
+        "de": "Die Wiederkunft Christi (drei Nachtwachen)",
+        "en": "The Second Coming of Christ (three watches)",
+        "ar": "المجيء الثاني للمسيح (ثلاث خدمات)",
+        "nl": "De wederkomst van Christus (drie nachtwaken)"
+      },
+      "watches": [
+        {
+          "name": {
+            "de": "Erste Nachtwache",
+            "en": "First Watch",
+            "ar": "الخدمة الأولى",
+            "nl": "Eerste nachtwake"
+          },
+          "psalms": [
+            {
+              "lxx": "3",
+              "ref": "Ps 3"
+            },
+            {
+              "lxx": "6",
+              "ref": "Ps 6"
+            },
+            {
+              "lxx": "12",
+              "ref": "Ps 13"
+            },
+            {
+              "lxx": "69",
+              "ref": "Ps 70"
+            },
+            {
+              "lxx": "85",
+              "ref": "Ps 86"
+            },
+            {
+              "lxx": "90",
+              "ref": "Ps 91"
+            },
+            {
+              "lxx": "116",
+              "ref": "Ps 117"
+            },
+            {
+              "lxx": "117",
+              "ref": "Ps 118"
+            },
+            {
+              "lxx": "118",
+              "ref": "Ps 119"
+            }
+          ],
+          "gospel": "Matt 25:1-13"
+        },
+        {
+          "name": {
+            "de": "Zweite Nachtwache",
+            "en": "Second Watch",
+            "ar": "الخدمة الثانية",
+            "nl": "Tweede nachtwake"
+          },
+          "psalms": [
+            {
+              "lxx": "119",
+              "ref": "Ps 120"
+            },
+            {
+              "lxx": "120",
+              "ref": "Ps 121"
+            },
+            {
+              "lxx": "121",
+              "ref": "Ps 122"
+            },
+            {
+              "lxx": "122",
+              "ref": "Ps 123"
+            },
+            {
+              "lxx": "123",
+              "ref": "Ps 124"
+            },
+            {
+              "lxx": "124",
+              "ref": "Ps 125"
+            },
+            {
+              "lxx": "125",
+              "ref": "Ps 126"
+            },
+            {
+              "lxx": "126",
+              "ref": "Ps 127"
+            },
+            {
+              "lxx": "127",
+              "ref": "Ps 128"
+            },
+            {
+              "lxx": "128",
+              "ref": "Ps 129"
+            }
+          ],
+          "gospel": "Luke 7:36-50"
+        },
+        {
+          "name": {
+            "de": "Dritte Nachtwache",
+            "en": "Third Watch",
+            "ar": "الخدمة الثالثة",
+            "nl": "Derde nachtwake"
+          },
+          "psalms": [
+            {
+              "lxx": "129",
+              "ref": "Ps 130"
+            },
+            {
+              "lxx": "130",
+              "ref": "Ps 131"
+            },
+            {
+              "lxx": "131",
+              "ref": "Ps 132"
+            },
+            {
+              "lxx": "132",
+              "ref": "Ps 133"
+            },
+            {
+              "lxx": "133",
+              "ref": "Ps 134"
+            },
+            {
+              "lxx": "136",
+              "ref": "Ps 137"
+            },
+            {
+              "lxx": "137",
+              "ref": "Ps 138"
+            },
+            {
+              "lxx": "140",
+              "ref": "Ps 141"
+            },
+            {
+              "lxx": "141",
+              "ref": "Ps 142"
+            },
+            {
+              "lxx": "145",
+              "ref": "Ps 146"
+            },
+            {
+              "lxx": "146",
+              "ref": "Ps 147:1-11"
+            },
+            {
+              "lxx": "147",
+              "ref": "Ps 147:12-20"
+            }
+          ],
+          "gospel": "Luke 12:32-46"
+        }
+      ]
     }
-   ],
-   "gospel": "John 1:1-17"
-  },
-  {
-   "id": "terce",
-   "time": "09:00",
-   "name": {
-    "de": "Dritte Stunde",
-    "en": "Third Hour (Terce)",
-    "ar": "صلاة الساعة الثالثة"
-   },
-   "theme": {
-    "de": "Das Kommen des Heiligen Geistes",
-    "en": "The descent of the Holy Spirit",
-    "ar": "حلول الروح القدس"
-   },
-   "psalms": [
-    {
-     "lxx": "19",
-     "ref": "Ps 20"
-    },
-    {
-     "lxx": "22",
-     "ref": "Ps 23"
-    },
-    {
-     "lxx": "23",
-     "ref": "Ps 24"
-    },
-    {
-     "lxx": "25",
-     "ref": "Ps 26"
-    },
-    {
-     "lxx": "28",
-     "ref": "Ps 29"
-    },
-    {
-     "lxx": "29",
-     "ref": "Ps 30"
-    },
-    {
-     "lxx": "33",
-     "ref": "Ps 34"
-    },
-    {
-     "lxx": "40",
-     "ref": "Ps 41"
-    },
-    {
-     "lxx": "42",
-     "ref": "Ps 43"
-    },
-    {
-     "lxx": "44",
-     "ref": "Ps 45"
-    },
-    {
-     "lxx": "45",
-     "ref": "Ps 46"
-    },
-    {
-     "lxx": "46",
-     "ref": "Ps 47"
-    }
-   ],
-   "gospel": "John 14:26-15:4"
-  },
-  {
-   "id": "sext",
-   "time": "12:00",
-   "name": {
-    "de": "Sechste Stunde",
-    "en": "Sixth Hour (Sext)",
-    "ar": "صلاة الساعة السادسة"
-   },
-   "theme": {
-    "de": "Die Kreuzigung Christi",
-    "en": "The Crucifixion of Christ",
-    "ar": "صلب المسيح"
-   },
-   "psalms": [
-    {
-     "lxx": "53",
-     "ref": "Ps 54"
-    },
-    {
-     "lxx": "56",
-     "ref": "Ps 57"
-    },
-    {
-     "lxx": "60",
-     "ref": "Ps 61"
-    },
-    {
-     "lxx": "62",
-     "ref": "Ps 63"
-    },
-    {
-     "lxx": "66",
-     "ref": "Ps 67"
-    },
-    {
-     "lxx": "69",
-     "ref": "Ps 70"
-    },
-    {
-     "lxx": "83",
-     "ref": "Ps 84"
-    },
-    {
-     "lxx": "84",
-     "ref": "Ps 85"
-    },
-    {
-     "lxx": "85",
-     "ref": "Ps 86"
-    },
-    {
-     "lxx": "86",
-     "ref": "Ps 87"
-    },
-    {
-     "lxx": "90",
-     "ref": "Ps 91"
-    },
-    {
-     "lxx": "92",
-     "ref": "Ps 93"
-    }
-   ],
-   "gospel": "Matt 5:1-16"
-  },
-  {
-   "id": "none",
-   "time": "15:00",
-   "name": {
-    "de": "Neunte Stunde",
-    "en": "Ninth Hour (None)",
-    "ar": "صلاة الساعة التاسعة"
-   },
-   "theme": {
-    "de": "Der Tod Christi am Kreuz",
-    "en": "The death of Christ on the Cross",
-    "ar": "موت المسيح بالجسد على الصليب"
-   },
-   "psalms": [
-    {
-     "lxx": "95",
-     "ref": "Ps 96"
-    },
-    {
-     "lxx": "96",
-     "ref": "Ps 97"
-    },
-    {
-     "lxx": "97",
-     "ref": "Ps 98"
-    },
-    {
-     "lxx": "98",
-     "ref": "Ps 99"
-    },
-    {
-     "lxx": "99",
-     "ref": "Ps 100"
-    },
-    {
-     "lxx": "100",
-     "ref": "Ps 101"
-    },
-    {
-     "lxx": "109",
-     "ref": "Ps 110"
-    },
-    {
-     "lxx": "110",
-     "ref": "Ps 111"
-    },
-    {
-     "lxx": "111",
-     "ref": "Ps 112"
-    },
-    {
-     "lxx": "112",
-     "ref": "Ps 113"
-    },
-    {
-     "lxx": "114",
-     "ref": "Ps 116:1-9"
-    },
-    {
-     "lxx": "115",
-     "ref": "Ps 116:10-19"
-    }
-   ],
-   "gospel": "Luke 9:10-17"
-  },
-  {
-   "id": "vespers",
-   "time": "17:00",
-   "name": {
-    "de": "Abendgebet (Elfte Stunde)",
-    "en": "Vespers (Eleventh Hour)",
-    "ar": "صلاة الغروب"
-   },
-   "theme": {
-    "de": "Die Kreuzabnahme Christi",
-    "en": "Christ taken down from the Cross",
-    "ar": "إنزال جسد المسيح من على الصليب"
-   },
-   "psalms": [
-    {
-     "lxx": "116",
-     "ref": "Ps 117"
-    },
-    {
-     "lxx": "117",
-     "ref": "Ps 118"
-    },
-    {
-     "lxx": "119",
-     "ref": "Ps 120"
-    },
-    {
-     "lxx": "120",
-     "ref": "Ps 121"
-    },
-    {
-     "lxx": "121",
-     "ref": "Ps 122"
-    },
-    {
-     "lxx": "122",
-     "ref": "Ps 123"
-    },
-    {
-     "lxx": "123",
-     "ref": "Ps 124"
-    },
-    {
-     "lxx": "124",
-     "ref": "Ps 125"
-    },
-    {
-     "lxx": "125",
-     "ref": "Ps 126"
-    },
-    {
-     "lxx": "126",
-     "ref": "Ps 127"
-    },
-    {
-     "lxx": "127",
-     "ref": "Ps 128"
-    },
-    {
-     "lxx": "128",
-     "ref": "Ps 129"
-    }
-   ],
-   "gospel": "Luke 4:38-41"
-  },
-  {
-   "id": "compline",
-   "time": "18:00",
-   "name": {
-    "de": "Nachtgebet (Zwölfte Stunde)",
-    "en": "Compline (Twelfth Hour)",
-    "ar": "صلاة النوم"
-   },
-   "theme": {
-    "de": "Die Grablegung Christi",
-    "en": "The burial of Christ",
-    "ar": "وضع المسيح في القبر"
-   },
-   "psalms": [
-    {
-     "lxx": "129",
-     "ref": "Ps 130"
-    },
-    {
-     "lxx": "130",
-     "ref": "Ps 131"
-    },
-    {
-     "lxx": "131",
-     "ref": "Ps 132"
-    },
-    {
-     "lxx": "132",
-     "ref": "Ps 133"
-    },
-    {
-     "lxx": "133",
-     "ref": "Ps 134"
-    },
-    {
-     "lxx": "136",
-     "ref": "Ps 137"
-    },
-    {
-     "lxx": "137",
-     "ref": "Ps 138"
-    },
-    {
-     "lxx": "140",
-     "ref": "Ps 141"
-    },
-    {
-     "lxx": "141",
-     "ref": "Ps 142"
-    },
-    {
-     "lxx": "145",
-     "ref": "Ps 146"
-    },
-    {
-     "lxx": "146",
-     "ref": "Ps 147:1-11"
-    },
-    {
-     "lxx": "147",
-     "ref": "Ps 147:12-20"
-    }
-   ],
-   "gospel": "Luke 2:25-32"
-  },
-  {
-   "id": "veil",
-   "time": "21:00",
-   "name": {
-    "de": "Gebet des Schleiers",
-    "en": "The Veil Prayer",
-    "ar": "صلاة الستار"
-   },
-   "theme": {
-    "de": "Für Mönche und alle, die wachen",
-    "en": "Said by monks and before sleep",
-    "ar": "تصليها الأديرة قبل النوم"
-   },
-   "psalms": [
-    {
-     "lxx": "4",
-     "ref": "Ps 4"
-    },
-    {
-     "lxx": "6",
-     "ref": "Ps 6"
-    },
-    {
-     "lxx": "12",
-     "ref": "Ps 13"
-    },
-    {
-     "lxx": "15",
-     "ref": "Ps 16"
-    },
-    {
-     "lxx": "24",
-     "ref": "Ps 25"
-    },
-    {
-     "lxx": "26",
-     "ref": "Ps 27"
-    },
-    {
-     "lxx": "66",
-     "ref": "Ps 67"
-    },
-    {
-     "lxx": "69",
-     "ref": "Ps 70"
-    },
-    {
-     "lxx": "22",
-     "ref": "Ps 23"
-    },
-    {
-     "lxx": "29",
-     "ref": "Ps 30"
-    },
-    {
-     "lxx": "42",
-     "ref": "Ps 43"
-    },
-    {
-     "lxx": "56",
-     "ref": "Ps 57"
-    },
-    {
-     "lxx": "85",
-     "ref": "Ps 86"
-    },
-    {
-     "lxx": "90",
-     "ref": "Ps 91"
-    },
-    {
-     "lxx": "96",
-     "ref": "Ps 97"
-    },
-    {
-     "lxx": "109",
-     "ref": "Ps 110"
-    },
-    {
-     "lxx": "114",
-     "ref": "Ps 116:1-9"
-    },
-    {
-     "lxx": "115",
-     "ref": "Ps 116:10-19"
-    },
-    {
-     "lxx": "120",
-     "ref": "Ps 121"
-    },
-    {
-     "lxx": "128",
-     "ref": "Ps 129"
-    },
-    {
-     "lxx": "129",
-     "ref": "Ps 130"
-    },
-    {
-     "lxx": "130",
-     "ref": "Ps 131"
-    },
-    {
-     "lxx": "131",
-     "ref": "Ps 132"
-    },
-    {
-     "lxx": "132",
-     "ref": "Ps 133"
-    },
-    {
-     "lxx": "133",
-     "ref": "Ps 134"
-    },
-    {
-     "lxx": "136",
-     "ref": "Ps 137"
-    },
-    {
-     "lxx": "140",
-     "ref": "Ps 141"
-    },
-    {
-     "lxx": "145",
-     "ref": "Ps 146"
-    },
-    {
-     "lxx": "118",
-     "ref": "Ps 119:153-176"
-    }
-   ],
-   "gospel": "John 6:15-23"
-  },
-  {
-   "id": "midnight",
-   "time": "00:00",
-   "name": {
-    "de": "Mitternachtsgebet",
-    "en": "Midnight Prayer",
-    "ar": "صلاة نصف الليل"
-   },
-   "theme": {
-    "de": "Die Wiederkunft Christi (drei Nachtwachen)",
-    "en": "The Second Coming of Christ (three watches)",
-    "ar": "المجيء الثاني للمسيح (ثلاث خدمات)"
-   },
-   "watches": [
-    {
-     "name": {
-      "de": "Erste Nachtwache",
-      "en": "First Watch",
-      "ar": "الخدمة الأولى"
-     },
-     "psalms": [
-      {
-       "lxx": "3",
-       "ref": "Ps 3"
-      },
-      {
-       "lxx": "6",
-       "ref": "Ps 6"
-      },
-      {
-       "lxx": "12",
-       "ref": "Ps 13"
-      },
-      {
-       "lxx": "69",
-       "ref": "Ps 70"
-      },
-      {
-       "lxx": "85",
-       "ref": "Ps 86"
-      },
-      {
-       "lxx": "90",
-       "ref": "Ps 91"
-      },
-      {
-       "lxx": "116",
-       "ref": "Ps 117"
-      },
-      {
-       "lxx": "117",
-       "ref": "Ps 118"
-      },
-      {
-       "lxx": "118",
-       "ref": "Ps 119"
-      }
-     ],
-     "gospel": "Matt 25:1-13"
-    },
-    {
-     "name": {
-      "de": "Zweite Nachtwache",
-      "en": "Second Watch",
-      "ar": "الخدمة الثانية"
-     },
-     "psalms": [
-      {
-       "lxx": "119",
-       "ref": "Ps 120"
-      },
-      {
-       "lxx": "120",
-       "ref": "Ps 121"
-      },
-      {
-       "lxx": "121",
-       "ref": "Ps 122"
-      },
-      {
-       "lxx": "122",
-       "ref": "Ps 123"
-      },
-      {
-       "lxx": "123",
-       "ref": "Ps 124"
-      },
-      {
-       "lxx": "124",
-       "ref": "Ps 125"
-      },
-      {
-       "lxx": "125",
-       "ref": "Ps 126"
-      },
-      {
-       "lxx": "126",
-       "ref": "Ps 127"
-      },
-      {
-       "lxx": "127",
-       "ref": "Ps 128"
-      },
-      {
-       "lxx": "128",
-       "ref": "Ps 129"
-      }
-     ],
-     "gospel": "Luke 7:36-50"
-    },
-    {
-     "name": {
-      "de": "Dritte Nachtwache",
-      "en": "Third Watch",
-      "ar": "الخدمة الثالثة"
-     },
-     "psalms": [
-      {
-       "lxx": "129",
-       "ref": "Ps 130"
-      },
-      {
-       "lxx": "130",
-       "ref": "Ps 131"
-      },
-      {
-       "lxx": "131",
-       "ref": "Ps 132"
-      },
-      {
-       "lxx": "132",
-       "ref": "Ps 133"
-      },
-      {
-       "lxx": "133",
-       "ref": "Ps 134"
-      },
-      {
-       "lxx": "136",
-       "ref": "Ps 137"
-      },
-      {
-       "lxx": "137",
-       "ref": "Ps 138"
-      },
-      {
-       "lxx": "140",
-       "ref": "Ps 141"
-      },
-      {
-       "lxx": "141",
-       "ref": "Ps 142"
-      },
-      {
-       "lxx": "145",
-       "ref": "Ps 146"
-      },
-      {
-       "lxx": "146",
-       "ref": "Ps 147:1-11"
-      },
-      {
-       "lxx": "147",
-       "ref": "Ps 147:12-20"
-      }
-     ],
-     "gospel": "Luke 12:32-46"
-    }
-   ]
+  ],
+  "common": {
+    "lordsPrayer": "Matt 6:9-13",
+    "ps50": {
+      "lxx": "50",
+      "ref": "Ps 51"
+    },
+    "nuncDimittis": "Luke 2:29-32"
   }
- ],
- "common": {
-  "lordsPrayer": "Matt 6:9-13",
-  "ps50": {
-   "lxx": "50",
-   "ref": "Ps 51"
-  },
-  "nuncDimittis": "Luke 2:29-32"
- }
 }
