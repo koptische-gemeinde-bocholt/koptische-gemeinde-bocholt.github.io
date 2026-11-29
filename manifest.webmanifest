@@ -4,6 +4,6 @@
   "start_url": "./",
   "display": "standalone",
   "background_color": "#faf6ef",
-  "theme_color": "#7a1f2b",
+  "theme_color": "#4a1e14",
   "icons": [{ "src": "assets/cross.svg", "sizes": "any", "type": "image/svg+xml" }]
 }
