@@ -1,7 +1,7 @@
 :root{
   --bg:#faf6ef; --card:#fff; --ink:#2a2422; --muted:#6d625c; --line:#e6ddd0;
-  --red:#7a1f2b; --red2:#9b2c3a; --gold:#c9972b; --gold-soft:#f6ead0;
-  --radius:14px; --shadow:0 1px 3px rgba(60,30,20,.08),0 6px 20px rgba(60,30,20,.06);
+  --red:#4a1e14; --red2:#6b2e1f; --gold:#c9972b; --gold-soft:#f6ead0;
+  --radius:14px; --shadow:0 1px 3px rgba(74,30,20,.08),0 6px 20px rgba(74,30,20,.06);
 }
 *{box-sizing:border-box}
 html{font-size:17px}
@@ -88,12 +88,12 @@ html{scroll-behavior:smooth}
 .totop.show{opacity:1;pointer-events:auto}
 @media (prefers-color-scheme:dark){
   :root{--bg:#1b1716;--card:#262020;--ink:#efe7e2;--muted:#b9aca5;--line:#3d3432;--gold-soft:#4a3b1c;--shadow:none}
-  a{color:#e9a9b1}
+  a{color:#e3b98f}
   .tabs{background:#231d1c}
-  .tabs a.active{color:#e9a9b1}
-  h1,.tile strong,.reader h3,.season,.faq summary{color:#eaa3ad}
+  .tabs a.active{color:#e3b98f}
+  h1,.tile strong,.reader h3,.season,.faq summary{color:#e3b98f}
   .chip,.calgrid .day,.pdf{background:#2d2625;color:var(--ink)}
-  .btn.alt{background:transparent;color:#eaa3ad;border-color:#eaa3ad}
+  .btn.alt{background:transparent;color:#e3b98f;border-color:#e3b98f}
   .warn{background:#3a3020;border-color:#5a4a2a}
   .badge{color:#f0d58a}
   .calgrid .day.fast{background:#332b26}.calgrid .day.joy{background:#26331f}
