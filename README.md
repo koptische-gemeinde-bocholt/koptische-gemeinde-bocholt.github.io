@@ -50,6 +50,8 @@ Edit `data/church.json`:
   "title": { "de": "…", "en": "…", "ar": "…" }, "subtitle": { "de": "…", "en": "…", "ar": "…" } }
 ```
 
+A PDF can also be a book: put it in `books/files/` and add an entry with `"kind": "pdf"` and `"file": "books/files/NAME.pdf"` (files must be under 100 MB).
+
 **Only add texts you are allowed to publish**: your own texts, texts of the church with its permission, or public-domain texts.
 
 ## Text sources and licences
@@ -57,6 +59,7 @@ Edit `data/church.json`:
 - English Bible text: King James Version (public domain).
 - German Bible text: Elberfelder Bibel 1905 (public domain).
 - The order of psalms and gospels in each Agpeya hour is the traditional order of the Coptic Orthodox Church.
+- `books/files/annual-liturgies.pdf`: the community's own liturgy slides, published with the community's permission.
 - Prayer texts such as the Creed, litanies and absolutions are not included; the site links to official online sources instead.
 
 ## Publishing
