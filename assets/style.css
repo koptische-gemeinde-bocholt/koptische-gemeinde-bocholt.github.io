@@ -99,3 +99,4 @@ html{scroll-behavior:smooth}
   .calgrid .day.fast{background:#332b26}.calgrid .day.joy{background:#26331f}
   .daybox{background:#1f1a19}
 }
+.ann{border-inline-start:5px solid var(--gold)}.ann p{margin:.3em 0 0}
