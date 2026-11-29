@@ -411,7 +411,7 @@
     return load("books/index.json").then(function (books) {
       var b = books.filter(function (x) { return x.id === id; })[0];
       if (!b) return viewBooks();
-      if (b.kind === "pdf") return viewPdf(b);
+      if (b.kind === "pdf" || /\.pdf$/i.test(b.file)) return viewPdf(b);
       return b.kind === "agpeya" ? viewAgpeya(b, sub) : viewGeneric(b);
     });
   }
