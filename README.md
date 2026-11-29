@@ -63,6 +63,10 @@ A PDF can also be a book: put it in `books/files/` and add an entry with `"kind"
 - `books/files/annual-liturgies.pdf`: the community's own liturgy slides, published with the community's permission.
 - Prayer texts such as the Creed, litanies and absolutions are not included; the site links to official online sources instead.
 
+## Not in search engines
+
+The page has a `noindex` tag, and `robots.txt` blocks the PDF and data folders, so search engines should not list the site. Only people with the link find it.
+
 ## Publishing
 
 The site is published with GitHub Pages directly from the `main` branch on every push.
