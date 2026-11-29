@@ -57,7 +57,9 @@ A PDF can also be a book: put it in `books/files/` and add an entry with `"kind"
 
 ## Text sources and licences
 
+- Arabic Bible text: Smith & Van Dyck 1865 (public domain).
 - English Bible text: King James Version (public domain).
+- Dutch Bible text: Statenvertaling (public domain).
 - German Bible text: Elberfelder Bibel 1905 (public domain).
 - The order of psalms and gospels in each Agpeya hour is the traditional order of the Coptic Orthodox Church.
 - `books/files/annual-rite-hymns.pdf`: hymn book by Osama Lotfy, published with permission.
