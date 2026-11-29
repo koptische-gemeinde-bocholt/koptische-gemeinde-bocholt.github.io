@@ -339,6 +339,7 @@
       h += "<h2>" + t("place") + '</h2><div class="card"><strong>' + esc(L(church.name)) + "</strong><br>" +
         church.address.lines.map(esc).join("<br>") + "<p>" + mapLinks(church) + "</p></div>";
       h += "<h2>" + t("books") + '</h2><div class="grid">' + books.map(bookTile).join("") + "</div>";
+      h += '<p><a class="btn alt" href="#faq">' + t("faqTitle") + " →</a></p>";
       h += "<p>" + shareBtn() + "</p>";
       app.innerHTML = h; bindIcs(church, occ); bindShare();
       var vl = lang === "ar" ? textLang : lang;
@@ -596,6 +597,7 @@
     b.onclick = function () { lang = b.dataset.lang; localStorage.setItem("lang", lang); if (lang !== "ar") { textLang = lang; localStorage.setItem("textLang", textLang); } applyLang(); route(); };
   });
   window.addEventListener("hashchange", function () { route(); window.scrollTo(0, 0); });
+  window.addEventListener("scroll", function () { var b = document.querySelector(".totop"); if (b) b.classList.toggle("show", window.scrollY > 600); });
   applyLang(); route();
 
   // exported for tests
