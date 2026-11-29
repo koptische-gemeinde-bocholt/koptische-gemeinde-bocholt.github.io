@@ -23,7 +23,7 @@
       links: "Nützliche Links", "foot.texts": "Bibeltexte: King James Version und Elberfelder 1905 (gemeinfrei). Es werden keine Cookies und keine Tracker verwendet.",
       "foot.unofficial": "Gemeinde-Website · Inhalte ohne Gewähr.",
       days: ["Sonntag", "Montag", "Dienstag", "Mittwoch", "Donnerstag", "Freitag", "Samstag"],
-      arNote: "", textLang: "Textsprache", todayCard: "Heute in der Kirche", readings: "Lesungen von heute (Katameros)", saint: "Heilige des Tages (Synaxarium)", stTakla: "Mehr auf St-Takla.org", openPdf: "Im Browser öffnen", downloadPdf: "Herunterladen", pdfHint: "Tipp: Auf den Inhaltsverzeichnis-Seiten kann man auf ein Kapitel tippen. Die Datei ist groß, am besten im WLAN öffnen."
+      arNote: "", textLang: "Textsprache", fastToday: "Heute ist ein Fastentag", noFast: "Heute ist kein Fastentag", fastWhy: "Mittwoch/Freitag", untilFeast: "Tage bis", today0: "Heute ist", verseDay: "Vers des Tages", monthView: "Monatsansicht", dlFeasts: "Alle Feste und Fasten in meinen Kalender", share: "Seite teilen", copied: "Link kopiert", fastDay: "Fastentag", feastDay: "Fest", legend: "✝️ Fest · 🕯️ Fasten · 🌿 Freudenzeit", todayCard: "Heute in der Kirche", readings: "Lesungen von heute (Katameros)", saint: "Heilige des Tages (Synaxarium)", stTakla: "Mehr auf St-Takla.org", openPdf: "Im Browser öffnen", downloadPdf: "Herunterladen", pdfHint: "Tipp: Auf den Inhaltsverzeichnis-Seiten kann man auf ein Kapitel tippen. Die Datei ist groß, am besten im WLAN öffnen."
     },
     en: {
       "nav.home": "Home", "nav.services": "Services", "nav.books": "Prayer books", "nav.calendar": "Calendar", "nav.links": "Links",
@@ -44,7 +44,7 @@
       links: "Useful links", "foot.texts": "Bible texts: King James Version and Elberfelder 1905 (public domain). No cookies, no trackers.",
       "foot.unofficial": "Community website · information without guarantee.",
       days: ["Sunday", "Monday", "Tuesday", "Wednesday", "Thursday", "Friday", "Saturday"],
-      arNote: "", textLang: "Text language", todayCard: "Today in the Church", readings: "Today's readings (Katameros)", saint: "Saint of the day (Synaxarium)", stTakla: "More on St-Takla.org", openPdf: "Open in browser", downloadPdf: "Download", pdfHint: "Tip: on the index pages you can tap a chapter. The file is large, best opened on Wi-Fi."
+      arNote: "", textLang: "Text language", fastToday: "Today is a fasting day", noFast: "Today is not a fasting day", fastWhy: "Wednesday/Friday", untilFeast: "days until", today0: "Today is", verseDay: "Verse of the day", monthView: "Month view", dlFeasts: "Add all feasts and fasts to my calendar", share: "Share this page", copied: "Link copied", fastDay: "Fasting day", feastDay: "Feast", legend: "✝️ Feast · 🕯️ Fast · 🌿 Joyful season", todayCard: "Today in the Church", readings: "Today's readings (Katameros)", saint: "Saint of the day (Synaxarium)", stTakla: "More on St-Takla.org", openPdf: "Open in browser", downloadPdf: "Download", pdfHint: "Tip: on the index pages you can tap a chapter. The file is large, best opened on Wi-Fi."
     },
     nl: {
       "nav.home": "Start", "nav.services": "Diensten", "nav.books": "Gebedenboeken", "nav.calendar": "Kalender", "nav.links": "Links",
@@ -65,7 +65,7 @@
       links: "Nuttige links", "foot.texts": "Bijbelteksten: King James, Elberfelder 1905 en Statenvertaling (publiek domein). Geen cookies, geen trackers.",
       "foot.unofficial": "Website van de gemeenschap · informatie zonder garantie.",
       days: ["zondag", "maandag", "dinsdag", "woensdag", "donderdag", "vrijdag", "zaterdag"],
-      arNote: "", textLang: "Teksttaal", openPdf: "Openen in browser", downloadPdf: "Downloaden", pdfHint: "Tip: op de inhoudspagina's kunt u op een hoofdstuk tikken. Het bestand is groot, open het bij voorkeur via wifi.",
+      arNote: "", textLang: "Teksttaal", fastToday: "Vandaag is een vastendag", noFast: "Vandaag is geen vastendag", fastWhy: "woensdag/vrijdag", untilFeast: "dagen tot", today0: "Vandaag is", verseDay: "Vers van de dag", monthView: "Maandoverzicht", dlFeasts: "Alle feesten en vasten in mijn agenda", share: "Pagina delen", copied: "Link gekopieerd", fastDay: "Vastendag", feastDay: "Feest", legend: "✝️ Feest · 🕯️ Vasten · 🌿 Vreugdetijd", openPdf: "Openen in browser", downloadPdf: "Downloaden", pdfHint: "Tip: op de inhoudspagina's kunt u op een hoofdstuk tikken. Het bestand is groot, open het bij voorkeur via wifi.",
       todayCard: "Vandaag in de kerk", readings: "Lezingen van vandaag (Katameros)", saint: "Heilige van de dag (Synaxarium)", stTakla: "Meer op St-Takla.org"
     },
     ar: {
@@ -87,7 +87,7 @@
       links: "روابط مفيدة", "foot.texts": "نصوص الكتاب المقدس: King James و Elberfelder 1905 (ملك عام). لا توجد ملفات تعريف ارتباط ولا تتبّع.",
       "foot.unofficial": "موقع الكنيسة · المعلومات بدون ضمان.",
       days: ["الأحد", "الاثنين", "الثلاثاء", "الأربعاء", "الخميس", "الجمعة", "السبت"],
-      arNote: "", textLang: "لغة النص", todayCard: "اليوم في الكنيسة", readings: "قراءات اليوم (القطمارس)", saint: "سنكسار اليوم", stTakla: "المزيد على موقع الأنبا تكلا", openPdf: "فتح في المتصفح", downloadPdf: "تحميل", pdfHint: "ملاحظة: في صفحات الفهرس يمكنك الضغط على أي جزء. الملف كبير، يفضّل فتحه على الواي فاي."
+      arNote: "", textLang: "لغة النص", fastToday: "اليوم يوم صوم", noFast: "اليوم ليس يوم صوم", fastWhy: "الأربعاء/الجمعة", untilFeast: "يوم حتى", today0: "اليوم", verseDay: "آية اليوم", monthView: "عرض الشهر", dlFeasts: "إضافة كل الأعياد والأصوام إلى تقويمي", share: "مشاركة الصفحة", copied: "تم نسخ الرابط", fastDay: "يوم صوم", feastDay: "عيد", legend: "✝️ عيد · 🕯️ صوم · 🌿 زمن الفرح", todayCard: "اليوم في الكنيسة", readings: "قراءات اليوم (القطمارس)", saint: "سنكسار اليوم", stTakla: "المزيد على موقع الأنبا تكلا", openPdf: "فتح في المتصفح", downloadPdf: "تحميل", pdfHint: "ملاحظة: في صفحات الفهرس يمكنك الضغط على أي جزء. الملف كبير، يفضّل فتحه على الواي فاي."
     }
   };
 
@@ -195,6 +195,53 @@
     return list.filter(function (x) { return x.start <= day && day <= x.end; });
   }
 
+  function allEvents(d) { return churchYear(d.getFullYear() - 1).concat(churchYear(d.getFullYear()), churchYear(d.getFullYear() + 1)); }
+  function eventsOn(d, list) { var day = dayOnly(d); return (list || allEvents(d)).filter(function (x) { return x.start <= day && day <= x.end; }); }
+  function fastInfo(d, list) {
+    var ev = eventsOn(d, list), wd = d.getDay(), m = d.getMonth() + 1, dd = d.getDate();
+    var feastToday = ev.some(function (x) { return x.kind === "feast" && +x.start === +dayOnly(d); });
+    var joy = ev.some(function (x) { return x.kind === "joy"; }) || (m === 1 && dd >= 7 && dd <= 19);
+    var fastSeason = ev.filter(function (x) { return x.kind === "fast"; })[0];
+    if (fastSeason && !(feastToday && wd !== 3 && wd !== 5)) return { fast: true, why: L(fastSeason.name) };
+    if (!joy && !feastToday && (wd === 3 || wd === 5)) return { fast: true, why: t("fastWhy") };
+    return { fast: false };
+  }
+  var MAJOR = ["Nativity of Christ", "Theophany (Baptism of Christ)", "Annunciation", "Palm Sunday", "Easter (Resurrection)", "Ascension", "Pentecost", "Assumption of St. Mary", "Nayrouz (Coptic New Year)"];
+  function nextMajor(now) {
+    var today = dayOnly(now);
+    return allEvents(now).filter(function (x) { return x.kind === "feast" && MAJOR.indexOf(x.name.en) >= 0 && x.start >= today; }).sort(function (a, b) { return a.start - b.start; })[0];
+  }
+  function feastsIcs() {
+    var now = new Date(), today = dayOnly(now), list = allEvents(now).filter(function (x) { return x.end >= today && x.start <= addDays(today, 400); });
+    var lines = ["BEGIN:VCALENDAR", "VERSION:2.0", "PRODID:-//Kopten Bocholt//Feasts//DE", "CALSCALE:GREGORIAN"];
+    function dv(d) { return d.getFullYear() + pad(d.getMonth() + 1) + pad(d.getDate()); }
+    list.forEach(function (x, i) {
+      lines.push("BEGIN:VEVENT", "UID:feast-" + dv(x.start) + "-" + i + "@kopten-bocholt", "DTSTAMP:" + now.toISOString().replace(/[-:]/g, "").slice(0, 15) + "Z",
+        "DTSTART;VALUE=DATE:" + dv(x.start), "DTEND;VALUE=DATE:" + dv(addDays(x.end, 1)),
+        "SUMMARY:" + icsEscape((x.kind === "fast" ? "🕯️ " : x.kind === "joy" ? "🌿 " : "✝️ ") + L(x.name)), "TRANSP:TRANSPARENT", "END:VEVENT");
+    });
+    lines.push("END:VCALENDAR");
+    return lines.join("\r\n");
+  }
+  function verseOfDay(bible, now) {
+    var all = [];
+    Object.keys(bible).sort().forEach(function (ref) {
+      if (ref.indexOf("Ps ") !== 0) return;
+      bible[ref].forEach(function (sg) { sg.v.forEach(function (v) { if (v[1].length > 50 && v[1].length < 260) all.push({ ref: ref.split(":")[0] + ":" + v[0], ch: sg.c, n: v[0], text: v[1] }); }); });
+    });
+    if (!all.length) return null;
+    return all[(jdn(now) * 7919) % all.length];
+  }
+  function shareBtn() { return '<button class="btn alt" data-share>' + t("share") + "</button>"; }
+  function bindShare() {
+    var b = app.querySelector("[data-share]"); if (!b) return;
+    b.onclick = function () {
+      var url = location.origin + location.pathname;
+      if (navigator.share) navigator.share({ title: document.title, url: url }).catch(function () {});
+      else if (navigator.clipboard) navigator.clipboard.writeText(url).then(function () { b.textContent = t("copied"); });
+    };
+  }
+
   // ---------- Services ----------
   function parseHM(s) { var p = s.split(":"); return [parseInt(p[0], 10), parseInt(p[1], 10)]; }
   function occurrences(church, days) {
@@ -278,7 +325,11 @@
       var h = '<section class="card hero"><h1>' + t("welcome") + '</h1><p>' + t("welcomeText") + "</p>" +
         '<p class="muted small">' + t("today") + ": " + esc(fmtDate(now)) + " · " + esc(copticString(now)) +
         (seasons.length ? " · " + seasons.map(function (s) { return esc(L(s.name)); }).join(", ") : "") + "</p></section>";
-      h += "<h2>" + t("todayCard") + '</h2><div class="card"><p>' + tagLink("readings", "readings") + tagLink("saint", "saint") + '</p><p class="small"><a href="#links">' + t("stTakla") + " →</a></p></div>";
+      var fi = fastInfo(now), nm = nextMajor(now), days = nm ? Math.round((nm.start - dayOnly(now)) / 864e5) : null;
+      h += "<h2>" + t("todayCard") + '</h2><div class="card"><p>' + (fi.fast ? "🕯️ <strong>" + t("fastToday") + "</strong> (" + esc(fi.why) + ")" : "🍞 " + t("noFast")) + "</p>" +
+        (nm ? "<p>✝️ " + (days === 0 ? t("today0") + " <strong>" + esc(L(nm.name)) + "</strong>" : "<strong>" + days + "</strong> " + t("untilFeast") + " <strong>" + esc(L(nm.name)) + "</strong>") + "</p>" : "") +
+        '<p>' + tagLink("readings", "readings") + tagLink("saint", "saint") + '</p><p class="small"><a href="#links">' + t("stTakla") + " →</a></p></div>";
+      h += '<div id="votd"></div>';
       h += "<h2>" + t("nextService") + "</h2>";
       if (occ.length) {
         h += svcRow(occ[0], 0, true);
@@ -288,7 +339,13 @@
       h += "<h2>" + t("place") + '</h2><div class="card"><strong>' + esc(L(church.name)) + "</strong><br>" +
         church.address.lines.map(esc).join("<br>") + "<p>" + mapLinks(church) + "</p></div>";
       h += "<h2>" + t("books") + '</h2><div class="grid">' + books.map(bookTile).join("") + "</div>";
-      app.innerHTML = h; bindIcs(church, occ);
+      h += "<p>" + shareBtn() + "</p>";
+      app.innerHTML = h; bindIcs(church, occ); bindShare();
+      var vl = lang === "ar" ? textLang : lang;
+      load("data/bible-" + (["de", "en", "nl"].indexOf(vl) >= 0 ? vl : "de") + ".json").then(function (bible) {
+        var v = verseOfDay(bible, now), box = document.getElementById("votd");
+        if (v && box) box.innerHTML = "<h2>" + t("verseDay") + '</h2><div class="card votd"><p class="reader" dir="ltr">“' + esc(v.text) + '”</p><p class="small muted">' + esc(prettyRef("Ps " + v.ch + ":" + v.n)) + "</p></div>";
+      }).catch(function () {});
     });
   }
   function bookTile(b) {
@@ -445,21 +502,51 @@
       return b.kind === "agpeya" ? viewAgpeya(b, sub) : viewGeneric(b);
     });
   }
+  var calCursor = null, calSel = null;
   function viewCalendar() {
-    var now = new Date(), y = now.getFullYear(), today = dayOnly(now);
-    var list = churchYear(y - 1).concat(churchYear(y), churchYear(y + 1)).filter(function (x) { return x.end >= today && x.start <= addDays(today, 370); });
-    var seasons = seasonsOn(now);
+    var now = new Date(), today = dayOnly(now);
+    if (!calCursor) calCursor = new Date(now.getFullYear(), now.getMonth(), 1);
+    if (!calSel) calSel = today;
+    var list = allEvents(calCursor).concat(churchYear(calCursor.getFullYear() + 2));
+    var seasons = eventsOn(now, list);
     var h = "<h1>" + t("calendar") + '</h1><div class="card"><div class="muted small">' + t("copticDate") + '</div><div class="coptic-date">' + esc(copticString(now)) +
       '</div><div class="small">' + esc(fmtDate(now)) + '</div><p><span class="muted small">' + t("seasonNow") + ':</span> <span class="season">' +
       (seasons.length ? seasons.map(function (s) { return esc(L(s.name)); }).join(", ") : t("noSeason")) + "</span></p></div>";
+    // month grid
+    var y = calCursor.getFullYear(), m = calCursor.getMonth(), first = new Date(y, m, 1), startOff = (first.getDay() + 6) % 7, nDays = new Date(y, m + 1, 0).getDate();
+    var monthName = first.toLocaleDateString(locale(), { month: "long", year: "numeric" });
+    h += "<h2>" + t("monthView") + '</h2><div class="card"><div class="calhead"><button class="chip" data-mv="-1" aria-label="previous">‹</button><strong>' + esc(monthName) +
+      '</strong><button class="chip" data-mv="1" aria-label="next">›</button></div><div class="calgrid">';
+    for (var w = 0; w < 7; w++) h += '<div class="wd">' + esc(new Date(2024, 0, 1 + w).toLocaleDateString(locale(), { weekday: "short" })) + "</div>";
+    for (var e = 0; e < startOff; e++) h += "<div></div>";
+    for (var d = 1; d <= nDays; d++) {
+      var dt = new Date(y, m, d), ev = eventsOn(dt, list), fi = fastInfo(dt, list), c = copticFromJdn(jdn(dt));
+      var feast = ev.some(function (x) { return x.kind === "feast" && +x.start === +dt; });
+      var cls = "day" + (+dt === +today ? " today" : "") + (+dt === +calSel ? " sel" : "") + (feast ? " feast" : fi.fast ? " fast" : ev.some(function (x) { return x.kind === "joy"; }) ? " joy" : "");
+      var cm = (CMONTHS[lang] || CMONTHS.en)[c.m - 1];
+      h += '<button class="' + cls + '" data-day="' + d + '"><span class="g">' + d + '</span><span class="c">' + (c.d === 1 ? esc(cm.slice(0, 5)) + " " : "") + c.d + "</span>" + (feast ? '<span class="i">✝️</span>' : "") + "</button>";
+    }
+    h += '</div><p class="small muted">' + t("legend") + '</p><div id="daydetail"></div></div>';
+    h += '<p><button class="btn" data-feast-ics>' + t("dlFeasts") + "</button></p>";
+    var tl = list.filter(function (x) { return x.end >= today && x.start <= addDays(today, 370); }).sort(function (a, b) { return a.start - b.start; });
     h += "<h2>" + t("feasts") + '</h2><div class="card"><table><thead><tr><th>' + t("date") + "</th><th>" + t("event") + "</th></tr></thead><tbody>";
-    list.forEach(function (x) {
-      var dt = esc(fmtShort(x.start)) + (+x.end !== +x.start ? " – " + esc(fmtShort(x.end)) : "");
+    tl.forEach(function (x) {
+      var dts = esc(fmtShort(x.start)) + (+x.end !== +x.start ? " – " + esc(fmtShort(x.end)) : "");
       var icon = x.kind === "fast" ? "🕯️ " : x.kind === "joy" ? "🌿 " : "✝️ ";
-      h += "<tr><td>" + dt + "</td><td>" + icon + esc(L(x.name)) + "</td></tr>";
+      h += "<tr><td>" + dts + "</td><td>" + icon + esc(L(x.name)) + "</td></tr>";
     });
     h += '</tbody></table></div><p class="muted small">' + t("wedfri") + "</p>";
     app.innerHTML = h;
+    function detail() {
+      var ev = eventsOn(calSel, list), fi = fastInfo(calSel, list);
+      document.getElementById("daydetail").innerHTML = '<div class="daybox"><strong>' + esc(fmtDate(calSel)) + "</strong><br>" + esc(copticString(calSel)) +
+        (ev.length ? "<br>" + ev.map(function (x) { return (x.kind === "fast" ? "🕯️ " : x.kind === "joy" ? "🌿 " : "✝️ ") + esc(L(x.name)); }).join("<br>") : "") +
+        "<br>" + (fi.fast ? "🕯️ " + t("fastDay") : "") + "</div>";
+    }
+    detail();
+    app.querySelectorAll("[data-mv]").forEach(function (b) { b.onclick = function () { calCursor = new Date(y, m + +b.dataset.mv, 1); viewCalendar(); }; });
+    app.querySelectorAll("[data-day]").forEach(function (b) { b.onclick = function () { calSel = new Date(y, m, +b.dataset.day); app.querySelectorAll(".day.sel").forEach(function (x) { x.classList.remove("sel"); }); b.classList.add("sel"); detail(); }; });
+    app.querySelector("[data-feast-ics]").onclick = function () { download("koptische-feste.ics", feastsIcs()); };
     return Promise.resolve();
   }
   function viewLinks() {
