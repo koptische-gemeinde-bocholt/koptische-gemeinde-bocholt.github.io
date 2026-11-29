@@ -23,7 +23,7 @@
       links: "Nützliche Links", "foot.texts": "Bibeltexte: King James Version und Elberfelder 1905 (gemeinfrei). Es werden keine Cookies und keine Tracker verwendet.",
       "foot.unofficial": "Gemeinde-Website · Inhalte ohne Gewähr.",
       days: ["Sonntag", "Montag", "Dienstag", "Mittwoch", "Donnerstag", "Freitag", "Samstag"],
-      arNote: "", textLang: "Textsprache"
+      arNote: "", textLang: "Textsprache", openPdf: "Im Browser öffnen", downloadPdf: "Herunterladen", pdfHint: "Tipp: Auf den Inhaltsverzeichnis-Seiten kann man auf ein Kapitel tippen. Die Datei ist groß, am besten im WLAN öffnen."
     },
     en: {
       "nav.home": "Home", "nav.services": "Services", "nav.books": "Prayer books", "nav.calendar": "Calendar", "nav.links": "Links",
@@ -44,7 +44,7 @@
       links: "Useful links", "foot.texts": "Bible texts: King James Version and Elberfelder 1905 (public domain). No cookies, no trackers.",
       "foot.unofficial": "Community website · information without guarantee.",
       days: ["Sunday", "Monday", "Tuesday", "Wednesday", "Thursday", "Friday", "Saturday"],
-      arNote: "", textLang: "Text language"
+      arNote: "", textLang: "Text language", openPdf: "Open in browser", downloadPdf: "Download", pdfHint: "Tip: on the index pages you can tap a chapter. The file is large, best opened on Wi-Fi."
     },
     ar: {
       "nav.home": "الرئيسية", "nav.services": "القداسات", "nav.books": "كتب الصلاة", "nav.calendar": "التقويم", "nav.links": "روابط",
@@ -65,7 +65,7 @@
       links: "روابط مفيدة", "foot.texts": "نصوص الكتاب المقدس: King James و Elberfelder 1905 (ملك عام). لا توجد ملفات تعريف ارتباط ولا تتبّع.",
       "foot.unofficial": "موقع الكنيسة · المعلومات بدون ضمان.",
       days: ["الأحد", "الاثنين", "الثلاثاء", "الأربعاء", "الخميس", "الجمعة", "السبت"],
-      arNote: "", textLang: "لغة النص"
+      arNote: "", textLang: "لغة النص", openPdf: "فتح في المتصفح", downloadPdf: "تحميل", pdfHint: "ملاحظة: في صفحات الفهرس يمكنك الضغط على أي جزء. الملف كبير، يفضّل فتحه على الواي فاي."
     }
   };
 
@@ -398,10 +398,20 @@
       app.innerHTML = h; bindTextControls(function () { route(); });
     });
   }
+  function viewPdf(book) {
+    var h = '<a class="back" href="#books">' + t("back") + "</a><h1>" + esc(L(book.title)) + '</h1><p class="muted">' + esc(L(book.subtitle)) + "</p>" +
+      '<p><a class="btn" target="_blank" rel="noopener" href="' + esc(book.file) + '">' + t("openPdf") + "</a>" +
+      '<a class="btn alt" download href="' + esc(book.file) + '">' + t("downloadPdf") + (book.sizeMB ? " (" + book.sizeMB + " MB)" : "") + "</a></p>" +
+      '<p class="small muted">' + t("pdfHint") + "</p>" +
+      '<iframe class="pdf" title="' + esc(L(book.title)) + '" src="' + esc(book.file) + '#view=FitH" loading="lazy"></iframe>';
+    app.innerHTML = h;
+    return Promise.resolve();
+  }
   function viewBook(id, sub) {
     return load("books/index.json").then(function (books) {
       var b = books.filter(function (x) { return x.id === id; })[0];
       if (!b) return viewBooks();
+      if (b.kind === "pdf") return viewPdf(b);
       return b.kind === "agpeya" ? viewAgpeya(b, sub) : viewGeneric(b);
     });
   }

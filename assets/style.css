@@ -62,3 +62,5 @@ td,th{padding:7px 6px;border-bottom:1px solid var(--line);text-align:start;verti
 .fontsize{float:inline-end}
 @media (max-width:520px){html{font-size:16px}.brand span{font-size:.92rem}}
 @media print{.top,.tabs,.foot,.btn,.chips{display:none}.card{box-shadow:none}}
+.pdf{width:100%;height:80vh;border:1px solid var(--line);border-radius:10px;background:#fff}
+@media (max-width:700px){.pdf{display:none}}

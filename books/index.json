@@ -3,14 +3,46 @@
     "id": "agpeya",
     "kind": "agpeya",
     "file": "books/agpeya.json",
-    "title": { "de": "Agpeya – Stundengebet", "en": "Agpeya – Book of Hours", "ar": "الأجبية – صلوات السواعي" },
-    "subtitle": { "de": "Die sieben Gebetszeiten des Tages", "en": "The seven daily prayer hours", "ar": "صلوات السواعي السبع" }
+    "title": {
+      "de": "Agpeya – Stundengebet",
+      "en": "Agpeya – Book of Hours",
+      "ar": "الأجبية – صلوات السواعي"
+    },
+    "subtitle": {
+      "de": "Die sieben Gebetszeiten des Tages",
+      "en": "The seven daily prayer hours",
+      "ar": "صلوات السواعي السبع"
+    }
+  },
+  {
+    "id": "annual-liturgies",
+    "kind": "pdf",
+    "file": "books/files/annual-liturgies.pdf",
+    "sizeMB": 59,
+    "title": {
+      "de": "Die jährlichen Liturgien",
+      "en": "The annual liturgies",
+      "ar": "القداسات السنوية"
+    },
+    "subtitle": {
+      "de": "Liturgie, Hymnen und Gebete – Arabisch, Koptisch, Deutsch (Präsentation der Gemeinde)",
+      "en": "Liturgy, hymns and prayers – Arabic, Coptic, German (our church's slides)",
+      "ar": "القداس والألحان والصلوات – عربي وقبطي وألماني (عرض الكنيسة)"
+    }
   },
   {
     "id": "prayers",
     "kind": "generic",
     "file": "books/prayers.json",
-    "title": { "de": "Kurze Gebete", "en": "Short prayers", "ar": "صلوات قصيرة" },
-    "subtitle": { "de": "Gebete aus der Heiligen Schrift", "en": "Prayers from Holy Scripture", "ar": "صلوات من الكتاب المقدس" }
+    "title": {
+      "de": "Kurze Gebete",
+      "en": "Short prayers",
+      "ar": "صلوات قصيرة"
+    },
+    "subtitle": {
+      "de": "Gebete aus der Heiligen Schrift",
+      "en": "Prayers from Holy Scripture",
+      "ar": "صلوات من الكتاب المقدس"
+    }
   }
 ]
