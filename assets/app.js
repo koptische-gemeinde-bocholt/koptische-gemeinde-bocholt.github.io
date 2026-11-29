@@ -23,7 +23,7 @@
       links: "Nützliche Links", "foot.texts": "Bibeltexte: Van Dyck (Arabisch), King James, Elberfelder 1905, Statenvertaling (gemeinfrei). Es werden keine Cookies und keine Tracker verwendet.",
       "foot.unofficial": "Gemeinde-Website · Inhalte ohne Gewähr.",
       days: ["Sonntag", "Montag", "Dienstag", "Mittwoch", "Donnerstag", "Freitag", "Samstag"],
-      arNote: "", textLang: "Textsprache", news: "Neuigkeiten", "nav.faq": "Fragen", faqTitle: "Häufige Fragen", faqIntro: "Kurze Antworten von unserer Gemeinde. Ausführliche Antworten (auf Arabisch) finden Sie auf St-Takla.org.", faqMore: "Mehr dazu auf St-Takla.org", fastToday: "Heute ist ein Fastentag", noFast: "Heute ist kein Fastentag", fastWhy: "Mittwoch/Freitag", untilFeast: "Tage bis", today0: "Heute ist", verseDay: "Vers des Tages", monthView: "Monatsansicht", dlFeasts: "Alle Feste und Fasten in meinen Kalender", share: "Seite teilen", copied: "Link kopiert", fastDay: "Fastentag", feastDay: "Fest", legend: "✝️ Fest · 🕯️ Fasten · 🌿 Freudenzeit", todayCard: "Heute in der Kirche", readings: "Lesungen von heute (Katameros)", saint: "Heilige des Tages (Synaxarium)", stTakla: "Mehr auf St-Takla.org", openPdf: "Im Browser öffnen", downloadPdf: "Herunterladen", pdfHint: "Tipp: Auf den Inhaltsverzeichnis-Seiten kann man auf ein Kapitel tippen. Die Datei ist groß, am besten im WLAN öffnen."
+      arNote: "", textLang: "Textsprache", news: "Neuigkeiten", "nav.faq": "Fragen", faqTitle: "Häufige Fragen", faqIntro: "Kurze Antworten von unserer Gemeinde.", faqMore: "Mehr dazu auf St-Takla.org", fastToday: "Heute ist ein Fastentag", noFast: "Heute ist kein Fastentag", fastWhy: "Mittwoch/Freitag", untilFeast: "Tage bis", today0: "Heute ist", verseDay: "Vers des Tages", monthView: "Monatsansicht", dlFeasts: "Alle Feste und Fasten in meinen Kalender", share: "Seite teilen", copied: "Link kopiert", fastDay: "Fastentag", feastDay: "Fest", legend: "✝️ Fest · 🕯️ Fasten · 🌿 Freudenzeit", todayCard: "Heute in der Kirche", readings: "Lesungen von heute (Katameros)", saint: "Heilige des Tages (Synaxarium)", stTakla: "Mehr auf St-Takla.org", openPdf: "Im Browser öffnen", downloadPdf: "Herunterladen", pdfHint: "Tipp: Auf den Inhaltsverzeichnis-Seiten kann man auf ein Kapitel tippen. Die Datei ist groß, am besten im WLAN öffnen."
     },
     en: {
       "nav.home": "Home", "nav.services": "Services", "nav.books": "Prayer books", "nav.calendar": "Calendar", "nav.links": "Links",
@@ -44,7 +44,7 @@
       links: "Useful links", "foot.texts": "Bible texts: Van Dyck (Arabic), King James, Elberfelder 1905, Statenvertaling (public domain). No cookies, no trackers.",
       "foot.unofficial": "Community website · information without guarantee.",
       days: ["Sunday", "Monday", "Tuesday", "Wednesday", "Thursday", "Friday", "Saturday"],
-      arNote: "", textLang: "Text language", news: "News", "nav.faq": "Questions", faqTitle: "Frequently asked questions", faqIntro: "Short answers from our community. For detailed answers (in Arabic) see St-Takla.org.", faqMore: "More on St-Takla.org", fastToday: "Today is a fasting day", noFast: "Today is not a fasting day", fastWhy: "Wednesday/Friday", untilFeast: "days until", today0: "Today is", verseDay: "Verse of the day", monthView: "Month view", dlFeasts: "Add all feasts and fasts to my calendar", share: "Share this page", copied: "Link copied", fastDay: "Fasting day", feastDay: "Feast", legend: "✝️ Feast · 🕯️ Fast · 🌿 Joyful season", todayCard: "Today in the Church", readings: "Today's readings (Katameros)", saint: "Saint of the day (Synaxarium)", stTakla: "More on St-Takla.org", openPdf: "Open in browser", downloadPdf: "Download", pdfHint: "Tip: on the index pages you can tap a chapter. The file is large, best opened on Wi-Fi."
+      arNote: "", textLang: "Text language", news: "News", "nav.faq": "Questions", faqTitle: "Frequently asked questions", faqIntro: "Short answers from our community.", faqMore: "More on St-Takla.org", fastToday: "Today is a fasting day", noFast: "Today is not a fasting day", fastWhy: "Wednesday/Friday", untilFeast: "days until", today0: "Today is", verseDay: "Verse of the day", monthView: "Month view", dlFeasts: "Add all feasts and fasts to my calendar", share: "Share this page", copied: "Link copied", fastDay: "Fasting day", feastDay: "Feast", legend: "✝️ Feast · 🕯️ Fast · 🌿 Joyful season", todayCard: "Today in the Church", readings: "Today's readings (Katameros)", saint: "Saint of the day (Synaxarium)", stTakla: "More on St-Takla.org", openPdf: "Open in browser", downloadPdf: "Download", pdfHint: "Tip: on the index pages you can tap a chapter. The file is large, best opened on Wi-Fi."
     },
     nl: {
       "nav.home": "Start", "nav.services": "Diensten", "nav.books": "Gebedenboeken", "nav.calendar": "Kalender", "nav.links": "Links",
@@ -65,7 +65,7 @@
       links: "Nuttige links", "foot.texts": "Bijbelteksten: Van Dyck (Arabisch), King James, Elberfelder 1905, Statenvertaling (publiek domein). Geen cookies, geen trackers.",
       "foot.unofficial": "Website van de gemeenschap · informatie zonder garantie.",
       days: ["zondag", "maandag", "dinsdag", "woensdag", "donderdag", "vrijdag", "zaterdag"],
-      arNote: "", textLang: "Teksttaal", news: "Nieuws", "nav.faq": "Vragen", faqTitle: "Veelgestelde vragen", faqIntro: "Korte antwoorden van onze gemeenschap. Uitgebreide antwoorden (in het Arabisch) vindt u op St-Takla.org.", faqMore: "Meer op St-Takla.org", fastToday: "Vandaag is een vastendag", noFast: "Vandaag is geen vastendag", fastWhy: "woensdag/vrijdag", untilFeast: "dagen tot", today0: "Vandaag is", verseDay: "Vers van de dag", monthView: "Maandoverzicht", dlFeasts: "Alle feesten en vasten in mijn agenda", share: "Pagina delen", copied: "Link gekopieerd", fastDay: "Vastendag", feastDay: "Feest", legend: "✝️ Feest · 🕯️ Vasten · 🌿 Vreugdetijd", openPdf: "Openen in browser", downloadPdf: "Downloaden", pdfHint: "Tip: op de inhoudspagina's kunt u op een hoofdstuk tikken. Het bestand is groot, open het bij voorkeur via wifi.",
+      arNote: "", textLang: "Teksttaal", news: "Nieuws", "nav.faq": "Vragen", faqTitle: "Veelgestelde vragen", faqIntro: "Korte antwoorden van onze gemeenschap.", faqMore: "Meer op St-Takla.org", fastToday: "Vandaag is een vastendag", noFast: "Vandaag is geen vastendag", fastWhy: "woensdag/vrijdag", untilFeast: "dagen tot", today0: "Vandaag is", verseDay: "Vers van de dag", monthView: "Maandoverzicht", dlFeasts: "Alle feesten en vasten in mijn agenda", share: "Pagina delen", copied: "Link gekopieerd", fastDay: "Vastendag", feastDay: "Feest", legend: "✝️ Feest · 🕯️ Vasten · 🌿 Vreugdetijd", openPdf: "Openen in browser", downloadPdf: "Downloaden", pdfHint: "Tip: op de inhoudspagina's kunt u op een hoofdstuk tikken. Het bestand is groot, open het bij voorkeur via wifi.",
       todayCard: "Vandaag in de kerk", readings: "Lezingen van vandaag (Katameros)", saint: "Heilige van de dag (Synaxarium)", stTakla: "Meer op St-Takla.org"
     },
     ar: {
@@ -87,7 +87,7 @@
       links: "روابط مفيدة", "foot.texts": "نصوص الكتاب المقدس: ترجمة فان دايك العربية وترجمات قديمة أخرى (ملك عام). لا توجد ملفات تعريف ارتباط ولا تتبّع.",
       "foot.unofficial": "موقع الكنيسة · المعلومات بدون ضمان.",
       days: ["الأحد", "الاثنين", "الثلاثاء", "الأربعاء", "الخميس", "الجمعة", "السبت"],
-      arNote: "", textLang: "لغة النص", news: "إعلانات", "nav.faq": "أسئلة", faqTitle: "أسئلة شائعة", faqIntro: "إجابات قصيرة من كنيستنا. للإجابات المفصلة راجع قسم «أسئلة وأجوبة» على موقع الأنبا تكلا.", faqMore: "المزيد على موقع الأنبا تكلا", fastToday: "اليوم يوم صوم", noFast: "اليوم ليس يوم صوم", fastWhy: "الأربعاء/الجمعة", untilFeast: "يوم حتى", today0: "اليوم", verseDay: "آية اليوم", monthView: "عرض الشهر", dlFeasts: "إضافة كل الأعياد والأصوام إلى تقويمي", share: "مشاركة الصفحة", copied: "تم نسخ الرابط", fastDay: "يوم صوم", feastDay: "عيد", legend: "✝️ عيد · 🕯️ صوم · 🌿 زمن الفرح", todayCard: "اليوم في الكنيسة", readings: "قراءات اليوم (القطمارس)", saint: "سنكسار اليوم", stTakla: "المزيد على موقع الأنبا تكلا", openPdf: "فتح في المتصفح", downloadPdf: "تحميل", pdfHint: "ملاحظة: في صفحات الفهرس يمكنك الضغط على أي جزء. الملف كبير، يفضّل فتحه على الواي فاي."
+      arNote: "", textLang: "لغة النص", news: "إعلانات", "nav.faq": "أسئلة", faqTitle: "أسئلة شائعة", faqIntro: "إجابات قصيرة من كنيستنا.", faqMore: "المزيد على موقع الأنبا تكلا", fastToday: "اليوم يوم صوم", noFast: "اليوم ليس يوم صوم", fastWhy: "الأربعاء/الجمعة", untilFeast: "يوم حتى", today0: "اليوم", verseDay: "آية اليوم", monthView: "عرض الشهر", dlFeasts: "إضافة كل الأعياد والأصوام إلى تقويمي", share: "مشاركة الصفحة", copied: "تم نسخ الرابط", fastDay: "يوم صوم", feastDay: "عيد", legend: "✝️ عيد · 🕯️ صوم · 🌿 زمن الفرح", todayCard: "اليوم في الكنيسة", readings: "قراءات اليوم (القطمارس)", saint: "سنكسار اليوم", stTakla: "المزيد على موقع الأنبا تكلا", openPdf: "فتح في المتصفح", downloadPdf: "تحميل", pdfHint: "ملاحظة: في صفحات الفهرس يمكنك الضغط على أي جزء. الملف كبير، يفضّل فتحه على الواي فاي."
     }
   };
 
@@ -321,7 +321,7 @@
       if (ann.length) h += '<div class="card ann"><strong>📢 ' + t("news") + "</strong>" + ann.map(function (a) { return "<p>" + esc(L(a.text)) + "</p>"; }).join("") + "</div>";
       h += "<h2>" + t("todayCard") + '</h2><div class="card"><p>' + (fi.fast ? "🕯️ <strong>" + t("fastToday") + "</strong> (" + esc(fi.why) + ")" : "🍞 " + t("noFast")) + "</p>" +
         (nm ? "<p>✝️ " + (days === 0 ? t("today0") + " <strong>" + esc(L(nm.name)) + "</strong>" : "<strong>" + days + "</strong> " + t("untilFeast") + " <strong>" + esc(L(nm.name)) + "</strong>") + "</p>" : "") +
-        '<p>' + tagLink("readings", "readings") + tagLink("saint", "saint") + '</p><p class="small"><a href="#links">' + t("stTakla") + " →</a></p></div>";
+        '<p>' + tagLink("readings", "readings") + tagLink("saint", "saint") + '</p></div>';
       h += '<div id="votd"></div>';
       h += "<h2>" + t("nextService") + "</h2>";
       if (occ.length) {
@@ -426,7 +426,7 @@
           h += '<a class="card tile hour' + (x.id === nowId ? " now" : "") + '" href="#books/agpeya/' + x.id + '"><span class="t">' + x.time + "</span>" +
             (x.id === nowId ? ' <span class="badge">' + t("hourNow") + "</span>" : "") + "<strong>" + esc(L(x.name)) + '</strong><span class="muted small">' + esc(L(x.theme)) + "</span></a>";
         });
-        h += '</div><div class="card small"><p>' + t("fullText") + "</p>" + linkList + "</div>";
+        h += "</div>";
         app.innerHTML = h; return;
       }
       var hour = hours.filter(function (x) { return x.id === hourId; })[0];
@@ -444,7 +444,6 @@
         h2 += '<div class="card reader">' + renderRef(bible, w.gospel, t("gospel") + " – " + prettyRef(w.gospel)) + "</div>";
       });
       h2 += '<p class="src">' + t("textSrc") + "</p>";
-      h2 += '<div class="card small"><p>' + t("fullText") + "</p>" + linkList + "</div>";
       app.innerHTML = h2;
       app.querySelectorAll("[data-p]").forEach(function (b) {
         b.onclick = function () {
@@ -548,7 +547,7 @@
       var h = "<h1>" + t("faqTitle") + '</h1><p class="muted">' + t("faqIntro") + "</p>";
       faq.forEach(function (f, i) {
         h += '<details class="card faq"' + (i === 0 ? " open" : "") + "><summary>" + esc(L(f.q)) + "</summary><p>" + esc(L(f.a)) + "</p>" +
-          (f.more ? '<p class="small"><a target="_blank" rel="noopener" href="' + esc(f.more) + '">' + t("faqMore") + " →</a></p>" : "") + "</details>";
+          "</details>";
       });
       app.innerHTML = h;
     });
