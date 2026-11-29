@@ -1,7 +1,7 @@
 // Network first, cache as fallback: always fresh when online, still works offline.
-const CACHE = "kopten-bocholt-v2";
-const CORE = ["./", "index.html", "assets/style.css?v=10", "assets/app.js?v=10", "assets/cross.svg", "data/church.json", "data/links.json", "data/faq.json", "data/verses.json",
-  "books/index.json", "books/agpeya.json", "books/prayers.json", "data/bible-de.json", "data/bible-en.json", "data/bible-nl.json"];
+const CACHE = "kopten-bocholt-v3";
+const CORE = ["./", "index.html", "assets/style.css?v=11", "assets/app.js?v=11", "assets/cross.svg", "data/church.json", "data/links.json", "data/faq.json", "data/verses.json",
+  "books/index.json", "books/agpeya.json", "books/prayers.json", "data/bible-de.json", "data/bible-en.json", "data/bible-nl.json", "data/bible-ar.json"];
 self.addEventListener("install", e => { e.waitUntil(caches.open(CACHE).then(c => c.addAll(CORE)).then(() => self.skipWaiting())); });
 self.addEventListener("activate", e => { e.waitUntil(caches.keys().then(ks => Promise.all(ks.filter(k => k !== CACHE).map(k => caches.delete(k)))).then(() => self.clients.claim())); });
 self.addEventListener("fetch", e => {

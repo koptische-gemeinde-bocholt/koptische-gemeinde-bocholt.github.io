@@ -20,7 +20,7 @@
       back: "← zurück", fontBigger: "A+", fontSmaller: "A−",
       calendar: "Koptischer Kalender", seasonNow: "Zeit im Kirchenjahr", feasts: "Feste und Fasten", date: "Datum", event: "Fest / Fasten",
       noSeason: "Gewöhnliche Zeit", wedfri: "Mittwoch und Freitag sind Fastentage (außer in der Freudenzeit nach Ostern und von Weihnachten bis Epiphanie).",
-      links: "Nützliche Links", "foot.texts": "Bibeltexte: King James Version und Elberfelder 1905 (gemeinfrei). Es werden keine Cookies und keine Tracker verwendet.",
+      links: "Nützliche Links", "foot.texts": "Bibeltexte: Van Dyck (Arabisch), King James, Elberfelder 1905, Statenvertaling (gemeinfrei). Es werden keine Cookies und keine Tracker verwendet.",
       "foot.unofficial": "Gemeinde-Website · Inhalte ohne Gewähr.",
       days: ["Sonntag", "Montag", "Dienstag", "Mittwoch", "Donnerstag", "Freitag", "Samstag"],
       arNote: "", textLang: "Textsprache", news: "Neuigkeiten", "nav.faq": "Fragen", faqTitle: "Häufige Fragen", faqIntro: "Kurze Antworten von unserer Gemeinde. Ausführliche Antworten (auf Arabisch) finden Sie auf St-Takla.org.", faqMore: "Mehr dazu auf St-Takla.org", fastToday: "Heute ist ein Fastentag", noFast: "Heute ist kein Fastentag", fastWhy: "Mittwoch/Freitag", untilFeast: "Tage bis", today0: "Heute ist", verseDay: "Vers des Tages", monthView: "Monatsansicht", dlFeasts: "Alle Feste und Fasten in meinen Kalender", share: "Seite teilen", copied: "Link kopiert", fastDay: "Fastentag", feastDay: "Fest", legend: "✝️ Fest · 🕯️ Fasten · 🌿 Freudenzeit", todayCard: "Heute in der Kirche", readings: "Lesungen von heute (Katameros)", saint: "Heilige des Tages (Synaxarium)", stTakla: "Mehr auf St-Takla.org", openPdf: "Im Browser öffnen", downloadPdf: "Herunterladen", pdfHint: "Tipp: Auf den Inhaltsverzeichnis-Seiten kann man auf ein Kapitel tippen. Die Datei ist groß, am besten im WLAN öffnen."
@@ -41,7 +41,7 @@
       back: "← back", fontBigger: "A+", fontSmaller: "A−",
       calendar: "Coptic calendar", seasonNow: "Church season", feasts: "Feasts and fasts", date: "Date", event: "Feast / fast",
       noSeason: "Ordinary time", wedfri: "Wednesdays and Fridays are fasting days (except in the fifty days after Easter and from Nativity to Theophany).",
-      links: "Useful links", "foot.texts": "Bible texts: King James Version and Elberfelder 1905 (public domain). No cookies, no trackers.",
+      links: "Useful links", "foot.texts": "Bible texts: Van Dyck (Arabic), King James, Elberfelder 1905, Statenvertaling (public domain). No cookies, no trackers.",
       "foot.unofficial": "Community website · information without guarantee.",
       days: ["Sunday", "Monday", "Tuesday", "Wednesday", "Thursday", "Friday", "Saturday"],
       arNote: "", textLang: "Text language", news: "News", "nav.faq": "Questions", faqTitle: "Frequently asked questions", faqIntro: "Short answers from our community. For detailed answers (in Arabic) see St-Takla.org.", faqMore: "More on St-Takla.org", fastToday: "Today is a fasting day", noFast: "Today is not a fasting day", fastWhy: "Wednesday/Friday", untilFeast: "days until", today0: "Today is", verseDay: "Verse of the day", monthView: "Month view", dlFeasts: "Add all feasts and fasts to my calendar", share: "Share this page", copied: "Link copied", fastDay: "Fasting day", feastDay: "Feast", legend: "✝️ Feast · 🕯️ Fast · 🌿 Joyful season", todayCard: "Today in the Church", readings: "Today's readings (Katameros)", saint: "Saint of the day (Synaxarium)", stTakla: "More on St-Takla.org", openPdf: "Open in browser", downloadPdf: "Download", pdfHint: "Tip: on the index pages you can tap a chapter. The file is large, best opened on Wi-Fi."
@@ -62,7 +62,7 @@
       back: "← terug", fontBigger: "A+", fontSmaller: "A−",
       calendar: "Koptische kalender", seasonNow: "Kerkelijke tijd", feasts: "Feesten en vasten", date: "Datum", event: "Feest / vasten",
       noSeason: "Gewone tijd", wedfri: "Woensdag en vrijdag zijn vastendagen (behalve in de vijftig dagen na Pasen en van Kerstmis tot Epifanie).",
-      links: "Nuttige links", "foot.texts": "Bijbelteksten: King James, Elberfelder 1905 en Statenvertaling (publiek domein). Geen cookies, geen trackers.",
+      links: "Nuttige links", "foot.texts": "Bijbelteksten: Van Dyck (Arabisch), King James, Elberfelder 1905, Statenvertaling (publiek domein). Geen cookies, geen trackers.",
       "foot.unofficial": "Website van de gemeenschap · informatie zonder garantie.",
       days: ["zondag", "maandag", "dinsdag", "woensdag", "donderdag", "vrijdag", "zaterdag"],
       arNote: "", textLang: "Teksttaal", news: "Nieuws", "nav.faq": "Vragen", faqTitle: "Veelgestelde vragen", faqIntro: "Korte antwoorden van onze gemeenschap. Uitgebreide antwoorden (in het Arabisch) vindt u op St-Takla.org.", faqMore: "Meer op St-Takla.org", fastToday: "Vandaag is een vastendag", noFast: "Vandaag is geen vastendag", fastWhy: "woensdag/vrijdag", untilFeast: "dagen tot", today0: "Vandaag is", verseDay: "Vers van de dag", monthView: "Maandoverzicht", dlFeasts: "Alle feesten en vasten in mijn agenda", share: "Pagina delen", copied: "Link gekopieerd", fastDay: "Vastendag", feastDay: "Feest", legend: "✝️ Feest · 🕯️ Vasten · 🌿 Vreugdetijd", openPdf: "Openen in browser", downloadPdf: "Downloaden", pdfHint: "Tip: op de inhoudspagina's kunt u op een hoofdstuk tikken. Het bestand is groot, open het bij voorkeur via wifi.",
@@ -79,12 +79,12 @@
       hours: "السواعي", hourNow: "الآن", psalms: "المزامير", gospel: "الإنجيل", watch: "الخدمة",
       readAll: "قراءة كل المزامير", structure: "ترتيب كل ساعة",
       structureText: "الصلاة الربانية · صلاة الشكر · المزمور الخمسون · مزامير الساعة · الإنجيل · القطع · الثلاثة تقديسات · قانون الإيمان · التحليل · الختام",
-      textSrc: "النص المعروض بالألمانية أو الإنجليزية (ترجمات قديمة متاحة للجميع). أرقام المزامير حسب الأجبية، وبين القوسين الترقيم الحديث.",
+      textSrc: "النص العربي: ترجمة فان دايك (ملك عام). أرقام المزامير حسب الأجبية، وبين القوسين الترقيم الحديث.",
       fullText: "النص العربي الكامل للأجبية متاح في كتاب الأجبية أو على هذه المواقع:",
       back: "→ رجوع", fontBigger: "+أ", fontSmaller: "−أ",
       calendar: "التقويم القبطي", seasonNow: "الزمن الكنسي", feasts: "الأعياد والأصوام", date: "التاريخ", event: "عيد / صوم",
       noSeason: "أيام عادية", wedfri: "الأربعاء والجمعة أيام صوم (ما عدا الخماسين المقدسة ومن عيد الميلاد حتى عيد الغطاس).",
-      links: "روابط مفيدة", "foot.texts": "نصوص الكتاب المقدس: King James و Elberfelder 1905 (ملك عام). لا توجد ملفات تعريف ارتباط ولا تتبّع.",
+      links: "روابط مفيدة", "foot.texts": "نصوص الكتاب المقدس: ترجمة فان دايك العربية وترجمات قديمة أخرى (ملك عام). لا توجد ملفات تعريف ارتباط ولا تتبّع.",
       "foot.unofficial": "موقع الكنيسة · المعلومات بدون ضمان.",
       days: ["الأحد", "الاثنين", "الثلاثاء", "الأربعاء", "الخميس", "الجمعة", "السبت"],
       arNote: "", textLang: "لغة النص", news: "إعلانات", "nav.faq": "أسئلة", faqTitle: "أسئلة شائعة", faqIntro: "إجابات قصيرة من كنيستنا. للإجابات المفصلة راجع قسم «أسئلة وأجوبة» على موقع الأنبا تكلا.", faqMore: "المزيد على موقع الأنبا تكلا", fastToday: "اليوم يوم صوم", noFast: "اليوم ليس يوم صوم", fastWhy: "الأربعاء/الجمعة", untilFeast: "يوم حتى", today0: "اليوم", verseDay: "آية اليوم", monthView: "عرض الشهر", dlFeasts: "إضافة كل الأعياد والأصوام إلى تقويمي", share: "مشاركة الصفحة", copied: "تم نسخ الرابط", fastDay: "يوم صوم", feastDay: "عيد", legend: "✝️ عيد · 🕯️ صوم · 🌿 زمن الفرح", todayCard: "اليوم في الكنيسة", readings: "قراءات اليوم (القطمارس)", saint: "سنكسار اليوم", stTakla: "المزيد على موقع الأنبا تكلا", openPdf: "فتح في المتصفح", downloadPdf: "تحميل", pdfHint: "ملاحظة: في صفحات الفهرس يمكنك الضغط على أي جزء. الملف كبير، يفضّل فتحه على الواي فاي."
@@ -94,7 +94,7 @@
   var LANGS = ["de", "ar", "en", "nl"];
   var lang = localStorage.getItem("lang") || (navigator.language || "de").slice(0, 2);
   if (LANGS.indexOf(lang) < 0) lang = "de";
-  var textLang = localStorage.getItem("textLang") || (lang === "en" || lang === "nl" ? lang : "de");
+  var textLang = localStorage.getItem("textLang") || lang;
   var fontScale = parseFloat(localStorage.getItem("fontScale") || "1");
 
   function t(k) { return (T[lang] && T[lang][k]) || T.de[k] || k; }
@@ -337,8 +337,8 @@
       app.innerHTML = h; bindIcs(church, occ); bindShare();
       load("data/verses.json").then(function (verses) {
         var v = verses[(jdn(now) * 7) % verses.length], box = document.getElementById("votd");
-        var vl = lang === "ar" ? (["de", "en", "nl"].indexOf(textLang) >= 0 ? textLang : "de") : lang;
-        if (v && box) box.innerHTML = "<h2>" + t("verseDay") + '</h2><div class="card votd"><p class="reader" dir="ltr">“' + esc(v[vl] || v.en) + '”</p><p class="small muted">' + esc(L(v.ref)) + "</p></div>";
+        var vl = lang, rtl = vl === "ar";
+        if (v && box) box.innerHTML = "<h2>" + t("verseDay") + '</h2><div class="card votd"><p class="reader" dir="' + (rtl ? "rtl" : "ltr") + '">' + (rtl ? "«" : "“") + esc(v[vl] || v.en) + (rtl ? "»" : "”") + '</p><p class="small muted">' + esc(L(v.ref)) + "</p></div>";
       }).catch(function () {});
     });
   }
@@ -380,7 +380,7 @@
   }
   function textControls() {
     var h = '<div class="small muted" style="margin:6px 0">' + t("textLang") + ": ";
-    ["de", "en", "nl"].forEach(function (l) { h += '<button class="chip' + (textLang === l ? " on" : "") + '" data-tl="' + l + '">' + { de: "Deutsch", en: "English", nl: "Nederlands" }[l] + "</button> "; });
+    ["ar", "de", "en", "nl"].forEach(function (l) { h += '<button class="chip' + (textLang === l ? " on" : "") + '" data-tl="' + l + '">' + { ar: "العربية", de: "Deutsch", en: "English", nl: "Nederlands" }[l] + "</button> "; });
     h += ' <button class="chip" data-fs="-1">' + t("fontSmaller") + '</button> <button class="chip" data-fs="1">' + t("fontBigger") + "</button></div>";
     return h;
   }
@@ -403,14 +403,14 @@
   }
   function renderRef(bible, ref, title) {
     var segs = bible[ref]; if (!segs) return "";
-    var h = "<h3>" + esc(title || prettyRef(ref)) + '</h3><p dir="ltr" lang="' + textLang + '">';
+    var h = "<h3>" + esc(title || prettyRef(ref)) + '</h3><p dir="' + (textLang === "ar" ? "rtl" : "ltr") + '" lang="' + textLang + '">';
     segs.forEach(function (s, i) {
       if (segs.length > 1) h += (i ? "<br>" : "") + '<strong class="small">' + s.c + "</strong> ";
       s.v.forEach(function (v) { h += '<span class="v">' + v[0] + "</span>" + esc(v[1]) + " "; });
     });
     return h + "</p>";
   }
-  function psalmLabel(p) { return "Ps " + p.lxx + (p.ref.slice(3) !== p.lxx ? " (" + p.ref.slice(3) + ")" : ""); }
+  function psalmLabel(p) { return (lang === "ar" ? "مزمور " : "Ps ") + p.lxx + (p.ref.slice(3) !== p.lxx ? " (" + p.ref.slice(3) + ")" : ""); }
   function viewAgpeya(book, hourId) {
     return Promise.all([load(book.file), load("data/bible-" + textLang + ".json"), load("data/links.json")]).then(function (r) {
       var data = r[0], bible = r[1], links = r[2], hours = data.hours;
@@ -433,7 +433,7 @@
       if (!hour) { location.hash = "#books/agpeya"; return; }
       var parts = hour.watches || [hour];
       var h2 = '<a class="back" href="#books/agpeya">' + t("back") + "</a><h1>" + esc(L(hour.name)) + '</h1><p class="muted">' + esc(L(hour.theme)) + "</p>" + textControls();
-      if (lang === "ar") h2 += '<div class="card small"><p>' + t("fullText") + "</p>" + linkList + "</div>";
+      
       h2 += '<div class="card reader">' + renderRef(bible, data.common.lordsPrayer, L(N("Das Vaterunser", "The Lord's Prayer", "الصلاة الربانية", "Het Onze Vader"))) +
         renderRef(bible, data.common.ps50.ref, "Ps 50 (51)") + "</div>";
       parts.forEach(function (w, wi) {
@@ -444,7 +444,7 @@
         h2 += '<div class="card reader">' + renderRef(bible, w.gospel, t("gospel") + " – " + prettyRef(w.gospel)) + "</div>";
       });
       h2 += '<p class="src">' + t("textSrc") + "</p>";
-      if (lang !== "ar") h2 += '<div class="card small"><p>' + t("fullText") + "</p>" + linkList + "</div>";
+      h2 += '<div class="card small"><p>' + t("fullText") + "</p>" + linkList + "</div>";
       app.innerHTML = h2;
       app.querySelectorAll("[data-p]").forEach(function (b) {
         b.onclick = function () {
@@ -587,7 +587,7 @@
     p.catch(function (e) { app.innerHTML = '<p class="warn">Error: ' + esc(e.message) + "</p>"; });
   }
   document.querySelectorAll("[data-lang]").forEach(function (b) {
-    b.onclick = function () { lang = b.dataset.lang; localStorage.setItem("lang", lang); if (lang !== "ar") { textLang = lang; localStorage.setItem("textLang", textLang); } applyLang(); route(); };
+    b.onclick = function () { lang = b.dataset.lang; localStorage.setItem("lang", lang); textLang = lang; localStorage.setItem("textLang", textLang); applyLang(); route(); };
   });
   window.addEventListener("hashchange", function () { route(); window.scrollTo(0, 0); });
   window.addEventListener("scroll", function () { var b = document.querySelector(".totop"); if (b) b.classList.toggle("show", window.scrollY > 600); });
