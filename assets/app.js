@@ -324,7 +324,7 @@
         return l ? '<a class="btn alt" target="_blank" rel="noopener" href="' + esc(lang === "ar" && l.url_ar ? l.url_ar : l.url) + '">' + t(label) + "</a>" : "";
       }
       var seasons = seasonsOn(now).filter(function (s) { return s.kind !== "feast" || +s.start === +dayOnly(now); });
-      var h = '<section class="card hero"><img class="logo" src="assets/logo-orig.png" alt="" width="170" height="170"><h1>' + t("welcome") + '</h1><p>' + esc(L(church.name)) + "</p>" +
+      var h = '<section class="card hero"><img class="logo" src="assets/logo-cream.png" alt="" width="200" height="200"><h1>' + t("welcome") + '</h1><p>' + esc(L(church.name)) + "</p>" +
         '<p class="muted small">' + t("today") + ": " + esc(fmtDate(now)) + " · " + esc(copticString(now)) +
         (seasons.length ? " · " + seasons.map(function (s) { return esc(L(s.name)); }).join(", ") : "") + "</p></section>";
       var fi = fastInfo(now), nm = nextMajor(now), days = nm ? Math.round((nm.start - dayOnly(now)) / 864e5) : null;
