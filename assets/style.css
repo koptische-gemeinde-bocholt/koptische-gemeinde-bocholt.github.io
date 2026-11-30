@@ -8,7 +8,7 @@ html{font-size:17px}
 body{margin:0;background:var(--bg);color:var(--ink);font-family:system-ui,-apple-system,"Segoe UI",Roboto,"Noto Sans","Noto Naskh Arabic",Tahoma,sans-serif;line-height:1.55}
 [dir=rtl] body,[dir=rtl]{font-family:"Noto Naskh Arabic","Segoe UI",Tahoma,system-ui,sans-serif}
 a{color:var(--red)}
-.top{display:flex;align-items:center;justify-content:space-between;gap:12px;padding:12px 18px;background:var(--red);color:#fff}
+.top{display:flex;align-items:center;justify-content:space-between;gap:12px;padding:12px 18px;background:var(--red) url(pattern.png) repeat;color:#fff}
 .brand{display:flex;align-items:center;gap:10px;color:#fff;text-decoration:none;font-weight:650;font-size:1.02rem}
 .brand img{border-radius:8px;flex:none}
 .lang{display:flex;gap:4px;flex:none}
@@ -22,7 +22,7 @@ h1{font-size:1.6rem;margin:.2em 0 .5em;color:var(--red)}
 h2{font-size:1.2rem;margin:1.4em 0 .5em}
 h3{font-size:1.05rem;margin:1em 0 .3em}
 .card{background:var(--card);border:1px solid var(--line);border-radius:var(--radius);padding:16px 18px;margin:12px 0;box-shadow:var(--shadow)}
-.hero{background:linear-gradient(135deg,var(--red),var(--red2));color:#fff;border:none}
+.hero{background:var(--red) url(pattern.png) repeat;color:#fff;border:none}
 .hero h1{color:#fff;margin-top:0}
 .hero .muted{color:#f3dcdc}
 .muted{color:var(--muted)}
