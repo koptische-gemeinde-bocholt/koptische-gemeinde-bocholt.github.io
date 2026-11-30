@@ -13,39 +13,42 @@
       "en": "Dioceses, communities, calendar",
       "ar": "الإيبارشيات والكنائس والتقويم",
       "nl": "Bisdommen, gemeenschappen, kalender"
-    }
+    },
+    "lang": "multi"
   },
   {
     "url": "https://copticchurch.net/liturgy/agpeya/index.html",
     "agpeya": true,
     "title": {
-      "de": "Agpeya online (Englisch)",
-      "en": "Agpeya online (English)",
-      "ar": "الأجبية أونلاين (إنجليزي)",
-      "nl": "Agpeya online (Engels)"
+      "de": "Agpeya online",
+      "en": "Agpeya online",
+      "ar": "الأجبية أونلاين",
+      "nl": "Agpeya online"
     },
     "desc": {
       "de": "copticchurch.net",
       "en": "copticchurch.net",
       "ar": "copticchurch.net",
       "nl": "copticchurch.net"
-    }
+    },
+    "lang": "en"
   },
   {
     "url": "https://st-takla.org/",
     "agpeya": true,
     "title": {
-      "de": "St-Takla.org (Arabisch): Agpeya, Bibel, Lesungen",
-      "en": "St-Takla.org (Arabic): Agpeya, Bible, readings",
+      "de": "St-Takla.org: Agpeya, Bibel, Lesungen",
+      "en": "St-Takla.org: Agpeya, Bible, readings",
       "ar": "موقع الأنبا تكلا: الأجبية والكتاب المقدس والقراءات",
-      "nl": "St-Takla.org (Arabisch): Agpeya, Bijbel, lezingen"
+      "nl": "St-Takla.org: Agpeya, Bijbel, lezingen"
     },
     "desc": {
       "de": "Arabischer Text der Agpeya",
       "en": "Arabic text of the Agpeya",
       "ar": "النص العربي للأجبية",
       "nl": "Arabische tekst van de Agpeya"
-    }
+    },
+    "lang": "ar"
   },
   {
     "url": "https://suscopts.org/coptic-reader",
@@ -61,7 +64,8 @@
       "en": "Agpeya, liturgy and readings in many languages",
       "ar": "الأجبية والقداس والقراءات بعدة لغات",
       "nl": "Agpeya, liturgie en lezingen in vele talen"
-    }
+    },
+    "lang": "multi"
   },
   {
     "url": "https://st-takla.org/zJ/index.php/en-readings-katamaros",
@@ -78,23 +82,25 @@
       "ar": "St-Takla.org",
       "nl": "St-Takla.org"
     },
-    "tag": "readings"
+    "tag": "readings",
+    "lang": "en"
   },
   {
     "url": "https://st-takla.org/Agpeya.html",
     "agpeya": false,
     "title": {
-      "de": "Agpeya (Arabisch, St-Takla)",
-      "en": "Agpeya (Arabic, St-Takla)",
+      "de": "Agpeya",
+      "en": "Agpeya",
       "ar": "الأجبية – موقع الأنبا تكلا",
-      "nl": "Agpeya (Arabisch, St-Takla)"
+      "nl": "Agpeya"
     },
     "desc": {
       "de": "St-Takla.org",
       "en": "St-Takla.org",
       "ar": "St-Takla.org",
       "nl": "St-Takla.org"
-    }
+    },
+    "lang": "ar"
   },
   {
     "url": "https://st-takla.org/Multimedia/006-Agpeya-index.html",
@@ -110,7 +116,8 @@
       "en": "St-Takla.org",
       "ar": "St-Takla.org",
       "nl": "St-Takla.org"
-    }
+    },
+    "lang": "ar"
   },
   {
     "url": "https://st-takla.org/Multimedia/002-Hymns-index.html",
@@ -126,7 +133,8 @@
       "en": "St-Takla.org",
       "ar": "St-Takla.org",
       "nl": "St-Takla.org"
-    }
+    },
+    "lang": "ar"
   },
   {
     "url": "https://st-takla.org/zJ/index.php/en-synaxarion",
@@ -143,7 +151,8 @@
       "ar": "St-Takla.org",
       "nl": "St-Takla.org"
     },
-    "tag": "saint"
+    "tag": "saint",
+    "lang": "en"
   },
   {
     "url": "https://st-takla.org/Feastes-&-Special-Events/00-St-Takla.org_Orthodox-Monthly-Coptic-Calendar/00-Al-Natiga-Al-Keptia-Current-Year-index.html",
@@ -159,7 +168,8 @@
       "en": "St-Takla.org",
       "ar": "St-Takla.org",
       "nl": "St-Takla.org"
-    }
+    },
+    "lang": "ar"
   },
   {
     "url": "https://st-takla.org/Holy-Bible_.html",
@@ -175,7 +185,8 @@
       "en": "St-Takla.org",
       "ar": "St-Takla.org",
       "nl": "St-Takla.org"
-    }
+    },
+    "lang": "ar"
   },
   {
     "url": "https://st-takla.org/Bibles/Holy-Bible.html",
@@ -191,16 +202,18 @@
       "en": "St-Takla.org",
       "ar": "St-Takla.org",
       "nl": "St-Takla.org"
-    }
+    },
+    "lang": "en"
   },
   {
-    "url": "https://st-takla.org/Prayers-Slawat/Online-Coptic-Prayer-Book-01-Index.html",
+    "url": "https://st-takla.org/pub_Bible-Interpretations/Tafseer-Al-Keta-Al-Mokadas-index.html",
     "agpeya": false,
+    "lang": "ar",
     "title": {
-      "de": "Gebete (Arabisch)",
-      "en": "Prayers (Arabic)",
-      "ar": "كتاب الصلوات",
-      "nl": "Gebeden (Arabisch)"
+      "de": "Bibelauslegung – alle Kommentare",
+      "en": "Bible commentaries – all",
+      "ar": "تفسير الكتاب المقدس – كل التفاسير",
+      "nl": "Bijbeluitleg – alle commentaren"
     },
     "desc": {
       "de": "St-Takla.org",
@@ -208,6 +221,125 @@
       "ar": "St-Takla.org",
       "nl": "St-Takla.org"
     }
+  },
+  {
+    "url": "https://st-takla.org/pub_Bible-Interpretations/Tafseer-Al-Keta-Al-Mokadas-index-1-Father-Tadros-Yaacoub-Malaty.html",
+    "agpeya": false,
+    "lang": "ar",
+    "title": {
+      "de": "Bibelauslegung von Fr. Tadros Yacoub Malaty",
+      "en": "Bible commentary by Fr. Tadros Yacoub Malaty",
+      "ar": "تفسير الكتاب المقدس – القمص تادرس يعقوب ملطي",
+      "nl": "Bijbeluitleg door Fr. Tadros Yacoub Malaty"
+    },
+    "desc": {
+      "de": "St-Takla.org",
+      "en": "St-Takla.org",
+      "ar": "St-Takla.org",
+      "nl": "St-Takla.org"
+    }
+  },
+  {
+    "url": "https://st-takla.org/pub_Bible-Interpretations/Tafseer-Al-Keta-Al-Mokadas-index-2-Father-Antonios-Fekry.html",
+    "agpeya": false,
+    "lang": "ar",
+    "title": {
+      "de": "Bibelauslegung von Fr. Antonious Fekry",
+      "en": "Bible commentary by Fr. Antonious Fekry",
+      "ar": "تفسير الكتاب المقدس – القمص أنطونيوس فكري",
+      "nl": "Bijbeluitleg door Fr. Antonious Fekry"
+    },
+    "desc": {
+      "de": "St-Takla.org",
+      "en": "St-Takla.org",
+      "ar": "St-Takla.org",
+      "nl": "St-Takla.org"
+    }
+  },
+  {
+    "url": "https://st-takla.org/books/st-mark-c-mg/bible-ce/index.html",
+    "agpeya": false,
+    "lang": "ar",
+    "title": {
+      "de": "Kirchliche Enzyklopädie zur Bibelauslegung",
+      "en": "Church Encyclopedia Bible commentary",
+      "ar": "الموسوعة الكنسية لتفسير الكتاب المقدس",
+      "nl": "Kerkelijke encyclopedie – Bijbeluitleg"
+    },
+    "desc": {
+      "de": "St-Takla.org",
+      "en": "St-Takla.org",
+      "ar": "St-Takla.org",
+      "nl": "St-Takla.org"
+    }
+  },
+  {
+    "url": "https://st-takla.org/Bibles/BibleSearch/search.php",
+    "agpeya": false,
+    "lang": "ar",
+    "title": {
+      "de": "In der Bibel suchen",
+      "en": "Search the Bible",
+      "ar": "البحث في الكتاب المقدس",
+      "nl": "Zoeken in de Bijbel"
+    },
+    "desc": {
+      "de": "St-Takla.org",
+      "en": "St-Takla.org",
+      "ar": "St-Takla.org",
+      "nl": "St-Takla.org"
+    }
+  },
+  {
+    "url": "https://st-takla.org/Full-Free-Coptic-Books/FreeCopticBooks-002-Holy-Arabic-Bible-Dictionary/Kamous-Al-Engeel-index.html",
+    "agpeya": false,
+    "lang": "ar",
+    "title": {
+      "de": "Bibellexikon",
+      "en": "Bible dictionary",
+      "ar": "قاموس الكتاب المقدس",
+      "nl": "Bijbelwoordenboek"
+    },
+    "desc": {
+      "de": "St-Takla.org",
+      "en": "St-Takla.org",
+      "ar": "St-Takla.org",
+      "nl": "St-Takla.org"
+    }
+  },
+  {
+    "url": "https://st-takla.org/bible/dictionary/en/index.html",
+    "agpeya": false,
+    "lang": "en",
+    "title": {
+      "de": "Bibellexikon",
+      "en": "Bible dictionary",
+      "ar": "قاموس الكتاب المقدس",
+      "nl": "Bijbelwoordenboek"
+    },
+    "desc": {
+      "de": "St-Takla.org",
+      "en": "St-Takla.org",
+      "ar": "St-Takla.org",
+      "nl": "St-Takla.org"
+    }
+  },
+  {
+    "url": "https://st-takla.org/Prayers-Slawat/Online-Coptic-Prayer-Book-01-Index.html",
+    "agpeya": false,
+    "title": {
+      "de": "Gebete",
+      "en": "Prayers",
+      "ar": "كتاب الصلوات",
+      "nl": "Gebeden"
+    },
+    "desc": {
+      "de": "St-Takla.org",
+      "en": "St-Takla.org",
+      "ar": "St-Takla.org",
+      "nl": "St-Takla.org"
+    },
+    "lang": "ar"
   },
   {
     "url": "https://st-takla.org/Saints/Coptic-Saint-Hagiography-Kediseen-00-index.html",
@@ -223,7 +355,8 @@
       "en": "St-Takla.org",
       "ar": "St-Takla.org",
       "nl": "St-Takla.org"
-    }
+    },
+    "lang": "ar"
   },
   {
     "url": "https://st-takla.org/Learn_Languages/01_Learn_Coptic-ta3leem-2ebty/Learn-Coptic_00-index_El-Fehres.html",
@@ -239,6 +372,7 @@
       "en": "St-Takla.org",
       "ar": "St-Takla.org",
       "nl": "St-Takla.org"
-    }
+    },
+    "lang": "ar"
   }
 ]
