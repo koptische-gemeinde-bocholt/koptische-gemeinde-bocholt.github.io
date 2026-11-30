@@ -23,7 +23,7 @@
       links: "Nützliche Links", "foot.texts": "Bibeltexte: Van Dyck (Arabisch), King James, Elberfelder 1905, Statenvertaling (gemeinfrei). Es werden keine Cookies und keine Tracker verwendet.",
       "foot.unofficial": "Gemeinde-Website · Inhalte ohne Gewähr.",
       days: ["Sonntag", "Montag", "Dienstag", "Mittwoch", "Donnerstag", "Freitag", "Samstag"],
-      arNote: "", textLang: "Textsprache", news: "Neuigkeiten", "nav.faq": "Fragen", faqTitle: "Häufige Fragen", faqIntro: "Kurze Antworten von unserer Gemeinde.", faqMore: "Mehr dazu auf St-Takla.org", fastToday: "Heute ist ein Fastentag", noFast: "Heute ist kein Fastentag", fastWhy: "Mittwoch/Freitag", untilFeast: "Tage bis", today0: "Heute ist", verseDay: "Vers des Tages", monthView: "Monatsansicht", dlFeasts: "Alle Feste und Fasten in meinen Kalender", share: "Seite teilen", copied: "Link kopiert", fastDay: "Fastentag", feastDay: "Fest", legend: "✝️ Fest · 🕯️ Fasten · 🌿 Freudenzeit", todayCard: "Heute in der Kirche", readings: "Lesungen von heute (Katameros)", saint: "Heilige des Tages (Synaxarium)", stTakla: "Mehr auf St-Takla.org", openPdf: "Im Browser öffnen", downloadPdf: "Herunterladen", pdfHint: "Tipp: Auf den Inhaltsverzeichnis-Seiten kann man auf ein Kapitel tippen. Die Datei ist groß, am besten im WLAN öffnen."
+      arNote: "", textLang: "Textsprache", locLiturgy: "Orte der Liturgie", locService: "Sonntagsschule und Familientreffen", news: "Neuigkeiten", "nav.faq": "Fragen", faqTitle: "Häufige Fragen", faqIntro: "Kurze Antworten von unserer Gemeinde.", faqMore: "Mehr dazu auf St-Takla.org", fastToday: "Heute ist ein Fastentag", noFast: "Heute ist kein Fastentag", fastWhy: "Mittwoch/Freitag", untilFeast: "Tage bis", today0: "Heute ist", verseDay: "Vers des Tages", monthView: "Monatsansicht", dlFeasts: "Alle Feste und Fasten in meinen Kalender", share: "Seite teilen", copied: "Link kopiert", fastDay: "Fastentag", feastDay: "Fest", legend: "✝️ Fest · 🕯️ Fasten · 🌿 Freudenzeit", todayCard: "Heute in der Kirche", readings: "Lesungen von heute (Katameros)", saint: "Heilige des Tages (Synaxarium)", stTakla: "Mehr auf St-Takla.org", openPdf: "Im Browser öffnen", downloadPdf: "Herunterladen", pdfHint: "Tipp: Auf den Inhaltsverzeichnis-Seiten kann man auf ein Kapitel tippen. Die Datei ist groß, am besten im WLAN öffnen."
     },
     en: {
       "nav.home": "Home", "nav.services": "Services", "nav.books": "Prayer books", "nav.calendar": "Calendar", "nav.links": "Links",
@@ -44,7 +44,7 @@
       links: "Useful links", "foot.texts": "Bible texts: Van Dyck (Arabic), King James, Elberfelder 1905, Statenvertaling (public domain). No cookies, no trackers.",
       "foot.unofficial": "Community website · information without guarantee.",
       days: ["Sunday", "Monday", "Tuesday", "Wednesday", "Thursday", "Friday", "Saturday"],
-      arNote: "", textLang: "Text language", news: "News", "nav.faq": "Questions", faqTitle: "Frequently asked questions", faqIntro: "Short answers from our community.", faqMore: "More on St-Takla.org", fastToday: "Today is a fasting day", noFast: "Today is not a fasting day", fastWhy: "Wednesday/Friday", untilFeast: "days until", today0: "Today is", verseDay: "Verse of the day", monthView: "Month view", dlFeasts: "Add all feasts and fasts to my calendar", share: "Share this page", copied: "Link copied", fastDay: "Fasting day", feastDay: "Feast", legend: "✝️ Feast · 🕯️ Fast · 🌿 Joyful season", todayCard: "Today in the Church", readings: "Today's readings (Katameros)", saint: "Saint of the day (Synaxarium)", stTakla: "More on St-Takla.org", openPdf: "Open in browser", downloadPdf: "Download", pdfHint: "Tip: on the index pages you can tap a chapter. The file is large, best opened on Wi-Fi."
+      arNote: "", textLang: "Text language", locLiturgy: "Liturgy locations", locService: "Sunday school and family meeting", news: "News", "nav.faq": "Questions", faqTitle: "Frequently asked questions", faqIntro: "Short answers from our community.", faqMore: "More on St-Takla.org", fastToday: "Today is a fasting day", noFast: "Today is not a fasting day", fastWhy: "Wednesday/Friday", untilFeast: "days until", today0: "Today is", verseDay: "Verse of the day", monthView: "Month view", dlFeasts: "Add all feasts and fasts to my calendar", share: "Share this page", copied: "Link copied", fastDay: "Fasting day", feastDay: "Feast", legend: "✝️ Feast · 🕯️ Fast · 🌿 Joyful season", todayCard: "Today in the Church", readings: "Today's readings (Katameros)", saint: "Saint of the day (Synaxarium)", stTakla: "More on St-Takla.org", openPdf: "Open in browser", downloadPdf: "Download", pdfHint: "Tip: on the index pages you can tap a chapter. The file is large, best opened on Wi-Fi."
     },
     nl: {
       "nav.home": "Start", "nav.services": "Diensten", "nav.books": "Gebedenboeken", "nav.calendar": "Kalender", "nav.links": "Links",
@@ -65,7 +65,7 @@
       links: "Nuttige links", "foot.texts": "Bijbelteksten: Van Dyck (Arabisch), King James, Elberfelder 1905, Statenvertaling (publiek domein). Geen cookies, geen trackers.",
       "foot.unofficial": "Website van de gemeenschap · informatie zonder garantie.",
       days: ["zondag", "maandag", "dinsdag", "woensdag", "donderdag", "vrijdag", "zaterdag"],
-      arNote: "", textLang: "Teksttaal", news: "Nieuws", "nav.faq": "Vragen", faqTitle: "Veelgestelde vragen", faqIntro: "Korte antwoorden van onze gemeenschap.", faqMore: "Meer op St-Takla.org", fastToday: "Vandaag is een vastendag", noFast: "Vandaag is geen vastendag", fastWhy: "woensdag/vrijdag", untilFeast: "dagen tot", today0: "Vandaag is", verseDay: "Vers van de dag", monthView: "Maandoverzicht", dlFeasts: "Alle feesten en vasten in mijn agenda", share: "Pagina delen", copied: "Link gekopieerd", fastDay: "Vastendag", feastDay: "Feest", legend: "✝️ Feest · 🕯️ Vasten · 🌿 Vreugdetijd", openPdf: "Openen in browser", downloadPdf: "Downloaden", pdfHint: "Tip: op de inhoudspagina's kunt u op een hoofdstuk tikken. Het bestand is groot, open het bij voorkeur via wifi.",
+      arNote: "", textLang: "Teksttaal", locLiturgy: "Locaties van de liturgie", locService: "Zondagsschool en gezinsbijeenkomst", news: "Nieuws", "nav.faq": "Vragen", faqTitle: "Veelgestelde vragen", faqIntro: "Korte antwoorden van onze gemeenschap.", faqMore: "Meer op St-Takla.org", fastToday: "Vandaag is een vastendag", noFast: "Vandaag is geen vastendag", fastWhy: "woensdag/vrijdag", untilFeast: "dagen tot", today0: "Vandaag is", verseDay: "Vers van de dag", monthView: "Maandoverzicht", dlFeasts: "Alle feesten en vasten in mijn agenda", share: "Pagina delen", copied: "Link gekopieerd", fastDay: "Vastendag", feastDay: "Feest", legend: "✝️ Feest · 🕯️ Vasten · 🌿 Vreugdetijd", openPdf: "Openen in browser", downloadPdf: "Downloaden", pdfHint: "Tip: op de inhoudspagina's kunt u op een hoofdstuk tikken. Het bestand is groot, open het bij voorkeur via wifi.",
       todayCard: "Vandaag in de kerk", readings: "Lezingen van vandaag (Katameros)", saint: "Heilige van de dag (Synaxarium)", stTakla: "Meer op St-Takla.org"
     },
     ar: {
@@ -87,7 +87,7 @@
       links: "روابط مفيدة", "foot.texts": "نصوص الكتاب المقدس: ترجمة فان دايك العربية وترجمات قديمة أخرى (ملك عام). لا توجد ملفات تعريف ارتباط ولا تتبّع.",
       "foot.unofficial": "موقع الكنيسة · المعلومات بدون ضمان.",
       days: ["الأحد", "الاثنين", "الثلاثاء", "الأربعاء", "الخميس", "الجمعة", "السبت"],
-      arNote: "", textLang: "لغة النص", news: "إعلانات", "nav.faq": "أسئلة", faqTitle: "أسئلة شائعة", faqIntro: "إجابات قصيرة من كنيستنا.", faqMore: "المزيد على موقع الأنبا تكلا", fastToday: "اليوم يوم صوم", noFast: "اليوم ليس يوم صوم", fastWhy: "الأربعاء/الجمعة", untilFeast: "يوم حتى", today0: "اليوم", verseDay: "آية اليوم", monthView: "عرض الشهر", dlFeasts: "إضافة كل الأعياد والأصوام إلى تقويمي", share: "مشاركة الصفحة", copied: "تم نسخ الرابط", fastDay: "يوم صوم", feastDay: "عيد", legend: "✝️ عيد · 🕯️ صوم · 🌿 زمن الفرح", todayCard: "اليوم في الكنيسة", readings: "قراءات اليوم (القطمارس)", saint: "سنكسار اليوم", stTakla: "المزيد على موقع الأنبا تكلا", openPdf: "فتح في المتصفح", downloadPdf: "تحميل", pdfHint: "ملاحظة: في صفحات الفهرس يمكنك الضغط على أي جزء. الملف كبير، يفضّل فتحه على الواي فاي."
+      arNote: "", textLang: "لغة النص", locLiturgy: "أماكن القداس", locService: "مدارس الأحد واجتماع الأسرة", news: "إعلانات", "nav.faq": "أسئلة", faqTitle: "أسئلة شائعة", faqIntro: "إجابات قصيرة من كنيستنا.", faqMore: "المزيد على موقع الأنبا تكلا", fastToday: "اليوم يوم صوم", noFast: "اليوم ليس يوم صوم", fastWhy: "الأربعاء/الجمعة", untilFeast: "يوم حتى", today0: "اليوم", verseDay: "آية اليوم", monthView: "عرض الشهر", dlFeasts: "إضافة كل الأعياد والأصوام إلى تقويمي", share: "مشاركة الصفحة", copied: "تم نسخ الرابط", fastDay: "يوم صوم", feastDay: "عيد", legend: "✝️ عيد · 🕯️ صوم · 🌿 زمن الفرح", todayCard: "اليوم في الكنيسة", readings: "قراءات اليوم (القطمارس)", saint: "سنكسار اليوم", stTakla: "المزيد على موقع الأنبا تكلا", openPdf: "فتح في المتصفح", downloadPdf: "تحميل", pdfHint: "ملاحظة: في صفحات الفهرس يمكنك الضغط على أي جزء. الملف كبير، يفضّل فتحه على الواي فاي."
     }
   };
 
@@ -283,8 +283,19 @@
     var f = { hour: "2-digit", minute: "2-digit" };
     return o.start.toLocaleTimeString(loc, f) + " – " + o.end.toLocaleTimeString(loc, f);
   }
-  function mapLinks(church) {
-    var q = encodeURIComponent(church.address.mapQuery || church.address.lines.join(", "));
+  function locationsHtml(church) {
+    var locs = church.locations || [{ kind: "liturgy", lines: church.address.lines }], h = "";
+    ["liturgy", "service"].forEach(function (k) {
+      var list = locs.filter(function (l) { return l.kind === k; }); if (!list.length) return;
+      h += '<div class="card"><strong>' + (k === "liturgy" ? "⛪ " + t("locLiturgy") : "👨‍👩‍👧 " + t("locService")) + "</strong>" +
+        (k === "liturgy" && list.length > 1 ? '<p class="small muted">' + esc(L(church.note)) + "</p>" : "");
+      list.forEach(function (l) { h += '<div class="loc"><div>' + l.lines.map(esc).join(", ") + "</div><div>" + mapLinks(l) + "</div></div>"; });
+      h += "</div>";
+    });
+    return h;
+  }
+  function mapLinks(loc) {
+    var a = loc.address || loc, q = encodeURIComponent(a.mapQuery || a.lines.join(", "));
     return '<a class="btn" target="_blank" rel="noopener" href="https://www.google.com/maps/dir/?api=1&destination=' + q + '">' + t("route") + "</a>" +
       '<a class="btn alt" target="_blank" rel="noopener" href="https://www.openstreetmap.org/search?query=' + q + '">' + t("openOsm") + "</a>";
   }
@@ -313,7 +324,7 @@
         return l ? '<a class="btn alt" target="_blank" rel="noopener" href="' + esc(lang === "ar" && l.url_ar ? l.url_ar : l.url) + '">' + t(label) + "</a>" : "";
       }
       var seasons = seasonsOn(now).filter(function (s) { return s.kind !== "feast" || +s.start === +dayOnly(now); });
-      var h = '<section class="card hero"><h1>' + t("welcome") + '</h1><p>' + t("welcomeText") + "</p>" +
+      var h = '<section class="card hero"><img class="logo" src="assets/logo.jpg" alt="" width="120" height="120"><h1>' + t("welcome") + '</h1><p>' + esc(L(church.name)) + "</p>" +
         '<p class="muted small">' + t("today") + ": " + esc(fmtDate(now)) + " · " + esc(copticString(now)) +
         (seasons.length ? " · " + seasons.map(function (s) { return esc(L(s.name)); }).join(", ") : "") + "</p></section>";
       var fi = fastInfo(now), nm = nextMajor(now), days = nm ? Math.round((nm.start - dayOnly(now)) / 864e5) : null;
@@ -329,8 +340,7 @@
         if (church.placeholder) h += '<p><span class="badge">' + t("provisional") + "</span></p>";
       } else h += '<p class="muted">' + t("noServices") + "</p>";
       h += '<p><a href="#services">' + t("allServices") + " →</a></p>";
-      h += "<h2>" + t("place") + '</h2><div class="card"><strong>' + esc(L(church.name)) + "</strong><br>" +
-        church.address.lines.map(esc).join("<br>") + "<p>" + mapLinks(church) + "</p></div>";
+      h += "<h2>" + t("place") + "</h2>" + locationsHtml(church);
       h += "<h2>" + t("books") + '</h2><div class="grid">' + books.map(bookTile).join("") + "</div>";
       h += '<p><a class="btn alt" href="#faq">' + t("faqTitle") + " →</a></p>";
       h += "<p>" + shareBtn() + "</p>";
@@ -358,8 +368,7 @@
       h += "</div>";
       if ((church.weekly || []).length) h += '<button class="btn" data-ics-all>' + t("addAll") + "</button>";
       h += "<h2>" + t("upcoming") + '</h2><div class="card">' + (occ.length ? occ.map(function (o, i) { return svcRow(o, i, false); }).join("") : '<p class="muted">' + t("noServices") + "</p>") + "</div>";
-      h += '<p class="muted small">' + esc(L(church.note)) + "</p>";
-      h += "<h2>" + t("place") + '</h2><div class="card">' + church.address.lines.map(esc).join("<br>") + "<p>" + mapLinks(church) + "</p></div>";
+      h += "<h2>" + t("place") + "</h2>" + locationsHtml(church);
       if (church.links && church.links.livestream) h += '<p><a class="btn" target="_blank" rel="noopener" href="' + esc(church.links.livestream) + '">Livestream</a></p>';
       app.innerHTML = h; bindIcs(church, occ);
     });
