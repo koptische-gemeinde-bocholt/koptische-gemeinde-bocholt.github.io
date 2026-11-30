@@ -100,10 +100,10 @@ html{scroll-behavior:smooth}
   .daybox{background:#1f1a19}
 }
 .ann{border-inline-start:5px solid var(--gold)}.ann p{margin:.3em 0 0}
-.hero .logo{float:inline-end;width:120px;height:120px;border-radius:16px;background:#fff;padding:6px;margin:0 0 8px 12px;box-shadow:0 2px 10px rgba(0,0,0,.25)}
+.hero .logo{float:inline-end;width:120px;height:120px;margin:0 0 8px 12px}
 [dir=rtl] .hero .logo{margin:0 12px 8px 0}
 .hero::after{content:"";display:block;clear:both}
-.brand img.logo-s{background:#fff;border-radius:8px;padding:2px}
+.brand img.logo-s{background:none}
 .loc{display:flex;justify-content:space-between;align-items:center;gap:8px;flex-wrap:wrap;border-top:1px solid var(--line);padding:8px 0}
 .loc:first-of-type{border-top:none}
 @media (max-width:520px){.hero .logo{width:84px;height:84px}}
