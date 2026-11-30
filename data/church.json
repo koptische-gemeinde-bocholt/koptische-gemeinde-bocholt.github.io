@@ -1,23 +1,23 @@
 {
   "name": {
-    "de": "Koptisch-Orthodoxe Gemeinde Bocholt",
-    "en": "Coptic Orthodox Church Bocholt",
-    "ar": "كنيسة الأقباط الأرثوذكس في بوخولت",
-    "nl": "Koptisch-Orthodoxe Gemeenschap Bocholt"
+    "de": "Koptisch-Orthodoxe Kirche St. Maria und St. Antonius Bocholt",
+    "en": "St. Mary & St. Anthony Coptic Orthodox Church Bocholt",
+    "ar": "كنيسة السيدة العذراء والأنبا أنطونيوس – بوخولت",
+    "nl": "Koptisch-Orthodoxe Kerk St. Maria en St. Antonius Bocholt"
   },
   "placeholder": true,
   "address": {
     "lines": [
-      "Adresse folgt",
-      "46395 Bocholt"
+      "Dinxperloer Str. 173",
+      "46399 Bocholt"
     ],
-    "mapQuery": "Bocholt, Germany"
+    "mapQuery": "Dinxperloer Str. 173, 46399 Bocholt"
   },
   "note": {
-    "de": "Bitte vor dem Besuch die aktuellen Zeiten bestätigen.",
-    "en": "Please confirm the current times before you visit.",
-    "ar": "يرجى التأكد من المواعيد قبل الحضور.",
-    "nl": "Controleer a.u.b. de actuele tijden voor uw bezoek."
+    "de": "Die Liturgie findet an einem dieser Orte statt. Bitte vor dem Besuch Ort und Zeit bestätigen.",
+    "en": "The Liturgy is held at one of these places. Please confirm place and time before you visit.",
+    "ar": "يُقام القداس في أحد هذه الأماكن. يرجى التأكد من المكان والموعد قبل الحضور.",
+    "nl": "De liturgie vindt plaats op een van deze locaties. Bevestig a.u.b. plaats en tijd voor uw bezoek."
   },
   "weekly": [
     {
@@ -46,6 +46,36 @@
         "ar": "موقعنا الجديد على الإنترنت!",
         "nl": "Onze nieuwe website is online!"
       }
+    }
+  ],
+  "locations": [
+    {
+      "kind": "liturgy",
+      "lines": [
+        "Dinxperloer Str. 173",
+        "46399 Bocholt"
+      ]
+    },
+    {
+      "kind": "liturgy",
+      "lines": [
+        "Hauptstraße 39",
+        "46414 Rhede"
+      ]
+    },
+    {
+      "kind": "liturgy",
+      "lines": [
+        "Schwertstraße 18",
+        "46395 Bocholt"
+      ]
+    },
+    {
+      "kind": "service",
+      "lines": [
+        "Stenerner Weg 14A",
+        "46397 Bocholt"
+      ]
     }
   ]
 }
