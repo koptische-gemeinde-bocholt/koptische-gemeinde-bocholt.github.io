@@ -552,10 +552,11 @@
       app.innerHTML = h;
     });
   }
+  var LANGTAG = { ar: { de: "(Arabisch)", en: "(Arabic)", ar: "(عربي)", nl: "(Arabisch)" }, en: { de: "(Englisch)", en: "(English)", ar: "(إنجليزي)", nl: "(Engels)" }, multi: { de: "(mehrsprachig)", en: "(many languages)", ar: "(عدة لغات)", nl: "(meertalig)" } };
   function viewLinks() {
     return load("data/links.json").then(function (links) {
       app.innerHTML = "<h1>" + t("links") + '</h1><div class="grid">' + links.map(function (l) {
-        return '<a class="card tile" target="_blank" rel="noopener" href="' + esc(l.url) + '"><strong>' + esc(L(l.title)) + '</strong><span class="muted small">' + esc(L(l.desc)) + "</span></a>";
+        return '<a class="card tile" target="_blank" rel="noopener" href="' + esc(l.url) + '"><strong>' + esc(L(l.title)) + (l.lang ? " " + esc(L(LANGTAG[l.lang])) : "") + '</strong><span class="muted small">' + esc(L(l.desc)) + "</span></a>";
       }).join("") + "</div>";
     });
   }
