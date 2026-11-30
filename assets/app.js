@@ -6,7 +6,7 @@
   var T = {
     de: {
       "nav.home": "Start", "nav.services": "Gottesdienste", "nav.books": "Gebetbücher", "nav.calendar": "Kalender", "nav.links": "Links",
-      welcome: "Herzlich willkommen", welcomeText: "Wir sind die koptisch-orthodoxe Gemeinde in Bocholt. Alle sind zu unseren Gottesdiensten herzlich eingeladen.",
+      welcome: "Herzlich willkommen", welcomeText: "Koptisch-Orthodoxe Gemeinde Bocholt",
       nextService: "Nächster Gottesdienst", allServices: "Alle Gottesdienste", place: "Ort", route: "Route planen",
       openOsm: "In OpenStreetMap öffnen", today: "Heute", copticDate: "Koptisches Datum", prayNow: "Jetzt beten",
       weekly: "Jede Woche", upcoming: "Die nächsten Termine", addCal: "In Kalender", addAll: "Alle wöchentlichen Termine in meinen Kalender",
@@ -27,7 +27,7 @@
     },
     en: {
       "nav.home": "Home", "nav.services": "Services", "nav.books": "Prayer books", "nav.calendar": "Calendar", "nav.links": "Links",
-      welcome: "Welcome", welcomeText: "We are the Coptic Orthodox community in Bocholt. Everyone is warmly invited to our services.",
+      welcome: "Welcome", welcomeText: "Coptic Orthodox Church Bocholt",
       nextService: "Next service", allServices: "All services", place: "Location", route: "Get directions",
       openOsm: "Open in OpenStreetMap", today: "Today", copticDate: "Coptic date", prayNow: "Pray now",
       weekly: "Every week", upcoming: "Upcoming dates", addCal: "Add to calendar", addAll: "Add all weekly services to my calendar",
@@ -48,7 +48,7 @@
     },
     nl: {
       "nav.home": "Start", "nav.services": "Diensten", "nav.books": "Gebedenboeken", "nav.calendar": "Kalender", "nav.links": "Links",
-      welcome: "Hartelijk welkom", welcomeText: "Wij zijn de Koptisch-Orthodoxe gemeenschap in Bocholt. Iedereen is van harte welkom bij onze diensten.",
+      welcome: "Hartelijk welkom", welcomeText: "Koptisch-Orthodoxe Gemeenschap Bocholt",
       nextService: "Volgende dienst", allServices: "Alle diensten", place: "Locatie", route: "Route plannen",
       openOsm: "Openen in OpenStreetMap", today: "Vandaag", copticDate: "Koptische datum", prayNow: "Nu bidden",
       weekly: "Elke week", upcoming: "Komende data", addCal: "In agenda", addAll: "Alle wekelijkse diensten in mijn agenda",
@@ -70,7 +70,7 @@
     },
     ar: {
       "nav.home": "الرئيسية", "nav.services": "القداسات", "nav.books": "كتب الصلاة", "nav.calendar": "التقويم", "nav.links": "روابط",
-      welcome: "أهلاً وسهلاً", welcomeText: "نحن كنيسة الأقباط الأرثوذكس في بوخولت. الجميع مدعوون لحضور القداسات.",
+      welcome: "أهلاً وسهلاً", welcomeText: "كنيسة الأقباط الأرثوذكس في بوخولت",
       nextService: "القداس القادم", allServices: "كل المواعيد", place: "المكان", route: "الاتجاهات",
       openOsm: "فتح في OpenStreetMap", today: "اليوم", copticDate: "التاريخ القبطي", prayNow: "صلِّ الآن",
       weekly: "كل أسبوع", upcoming: "المواعيد القادمة", addCal: "إضافة للتقويم", addAll: "إضافة كل المواعيد الأسبوعية إلى تقويمي",
@@ -310,7 +310,7 @@
       var church = r[0], books = r[1], links = r[2], occ = occurrences(church, 60), now = new Date();
       function tagLink(tag, label) {
         var l = links.filter(function (x) { return x.tag === tag; })[0];
-        return l ? '<a class="btn alt" target="_blank" rel="noopener" href="' + esc(l.url) + '">' + t(label) + "</a>" : "";
+        return l ? '<a class="btn alt" target="_blank" rel="noopener" href="' + esc(lang === "ar" && l.url_ar ? l.url_ar : l.url) + '">' + t(label) + "</a>" : "";
       }
       var seasons = seasonsOn(now).filter(function (s) { return s.kind !== "feast" || +s.start === +dayOnly(now); });
       var h = '<section class="card hero"><h1>' + t("welcome") + '</h1><p>' + t("welcomeText") + "</p>" +
@@ -556,7 +556,7 @@
   function viewLinks() {
     return load("data/links.json").then(function (links) {
       app.innerHTML = "<h1>" + t("links") + '</h1><div class="grid">' + links.map(function (l) {
-        return '<a class="card tile" target="_blank" rel="noopener" href="' + esc(l.url) + '"><strong>' + esc(L(l.title)) + (l.lang ? " " + esc(L(LANGTAG[l.lang])) : "") + '</strong><span class="muted small">' + esc(L(l.desc)) + "</span></a>";
+        return '<a class="card tile" target="_blank" rel="noopener" href="' + esc(lang === "ar" && l.url_ar ? l.url_ar : l.url) + '"><strong>' + esc(L(l.title)) + (l.lang ? " " + esc(L(LANGTAG[l.lang])) : "") + '</strong><span class="muted small">' + esc(L(l.desc)) + "</span></a>";
       }).join("") + "</div>";
     });
   }
