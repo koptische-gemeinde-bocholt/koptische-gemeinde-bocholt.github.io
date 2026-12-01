@@ -1,5 +1,22 @@
 [
   {
+    "url": "https://www.koptische-kirche-bocholt.com",
+    "agpeya": false,
+    "lang": "multi",
+    "title": {
+      "de": "Website unserer Gemeinde",
+      "en": "Our church's website",
+      "ar": "موقع كنيستنا",
+      "nl": "Website van onze gemeenschap"
+    },
+    "desc": {
+      "de": "koptische-kirche-bocholt.com",
+      "en": "koptische-kirche-bocholt.com",
+      "ar": "koptische-kirche-bocholt.com",
+      "nl": "koptische-kirche-bocholt.com"
+    }
+  },
+  {
     "url": "https://kopten.de/",
     "agpeya": false,
     "title": {
