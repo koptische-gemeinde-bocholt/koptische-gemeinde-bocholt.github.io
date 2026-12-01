@@ -1,29 +1,139 @@
 {
   "source": "https://www.koptische-kirche-bocholt.com/",
   "about": {
-    "de": ["Unsere Gemeinde hat etwa 190 Mitglieder in rund 60 Haushalten. Mehr als die Hälfte hat die deutsche Staatsangehörigkeit.", "Wir gehören zur Diözese Süddeutschland der Koptisch-Orthodoxen Kirche.", "Zu uns kommen Familien aus Bocholt und Umgebung, auch aus Borken und Kleve.", "Neben den Gottesdiensten feiern wir Feste und organisieren zweisprachige Begegnungen und Kulturveranstaltungen."],
-    "en": ["Our community has about 190 members in around 60 households. More than half hold German citizenship.", "We belong to the Diocese of Southern Germany of the Coptic Orthodox Church.", "Families come to us from Bocholt and the area around it, also from Borken and Kleve.", "Besides the services we celebrate feasts and organise bilingual meetings and cultural events."],
-    "ar": ["تضم كنيستنا حوالي ١٩٠ عضواً في نحو ٦٠ أسرة، وأكثر من نصفهم يحملون الجنسية الألمانية.", "كنيستنا تابعة لإيبارشية جنوب ألمانيا للكنيسة القبطية الأرثوذكسية.", "تأتي إلينا أسر من بوخولت وما حولها، ومن بوركن وكليفه أيضاً.", "بجانب القداسات نحتفل بالأعياد وننظم لقاءات وفعاليات ثقافية باللغتين."],
-    "nl": ["Onze gemeenschap heeft ongeveer 190 leden in zo'n 60 huishoudens. Meer dan de helft heeft de Duitse nationaliteit.", "Wij horen bij het bisdom Zuid-Duitsland van de Koptisch-Orthodoxe Kerk.", "Er komen gezinnen uit Bocholt en omgeving, ook uit Borken en Kleef.", "Naast de diensten vieren we feesten en organiseren we tweetalige ontmoetingen en culturele activiteiten."]
+    "de": [
+      "Unsere Gemeinde hat etwa 190 Mitglieder in rund 60 Haushalten. Mehr als die Hälfte hat die deutsche Staatsangehörigkeit.",
+      "Wir gehören zur Diözese Süddeutschland der Koptisch-Orthodoxen Kirche.",
+      "Zu uns kommen Familien aus Bocholt und Umgebung, auch aus Borken und Kleve.",
+      "Neben den Gottesdiensten feiern wir Feste und organisieren zweisprachige Begegnungen und Kulturveranstaltungen."
+    ],
+    "en": [
+      "Our community has about 190 members in around 60 households. More than half hold German citizenship.",
+      "We belong to the Diocese of Southern Germany of the Coptic Orthodox Church.",
+      "Families come to us from Bocholt and the area around it, also from Borken and Kleve.",
+      "Besides the services we celebrate feasts and organise bilingual meetings and cultural events."
+    ],
+    "ar": [
+      "تضم كنيستنا حوالي ١٩٠ عضواً في نحو ٦٠ أسرة، وأكثر من نصفهم يحملون الجنسية الألمانية.",
+      "كنيستنا تابعة لإيبارشية جنوب ألمانيا للكنيسة القبطية الأرثوذكسية.",
+      "تأتي إلينا أسر من بوخولت وما حولها، ومن بوركن وكليفه أيضاً.",
+      "بجانب القداسات نحتفل بالأعياد وننظم لقاءات وفعاليات ثقافية باللغتين."
+    ],
+    "nl": [
+      "Onze gemeenschap heeft ongeveer 190 leden in zo'n 60 huishoudens. Meer dan de helft heeft de Duitse nationaliteit.",
+      "Wij horen bij het bisdom Zuid-Duitsland van de Koptisch-Orthodoxe Kerk.",
+      "Er komen gezinnen uit Bocholt en omgeving, ook uit Borken en Kleef.",
+      "Naast de diensten vieren we feesten en organiseren we tweetalige ontmoetingen en culturele activiteiten."
+    ]
   },
   "contacts": [
-    {"role": {"de": "Sekretärin des Gemeinderates", "en": "Secretary of the church council", "ar": "سكرتيرة مجلس الكنيسة", "nl": "Secretaris van de kerkenraad"}, "name": "Ibtissam Sawires", "phone": "+49 176 6490159", "email": "info@koptische-kirche-bocholt.de"},
-    {"role": {"de": "Öffentlichkeitsarbeit & Integration", "en": "Public relations & integration", "ar": "العلاقات العامة والاندماج", "nl": "Public relations & integratie"}, "name": "Emad Armanyos", "phone": "+49 179 1402940"}
+    {
+      "role": {
+        "de": "Sekretärin des Gemeinderates",
+        "en": "Secretary of the church council",
+        "ar": "سكرتيرة مجلس الكنيسة",
+        "nl": "Secretaris van de kerkenraad"
+      },
+      "name": "Ibtissam Sawires",
+      "phone": "+49 176 6490159",
+      "email": "info@koptische-kirche-bocholt.de"
+    },
+    {
+      "role": {
+        "de": "Öffentlichkeitsarbeit & Integration",
+        "en": "Public relations & integration",
+        "ar": "العلاقات العامة والاندماج",
+        "nl": "Public relations & integratie"
+      },
+      "name": "Emad Armanyos",
+      "phone": "+49 179 1402940"
+    }
   ],
   "activities": [
-    {"icon": "🧒", "img": "Schule.jpg",
-     "title": {"de": "Sonntagsschule", "en": "Sunday school", "ar": "مدارس الأحد", "nl": "Zondagsschool"},
-     "text": {"de": "Das Herzstück unserer Arbeit: Kinder lernen die Bibel, die Lehre Christi und den Glauben der Kirche kennen – mit Gruppenarbeit, kreativen Projekten und Ausflügen.", "en": "The heart of our work: children get to know the Bible, the teaching of Christ and the faith of the Church, with group work, creative projects and trips.", "ar": "قلب خدمتنا: يتعرف الأطفال على الكتاب المقدس وتعاليم المسيح وإيمان الكنيسة، من خلال أنشطة جماعية ومشروعات إبداعية ورحلات.", "nl": "Het hart van ons werk: kinderen leren de Bijbel, de leer van Christus en het geloof van de Kerk kennen, met groepswerk, creatieve projecten en uitstapjes."}},
-    {"icon": "👨‍👩‍👧", "img": "fam.jpg",
-     "title": {"de": "Familientreffen", "en": "Family meeting", "ar": "اجتماع الأسرة", "nl": "Gezinsbijeenkomst"},
-     "text": {"de": "Einmal im Monat treffen sich Familien mit Kindern und Jugendlichen zu Gebet, geistlichem Wort und Gespräch. Dazu kommen Ausflüge und Wochenend-Freizeiten.", "en": "Once a month families with children and young people meet for prayer, a spiritual talk and conversation. There are also trips and weekend retreats.", "ar": "مرة كل شهر تجتمع الأسر مع الأطفال والشباب للصلاة وكلمة روحية وحوار، بالإضافة إلى رحلات ومؤتمرات في عطلة نهاية الأسبوع.", "nl": "Eén keer per maand komen gezinnen met kinderen en jongeren samen voor gebed, een geestelijk woord en gesprek. Daarnaast zijn er uitstapjes en weekendretraites."}},
-    {"icon": "📖", "img": "treffen.jpg",
-     "title": {"de": "Dienervorbereitung", "en": "Servant preparation meeting", "ar": "اجتماع إعداد الخدام", "nl": "Voorbereiding van dienaren"},
-     "text": {"de": "Für alle, die mit Kindern und Jugendlichen dienen möchten: Bibelstudium, Wachsen im Glauben und lernen, die Botschaft Christi liebevoll weiterzugeben.", "en": "For everyone who wants to serve children and young people: Bible study, growing in faith and learning to pass on the message of Christ with love.", "ar": "لكل من يرغب في الخدمة مع الأطفال والشباب: دراسة الكتاب المقدس، والنمو في الإيمان، وتعلّم توصيل رسالة المسيح بمحبة.", "nl": "Voor iedereen die kinderen en jongeren wil dienen: Bijbelstudie, groeien in geloof en leren de boodschap van Christus met liefde door te geven."}},
-    {"icon": "🤝",
-     "title": {"de": "Weitere Dienste", "en": "Other services", "ar": "خدمات أخرى", "nl": "Andere diensten"},
-     "text": {"de": "Besuche bei Älteren, Kranken und neuen Mitgliedern, Fahrdienst, Öffentlichkeitsarbeit und Integration, Finanzen und Reinigung – getragen von Ehrenamtlichen.", "en": "Visits to the elderly, the sick and new members, rides, public relations and integration, finances and cleaning, all done by volunteers.", "ar": "زيارة كبار السن والمرضى والأعضاء الجدد، وخدمة التوصيل، والعلاقات العامة والاندماج، والمالية والنظافة، وكلها بخدمة متطوعين.", "nl": "Bezoek aan ouderen, zieken en nieuwe leden, vervoer, public relations en integratie, financiën en schoonmaak, allemaal door vrijwilligers."}}
+    {
+      "icon": "🧒",
+      "img": "Schule.jpg",
+      "title": {
+        "de": "Sonntagsschule",
+        "en": "Sunday school",
+        "ar": "مدارس الأحد",
+        "nl": "Zondagsschool"
+      },
+      "text": {
+        "de": "Das Herzstück unserer Arbeit: Kinder lernen die Bibel, die Lehre Christi und den Glauben der Kirche kennen – mit Gruppenarbeit, kreativen Projekten und Ausflügen.",
+        "en": "The heart of our work: children get to know the Bible, the teaching of Christ and the faith of the Church, with group work, creative projects and trips.",
+        "ar": "قلب خدمتنا: يتعرف الأطفال على الكتاب المقدس وتعاليم المسيح وإيمان الكنيسة، من خلال أنشطة جماعية ومشروعات إبداعية ورحلات.",
+        "nl": "Het hart van ons werk: kinderen leren de Bijbel, de leer van Christus en het geloof van de Kerk kennen, met groepswerk, creatieve projecten en uitstapjes."
+      }
+    },
+    {
+      "icon": "👨‍👩‍👧",
+      "img": "fam.jpg",
+      "title": {
+        "de": "Familientreffen",
+        "en": "Family meeting",
+        "ar": "اجتماع الأسرة",
+        "nl": "Gezinsbijeenkomst"
+      },
+      "text": {
+        "de": "Einmal im Monat treffen sich Familien mit Kindern und Jugendlichen zu Gebet, geistlichem Wort und Gespräch. Dazu kommen Ausflüge und Wochenend-Freizeiten.",
+        "en": "Once a month families with children and young people meet for prayer, a spiritual talk and conversation. There are also trips and weekend retreats.",
+        "ar": "مرة كل شهر تجتمع الأسر مع الأطفال والشباب للصلاة وكلمة روحية وحوار، بالإضافة إلى رحلات ومؤتمرات في عطلة نهاية الأسبوع.",
+        "nl": "Eén keer per maand komen gezinnen met kinderen en jongeren samen voor gebed, een geestelijk woord en gesprek. Daarnaast zijn er uitstapjes en weekendretraites."
+      }
+    },
+    {
+      "icon": "📖",
+      "img": "treffen.jpg",
+      "title": {
+        "de": "Dienervorbereitung",
+        "en": "Servant preparation meeting",
+        "ar": "اجتماع إعداد الخدام",
+        "nl": "Voorbereiding van dienaren"
+      },
+      "text": {
+        "de": "Für alle, die mit Kindern und Jugendlichen dienen möchten: Bibelstudium, Wachsen im Glauben und lernen, die Botschaft Christi liebevoll weiterzugeben.",
+        "en": "For everyone who wants to serve children and young people: Bible study, growing in faith and learning to pass on the message of Christ with love.",
+        "ar": "لكل من يرغب في الخدمة مع الأطفال والشباب: دراسة الكتاب المقدس، والنمو في الإيمان، وتعلّم توصيل رسالة المسيح بمحبة.",
+        "nl": "Voor iedereen die kinderen en jongeren wil dienen: Bijbelstudie, groeien in geloof en leren de boodschap van Christus met liefde door te geven."
+      }
+    },
+    {
+      "icon": "🤝",
+      "title": {
+        "de": "Weitere Dienste",
+        "en": "Other services",
+        "ar": "خدمات أخرى",
+        "nl": "Andere diensten"
+      },
+      "text": {
+        "de": "Besuche bei Älteren, Kranken und neuen Mitgliedern, Fahrdienst, Öffentlichkeitsarbeit und Integration, Finanzen und Reinigung – getragen von Ehrenamtlichen.",
+        "en": "Visits to the elderly, the sick and new members, rides, public relations and integration, finances and cleaning, all done by volunteers.",
+        "ar": "زيارة كبار السن والمرضى والأعضاء الجدد، وخدمة التوصيل، والعلاقات العامة والاندماج، والمالية والنظافة، وكلها بخدمة متطوعين.",
+        "nl": "Bezoek aan ouderen, zieken en nieuwe leden, vervoer, public relations en integratie, financiën en schoonmaak, allemaal door vrijwilligers."
+      }
+    }
   ],
-  "photos": ["kirche.jpg", "fest.jpg", "Jugendliche.jpg", "mo2tamar.jpg", "Irrland.jpg", "eid.jpg", "chor 2.jpg", "2odas.jpg"],
-  "gallery": "https://www.koptische-kirche-bocholt.com/Gallery.html"
+  "photos": [
+    "kirche.jpg",
+    "fest.jpg",
+    "Jugendliche.jpg",
+    "mo2tamar.jpg",
+    "Irrland.jpg",
+    "eid.jpg",
+    "chor 2.jpg",
+    "2odas.jpg"
+  ],
+  "gallery": "https://www.koptische-kirche-bocholt.com/Gallery.html",
+  "search": {
+    "de": "Wir suchen eine feste Kirche in Bocholt. Zurzeit beten wir jede Woche in verschiedenen Kirchen. Wenn Sie uns helfen können, melden Sie sich bitte bei uns.",
+    "en": "We are looking for a permanent church in Bocholt. At the moment we pray in different churches each week. If you can help us, please get in touch.",
+    "ar": "نحن نبحث عن كنيسة ثابتة في بوخولت. حالياً نصلي كل أسبوع في كنائس مختلفة. إن كان بإمكانك مساعدتنا، يرجى التواصل معنا.",
+    "nl": "Wij zoeken een vaste kerk in Bocholt. Op dit moment bidden we elke week in verschillende kerken. Als u ons kunt helpen, neem dan contact met ons op."
+  },
+  "donate": {
+    "holder": "",
+    "iban": "",
+    "bic": ""
+  }
 }

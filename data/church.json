@@ -46,6 +46,15 @@
         "ar": "موقعنا الجديد على الإنترنت!",
         "nl": "Onze nieuwe website is online!"
       }
+    },
+    {
+      "date": "2026-12-01",
+      "text": {
+        "de": "Wir suchen eine feste Kirche in Bocholt. Zurzeit beten wir jede Woche in verschiedenen Kirchen. Wenn Sie uns helfen können, melden Sie sich bitte bei uns.",
+        "en": "We are looking for a permanent church in Bocholt. At the moment we pray in different churches each week. If you can help us, please get in touch.",
+        "ar": "نحن نبحث عن كنيسة ثابتة في بوخولت. حالياً نصلي كل أسبوع في كنائس مختلفة. إن كان بإمكانك مساعدتنا، يرجى التواصل معنا.",
+        "nl": "Wij zoeken een vaste kerk in Bocholt. Op dit moment bidden we elke week in verschillende kerken. Als u ons kunt helpen, neem dan contact met ons op."
+      }
     }
   ],
   "locations": [
