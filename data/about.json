@@ -128,6 +128,24 @@
   "donate": {
     "holder": "Hl. Jungfrau Maria Koptisch Orthodoxe Kirche e.V.",
     "iban": "DE41 4015 4530 0050 6499 04",
-    "bic": ""
+    "bic": "",
+    "verse": {
+      "de": "„Einen fröhlichen Geber hat Gott lieb.“",
+      "en": "“God loveth a cheerful giver.”",
+      "ar": "«المعطي المسرور يحبه الله»",
+      "nl": "„God heeft een blijmoedigen gever lief.”"
+    },
+    "ref": {
+      "de": "2. Korinther 9,7",
+      "en": "2 Corinthians 9:7",
+      "ar": "٢ كورنثوس ٩: ٧",
+      "nl": "2 Korinthiërs 9:7"
+    },
+    "prayer": {
+      "en": "We are still searching for a permanent church. Please pray with us that God grants us one.",
+      "de": "Wir sind noch auf der Suche nach einer festen Kirche. Bitte beten Sie mit uns, dass Gott sie uns schenkt.",
+      "nl": "Wij zijn nog op zoek naar een vaste kerk. Bid met ons dat God ons die schenkt.",
+      "ar": "ما زلنا نبحث عن كنيسة دائمة لنا، صلّوا معنا أن يمنحنا الرب إياها."
+    }
   }
 }
