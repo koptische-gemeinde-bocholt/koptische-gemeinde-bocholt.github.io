@@ -599,7 +599,7 @@
   function route() {
     var parts = (location.hash.replace(/^#\/?/, "") || "home").split("/");
     document.querySelectorAll(".tabs a").forEach(function (a) { a.classList.toggle("active", a.getAttribute("href") === "#" + parts[0]); });
-    var fsoc = document.getElementById("footsocial"); if (fsoc) fsoc.style.display = parts[0] === "social" ? "none" : "";
+    var fsoc = document.getElementById("footsocial"); if (fsoc) fsoc.style.display = (parts[0] === "social" || parts[0] === "home") ? "none" : "";
     var p;
     switch (parts[0]) {
       case "services": p = viewServices(); break;
