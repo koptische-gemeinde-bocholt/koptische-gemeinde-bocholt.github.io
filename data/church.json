@@ -83,7 +83,13 @@
       "name": "koptische-kirche-bocholt.com",
       "url": "https://www.koptische-kirche-bocholt.com",
       "color": "#c9972b",
-      "icon": "assets/logo-cream-small.png"
+      "icon": "assets/logo-cream-small.png",
+      "short": {
+        "de": "Webseite",
+        "en": "Website",
+        "ar": "الموقع",
+        "nl": "Website"
+      }
     },
     {
       "name": "WhatsApp",

@@ -285,7 +285,7 @@
   }
   function socialHtml(church) {
     return '<div class="social">' + (church.social || []).map(function (x) {
-      return '<a class="soc" target="_blank" rel="noopener" href="' + esc(x.url) + '">' + (x.icon ? '<img class="ico' + (/logo/.test(x.icon) ? " church" : "") + '" src="' + esc(x.icon) + '" alt="" width="22" height="22">' : '<span class="dot" style="background:' + esc(x.color || "#999") + '"></span>') + '' + esc(x.name) + "</a>";
+      return '<a class="soc" target="_blank" rel="noopener" href="' + esc(x.url) + '">' + (x.icon ? '<img class="ico' + (/logo/.test(x.icon) ? " church" : "") + '" src="' + esc(x.icon) + '" alt="" width="22" height="22">' : '<span class="dot" style="background:' + esc(x.color || "#999") + '"></span>') + esc(x.short ? L(x.short) : x.name) + "</a>";
     }).join("") + "</div>";
   }
   function locationsHtml(church) {
@@ -599,6 +599,7 @@
   function route() {
     var parts = (location.hash.replace(/^#\/?/, "") || "home").split("/");
     document.querySelectorAll(".tabs a").forEach(function (a) { a.classList.toggle("active", a.getAttribute("href") === "#" + parts[0]); });
+    var fsoc = document.getElementById("footsocial"); if (fsoc) fsoc.style.display = parts[0] === "social" ? "none" : "";
     var p;
     switch (parts[0]) {
       case "services": p = viewServices(); break;
