@@ -584,7 +584,7 @@
   function viewDonate() {
     return load("data/about.json").then(function (d) {
       var dn = d.donate || {};
-      var h = "<h1>" + t("donate") + "</h1>" + (dn.verse ? '<div class="card verse"><p class="vtext">' + esc(L(dn.verse)) + '</p><p class="muted small">' + esc(L(dn.ref)) + "</p></div>" : "") + (d.donate && d.donate.iban ? '<div class="card donate"><p>' + t("donateText") + "</p><p>" + (d.donate.holder ? "<strong>" + esc(d.donate.holder) + "</strong>" : "") + '<span class="iban"><small>IBAN</small><b dir="ltr">' + esc(d.donate.iban) + '</b></span>' + (d.donate.bic ? '<br>BIC: <span dir="ltr">' + esc(d.donate.bic) + "</span>" : "") + "</p></div>" : "");
+      var h = (dn.verse ? '<div class="card verse"><p class="vtext">' + esc(L(dn.verse)) + '</p><p class="muted small">' + esc(L(dn.ref)) + "</p></div>" : "") + (d.donate && d.donate.iban ? '<div class="card donate"><p>' + t("donateText") + "</p><p>" + (d.donate.holder ? "<strong>" + esc(d.donate.holder) + "</strong>" : "") + '<span class="iban"><small>IBAN</small><b dir="ltr">' + esc(d.donate.iban) + '</b></span>' + (d.donate.bic ? '<br>BIC: <span dir="ltr">' + esc(d.donate.bic) + "</span>" : "") + "</p></div>" : "");
       if (dn.prayer) h += '<div class="card ann pray"><span class="pe" aria-hidden="true">🙏🕯️</span><p>' + esc(L(dn.prayer)) + '</p><span class="pe" aria-hidden="true">🕯️🙏</span></div>';
       app.innerHTML = h;
       app.querySelectorAll("[data-copy]").forEach(function (b) { b.onclick = function () { if (navigator.clipboard) navigator.clipboard.writeText(b.dataset.copy).then(function () { b.textContent = "✓ " + t("copied").replace(/Link |Lien |الرابط/g, "").trim(); }); }; });
