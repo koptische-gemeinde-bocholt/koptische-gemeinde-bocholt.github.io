@@ -583,7 +583,7 @@
   }
   function viewDonate() {
     return load("data/about.json").then(function (d) {
-      var h = "<h1>" + t("donate") + "</h1>" + (d.donate && d.donate.iban ? '<div class="card"><p>' + t("donateText") + "</p><p>" + (d.donate.holder ? esc(d.donate.holder) + "<br>" : "") + 'IBAN: <span dir="ltr">' + esc(d.donate.iban) + '</span> <button class="btn alt small" data-copy="' + esc(d.donate.iban.replace(/ /g, "")) + '">📋</button>' + (d.donate.bic ? '<br>BIC: <span dir="ltr">' + esc(d.donate.bic) + "</span>" : "") + "</p></div>" : "");
+      var h = "<h1>" + t("donate") + "</h1>" + (d.donate && d.donate.iban ? '<div class="card"><p>' + t("donateText") + "</p><p>" + (d.donate.holder ? esc(d.donate.holder) + "<br>" : "") + 'IBAN: <span dir="ltr">' + esc(d.donate.iban) + '</span>' + (d.donate.bic ? '<br>BIC: <span dir="ltr">' + esc(d.donate.bic) + "</span>" : "") + "</p></div>" : "");
       app.innerHTML = h;
       app.querySelectorAll("[data-copy]").forEach(function (b) { b.onclick = function () { if (navigator.clipboard) navigator.clipboard.writeText(b.dataset.copy).then(function () { b.textContent = "✓ " + t("copied").replace(/Link |Lien |الرابط/g, "").trim(); }); }; });
     });
