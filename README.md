@@ -74,3 +74,5 @@ The page has a `noindex` tag, and `robots.txt` blocks the PDF and data folders, 
 
 The site is published with GitHub Pages directly from the `main` branch on every push.
 To test locally: `python -m http.server` in this folder, then open http://localhost:8000.
+
+- Social icons in `assets/icons/`: Simple Icons (CC0 licence), brand logos used only to link to the church accounts.

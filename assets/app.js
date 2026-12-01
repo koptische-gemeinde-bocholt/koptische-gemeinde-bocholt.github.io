@@ -285,7 +285,7 @@
   }
   function socialHtml(church) {
     return '<div class="social">' + (church.social || []).map(function (x) {
-      return '<a class="soc" target="_blank" rel="noopener" href="' + esc(x.url) + '"><span class="dot" style="background:' + esc(x.color || "#999") + '"></span>' + esc(x.name) + "</a>";
+      return '<a class="soc" target="_blank" rel="noopener" href="' + esc(x.url) + '">' + (x.icon ? '<img class="ico' + (/logo/.test(x.icon) ? " church" : "") + '" src="' + esc(x.icon) + '" alt="" width="22" height="22">' : '<span class="dot" style="background:' + esc(x.color || "#999") + '"></span>') + '' + esc(x.name) + "</a>";
     }).join("") + "</div>";
   }
   function locationsHtml(church) {
@@ -571,7 +571,7 @@
   function viewLinks() {
     return load("data/links.json").then(function (links) {
       app.innerHTML = "<h1>" + t("links") + '</h1><div class="grid">' + links.map(function (l) {
-        return '<a class="card tile" target="_blank" rel="noopener" href="' + esc(lang === "ar" && l.url_ar ? l.url_ar : l.url) + '"><strong>' + esc(L(l.title)) + (l.lang ? " " + esc(L(LANGTAG[l.lang])) : "") + '</strong><span class="muted small">' + esc(L(l.desc)) + "</span></a>";
+        return '<a class="card tile" target="_blank" rel="noopener" href="' + esc(lang === "ar" && l.url_ar ? l.url_ar : l.url) + '"><strong>' + (l.icon ? '<img class="ico church" src="' + esc(l.icon) + '" alt="" width="22" height="22"> ' : "") + esc(L(l.title)) + (l.lang ? " " + esc(L(LANGTAG[l.lang])) : "") + '</strong><span class="muted small">' + esc(L(l.desc)) + "</span></a>";
       }).join("") + "</div>";
     });
   }
