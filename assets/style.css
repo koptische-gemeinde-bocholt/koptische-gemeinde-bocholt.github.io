@@ -132,3 +132,7 @@ html{scroll-behavior:smooth}
 .iban small{display:block;letter-spacing:.1em;opacity:.75}
 .iban b{display:block;font-size:1.35em;letter-spacing:.06em;font-family:ui-monospace,Menlo,Consolas,monospace;white-space:nowrap;direction:ltr;unicode-bidi:isolate}
 @media(max-width:480px){.iban b{font-size:4.2vw;letter-spacing:0}}
+.card.donate{text-align:center}
+.card.donate p{text-wrap:balance}
+.card.pray{text-align:center;font-size:1.12em;border-inline-start:0;border-top:4px solid #c9972b}
+.card.pray p{text-wrap:balance;margin:.3em 0}
