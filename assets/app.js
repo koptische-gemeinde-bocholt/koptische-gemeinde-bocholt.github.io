@@ -346,10 +346,10 @@
       } else h += '<p class="muted">' + t("noServices") + "</p>";
       h += '<p><a href="#services">' + t("allServices") + " →</a></p>";
       h += "<h2>" + t("place") + "</h2>" + locationsHtml(church);
-      if ((church.social || []).length) h += "<h2>" + t("followUs") + '</h2><div class="card">' + socialHtml(church) + "</div>";
       h += "<h2>" + t("books") + '</h2><div class="grid">' + books.map(bookTile).join("") + "</div>";
       h += '<p><a class="btn alt" href="#faq">' + t("faqTitle") + " →</a></p>";
       h += "<p>" + shareBtn() + "</p>";
+      if ((church.social || []).length) h += "<h2>" + t("followUs") + '</h2><div class="card">' + socialHtml(church) + "</div>";
       app.innerHTML = h; bindIcs(church, occ); bindShare();
       load("data/verses.json").then(function (verses) {
         var v = verses[(jdn(now) * 7) % verses.length], box = document.getElementById("votd");
