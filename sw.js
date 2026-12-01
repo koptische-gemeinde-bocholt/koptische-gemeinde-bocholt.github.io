@@ -1,6 +1,6 @@
 // Network first, cache as fallback: always fresh when online, still works offline.
-const CACHE = "kopten-bocholt-v33";
-const CORE = ["./", "index.html", "assets/style.css?v=41", "assets/app.js?v=41", "assets/cross.svg", "assets/logo-cream.png", "assets/pattern.png", "assets/icons/whatsapp.svg", "assets/icons/instagram.svg", "assets/icons/facebook.svg", "assets/icons/youtube.svg", "assets/icons/tiktok.svg", "assets/icons/linktree.svg", "assets/logo-cream-small.png", "data/church.json", "data/links.json", "data/faq.json", "data/about.json", "data/verses.json",
+const CACHE = "kopten-bocholt-v34";
+const CORE = ["./", "index.html", "assets/style.css?v=42", "assets/app.js?v=42", "assets/cross.svg", "assets/logo-cream.png", "assets/pattern.png", "assets/icons/whatsapp.svg", "assets/icons/instagram.svg", "assets/icons/facebook.svg", "assets/icons/youtube.svg", "assets/icons/tiktok.svg", "assets/icons/linktree.svg", "assets/logo-cream-small.png", "data/church.json", "data/links.json", "data/faq.json", "data/about.json", "data/verses.json",
   "books/index.json", "books/agpeya.json", "books/prayers.json", "data/bible-de.json", "data/bible-en.json", "data/bible-nl.json", "data/bible-ar.json"];
 self.addEventListener("install", e => { e.waitUntil(caches.open(CACHE).then(c => c.addAll(CORE)).then(() => self.skipWaiting())); });
 self.addEventListener("activate", e => { e.waitUntil(caches.keys().then(ks => Promise.all(ks.filter(k => k !== CACHE).map(k => caches.delete(k)))).then(() => self.clients.claim())); });
