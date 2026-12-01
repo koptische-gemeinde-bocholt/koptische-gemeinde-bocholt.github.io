@@ -119,3 +119,6 @@ html{scroll-behavior:smooth}
 .soctile .small{flex-basis:100%}
 .ico.big{width:40px;height:40px;border-radius:10px;padding:4px}
 .soctile .small{overflow-wrap:anywhere}
+.social{flex-wrap:nowrap;overflow-x:auto;gap:6px;scrollbar-width:none}
+.soc{padding:6px 10px;font-size:.85rem;gap:6px;white-space:nowrap;flex:none}
+.soc .ico{width:18px;height:18px}
