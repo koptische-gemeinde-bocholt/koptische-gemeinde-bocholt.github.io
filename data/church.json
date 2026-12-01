@@ -5,7 +5,7 @@
     "ar": "كنيسة السيدة العذراء والأنبا أنطونيوس – بوخولت",
     "nl": "Koptisch-Orthodoxe Kerk St. Maria en St. Antonius Bocholt"
   },
-  "placeholder": true,
+  "placeholder": false,
   "address": {
     "lines": [
       "Dinxperloer Str. 173",
@@ -22,8 +22,8 @@
   "weekly": [
     {
       "day": 0,
-      "start": "09:00",
-      "end": "12:00",
+      "start": "09:30",
+      "end": "12:30",
       "title": {
         "de": "Heilige Liturgie",
         "en": "Divine Liturgy",
