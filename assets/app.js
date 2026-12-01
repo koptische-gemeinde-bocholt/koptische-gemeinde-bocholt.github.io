@@ -573,11 +573,17 @@
     return load("data/about.json").then(function (d) {
       var h = "<h1>" + t("nav.about") + '</h1><div class="card">' + (L(d.about) || []).map(function (p) { return "<p>" + esc(p) + "</p>"; }).join("") + "</div>";
       if (d.search) h += '<div class="card ann"><strong>⛪ ' + t("churchSearch") + "</strong><p>" + esc(L(d.search)) + "</p></div>";
-      if (d.donate && d.donate.iban) h += "<h2>" + t("donate") + '</h2><div class="card"><p>' + t("donateText") + "</p><p>" + (d.donate.holder ? esc(d.donate.holder) + "<br>" : "") + 'IBAN: <span dir="ltr">' + esc(d.donate.iban) + '</span> <button class="btn alt small" data-copy="' + esc(d.donate.iban.replace(/ /g, "")) + '">📋</button>' + (d.donate.bic ? '<br>BIC: <span dir="ltr">' + esc(d.donate.bic) + "</span>" : "") + "</p></div>";
       h += "<h2>" + t("contact") + '</h2><div class="grid">' + d.contacts.map(function (c) {
         return '<div class="card"><strong>' + esc(L(c.role)) + "</strong><p>" + esc(c.name) + "</p><p>📞 <a dir=\"ltr\" href=\"tel:" + esc(c.phone.replace(/ /g, "")) + '">' + esc(c.phone) + "</a>" +
           (c.email ? '<br>✉️ <a href="mailto:' + esc(c.email) + '">' + esc(c.email) + "</a>" : "") + "</p></div>";
       }).join("") + "</div>";
+      app.innerHTML = h;
+      app.querySelectorAll("[data-copy]").forEach(function (b) { b.onclick = function () { if (navigator.clipboard) navigator.clipboard.writeText(b.dataset.copy).then(function () { b.textContent = "✓ " + t("copied").replace(/Link |Lien |الرابط/g, "").trim(); }); }; });
+    });
+  }
+  function viewDonate() {
+    return load("data/about.json").then(function (d) {
+      var h = "<h1>" + t("donate") + "</h1>" + (d.donate && d.donate.iban ? '<div class="card"><p>' + t("donateText") + "</p><p>" + (d.donate.holder ? esc(d.donate.holder) + "<br>" : "") + 'IBAN: <span dir="ltr">' + esc(d.donate.iban) + '</span> <button class="btn alt small" data-copy="' + esc(d.donate.iban.replace(/ /g, "")) + '">📋</button>' + (d.donate.bic ? '<br>BIC: <span dir="ltr">' + esc(d.donate.bic) + "</span>" : "") + "</p></div>" : "");
       app.innerHTML = h;
       app.querySelectorAll("[data-copy]").forEach(function (b) { b.onclick = function () { if (navigator.clipboard) navigator.clipboard.writeText(b.dataset.copy).then(function () { b.textContent = "✓ " + t("copied").replace(/Link |Lien |الرابط/g, "").trim(); }); }; });
     });
@@ -635,6 +641,7 @@
       case "faq": p = viewFaq(); break;
       case "social": p = viewSocial(); break;
       case "about": p = viewAbout(); break;
+      case "donate": p = viewDonate(); break;
       case "activities": p = viewActivities(); break;
       default: p = viewHome();
     }
