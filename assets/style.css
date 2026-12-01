@@ -136,3 +136,7 @@ html{scroll-behavior:smooth}
 .card.donate p{text-wrap:balance}
 .card.pray{text-align:center;font-size:1.12em;border-inline-start:0;border-top:4px solid #c9972b}
 .card.pray p{text-wrap:balance;margin:.3em 0}
+.card.pray{display:flex;align-items:center;gap:10px}
+.card.pray p{flex:1}
+.card.pray .pe{white-space:nowrap;font-size:1.6em;flex:none}
+@media(max-width:480px){.card.pray{gap:6px;padding-inline:10px}.card.pray .pe{font-size:1.35em}}
