@@ -114,3 +114,8 @@ html{scroll-behavior:smooth}
 .foot .social{margin-bottom:10px}
 .ico{width:22px;height:22px;border-radius:6px;background:#fff;padding:2px;flex:none;vertical-align:middle}
 .ico.church{background:var(--red);padding:1px}
+.soctile{display:flex;align-items:center;gap:12px;flex-wrap:wrap}
+.soctile strong{flex:1}
+.soctile .small{flex-basis:100%}
+.ico.big{width:40px;height:40px;border-radius:10px;padding:4px}
+.soctile .small{overflow-wrap:anywhere}
