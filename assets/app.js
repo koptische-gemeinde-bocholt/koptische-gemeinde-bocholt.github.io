@@ -583,7 +583,9 @@
   }
   function viewDonate() {
     return load("data/about.json").then(function (d) {
-      var h = "<h1>" + t("donate") + "</h1>" + (d.donate && d.donate.iban ? '<div class="card"><p>' + t("donateText") + "</p><p>" + (d.donate.holder ? esc(d.donate.holder) + "<br>" : "") + 'IBAN: <span dir="ltr">' + esc(d.donate.iban) + '</span>' + (d.donate.bic ? '<br>BIC: <span dir="ltr">' + esc(d.donate.bic) + "</span>" : "") + "</p></div>" : "");
+      var dn = d.donate || {};
+      var h = "<h1>" + t("donate") + "</h1>" + (dn.verse ? '<div class="card verse"><p class="vtext">' + esc(L(dn.verse)) + '</p><p class="muted small">' + esc(L(dn.ref)) + "</p></div>" : "") + (d.donate && d.donate.iban ? '<div class="card"><p>' + t("donateText") + "</p><p>" + (d.donate.holder ? esc(d.donate.holder) + "<br>" : "") + 'IBAN: <span dir="ltr">' + esc(d.donate.iban) + '</span>' + (d.donate.bic ? '<br>BIC: <span dir="ltr">' + esc(d.donate.bic) + "</span>" : "") + "</p></div>" : "");
+      if (dn.prayer) h += '<div class="card ann"><p>🙏 ' + esc(L(dn.prayer)) + "</p></div>";
       app.innerHTML = h;
       app.querySelectorAll("[data-copy]").forEach(function (b) { b.onclick = function () { if (navigator.clipboard) navigator.clipboard.writeText(b.dataset.copy).then(function () { b.textContent = "✓ " + t("copied").replace(/Link |Lien |الرابط/g, "").trim(); }); }; });
     });
