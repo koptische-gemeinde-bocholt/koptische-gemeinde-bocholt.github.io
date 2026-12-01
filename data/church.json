@@ -80,6 +80,11 @@
   ],
   "social": [
     {
+      "name": "koptische-kirche-bocholt.com",
+      "url": "https://www.koptische-kirche-bocholt.com",
+      "color": "#c9972b"
+    },
+    {
       "name": "WhatsApp",
       "url": "https://whatsapp.com/channel/0029Vb66cBH1dAw79477zQ0B",
       "color": "#25D366"
@@ -93,6 +98,11 @@
       "name": "Facebook",
       "url": "https://www.facebook.com/share/16PGG4fzVy/",
       "color": "#1877F2"
+    },
+    {
+      "name": "YouTube",
+      "url": "https://www.youtube.com/@MAKB-Bocholt",
+      "color": "#FF0000"
     },
     {
       "name": "TikTok",
